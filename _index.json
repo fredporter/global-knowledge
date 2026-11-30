@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "canon_version": "0.1.0-dev",
-  "total_entries": 244,
+  "total_entries": 245,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -1402,6 +1402,16 @@
       "uid": "",
       "title": "",
       "tags": []
+    },
+    {
+      "path": "research/enhancement-plan.md",
+      "uid": "global-knowledge-enhancement-plan",
+      "title": "Global Knowledge enhancement plan",
+      "tags": [
+        "planning",
+        "curation",
+        "evidence"
+      ]
     },
     {
       "path": "research/length-conversions.md",

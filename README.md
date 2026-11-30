@@ -5,6 +5,7 @@ Maintainer source for uDOS reference editions, standards and datasets. The insta
 This branch is a selective reconciliation proposal based on upstream, not a complete knowledge edition. Historical corpus and assets remain in `recovery/consolidation-2026-11-10`; neither their distribution rights nor their release readiness are established here. No installed baseline is changed by checking out this repository.
 
 - [Edition plan](EDITION_PLAN.md)
+- [Enhancement planning notes](research/enhancement-plan.md)
 - [Layering and contribution contract](KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md)
 - [Container semantics and capacity planning](standards/CONTAINER-STANDARDS.md)
 - [USX surface style and recipes](standards/USX-STYLE-SPEC.md)
