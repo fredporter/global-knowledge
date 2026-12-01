@@ -308,6 +308,90 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ollama",
+      "title": "Ollama",
+      "summary": "Local model engine; weights stay in the owner-managed ollama-models lane",
+      "provenance": "upstream",
+      "license": "MIT",
+      "upstream_url": "https://ollama.com/",
+      "editions": [
+        {
+          "id": "ollama-0.40.19",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "0.40.19",
+          "capsules": [
+            {
+              "id": "ollama-0.40.19-darwin-arm64",
+              "kind": "package",
+              "version": "0.40.19",
+              "file_name": "a93fc059da8bd810b36e200bdd2ec18f8e7836a75916720e1d330dce364e973d--ollama--0.40.19.arm64_golden_gate.bottle.tar.gz",
+              "sha256": "36f170371d470f46c1369a842f45e79bf786967869c7857b5aeb46da2322159d",
+              "bytes": 23209911,
+              "platform": "darwin-arm64"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "docker-cli",
+      "title": "Docker CLI",
+      "summary": "Container CLI; image layers stay in the owner-managed oci-images lane",
+      "provenance": "upstream",
+      "license": "Apache-2.0",
+      "upstream_url": "https://www.docker.com/",
+      "editions": [
+        {
+          "id": "docker-cli-29.10.1",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "29.10.1",
+          "capsules": [
+            {
+              "id": "docker-cli-29.10.1-darwin-arm64",
+              "kind": "package",
+              "version": "29.10.1",
+              "file_name": "eb660c43458037d0f6281e8befb61ab07e465f375ab33092d554f86e85ae64d3--docker--29.10.1.arm64_golden_gate.bottle.tar.gz",
+              "sha256": "ea9b8f1d58e571f8107c687386dc86c9c2dd8248cc8285452e4419d7d4b9e6e8",
+              "bytes": 9935877,
+              "platform": "darwin-arm64"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "colima",
+      "title": "Colima",
+      "summary": "Container runtime host for macOS; runs the oci-images lane",
+      "provenance": "upstream",
+      "license": "MIT",
+      "upstream_url": "https://colima.run",
+      "editions": [
+        {
+          "id": "colima-0.10.3",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "0.10.3",
+          "capsules": [
+            {
+              "id": "colima-0.10.3-darwin-arm64",
+              "kind": "package",
+              "version": "0.10.3",
+              "file_name": "5f3565dce20833b4776af6dc6f87ab5166e832a9c9961be96f79c7191fddb44d--colima--0.10.3.arm64_golden_gate.bottle.tar.gz",
+              "sha256": "ca04c8325d83d475dad786b1e946b1aa7f2c9e19d81e1121ef29ffa431e65d87",
+              "bytes": 4411480,
+              "platform": "darwin-arm64"
+            }
+          ]
+        }
+      ]
     }
   ],
   "managed_lanes": [
