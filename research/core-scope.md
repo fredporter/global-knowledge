@@ -1,3 +1,7 @@
+---
+title: Core edition candidate scope
+tags: [knowledge, research, core-scope]
+---
 # Core edition candidate scope
 
 The first build candidate contains the two navigation drafts and a small

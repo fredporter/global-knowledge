@@ -1,3 +1,7 @@
+---
+title: Global Knowledge
+tags: [knowledge, readme]
+---
 # Global Knowledge
 
 Maintainer source for uDOS reference editions, standards and datasets. The installed baseline belongs in `~/Public/global-knowledge`; Shared and Vault overlays preserve personal changes separately. Canon curation belongs to the external Wizard/maintainer workflow.

@@ -1,3 +1,7 @@
+---
+title: Sovereign Communications Loop & Tasker Autonomy Specification
+tags: [knowledge, standard, communications-loop-spec]
+---
 # Sovereign Communications Loop & Tasker Autonomy Specification
 
 **Version**: 1.0.0

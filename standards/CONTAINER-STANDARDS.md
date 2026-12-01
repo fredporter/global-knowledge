@@ -1,3 +1,7 @@
+---
+title: Container semantics and capacity planning
+tags: [knowledge, standard, container-standards]
+---
 # Container semantics and capacity planning
 
 Status: target contract aligned with the accepted uDOS documentation; packaging, authorization and publication still require product qualification.

@@ -1,3 +1,7 @@
+---
+title: Canon reconciliation decision — 2026-11-26
+tags: [knowledge, canon-reconciliation]
+---
 # Canon reconciliation decision — 2026-11-26
 
 **Decision:** `origin/main` is the canonical lineage for this repository. The

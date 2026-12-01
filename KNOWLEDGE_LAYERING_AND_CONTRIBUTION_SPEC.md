@@ -1,3 +1,7 @@
+---
+title: Knowledge layering and contribution contract
+tags: [knowledge, knowledge-layering-and-contribution-spec]
+---
 # Knowledge layering and contribution contract
 
 Status: architectural target; implementation and platform qualification remain product responsibilities.

@@ -1,3 +1,7 @@
+---
+title: USX surface style
+tags: [knowledge, standard, usx-style-spec]
+---
 # USX surface style
 
 Version 1.1.0. Universal baseline for uDOS interfaces. [USX standards data](USX-STANDARDS.json) records default scales and asset presets. The shared `@udos/usx-tokens` package implements the CSS, and the Engineering Recipe Gallery shows how the patterns fit together.

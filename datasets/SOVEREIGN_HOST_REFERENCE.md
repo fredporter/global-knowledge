@@ -1,3 +1,7 @@
+---
+title: Sovereign host reference
+tags: [knowledge, sovereign-host-reference]
+---
 # Sovereign host reference
 
 Status: required product contract; adapter behavior must be qualified separately.

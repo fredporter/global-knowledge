@@ -1,3 +1,7 @@
+---
+title: GridCore Dot Lattice & Vector-to-Bitmap (V2B) Specification
+tags: [knowledge, standard, gridcore-lattice-spec]
+---
 # GridCore Dot Lattice & Vector-to-Bitmap (V2B) Specification
 
 - **Version**: 1.1.0

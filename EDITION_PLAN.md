@@ -1,3 +1,7 @@
+---
+title: Offline knowledge editions
+tags: [knowledge, edition-plan]
+---
 # Offline knowledge editions
 
 This repository is the developer-maintained source for the uDOS offline knowledge bank. The installed user edition lives in `~/Public/global-knowledge`; user changes belong in Shared/Vault overlays. Typical users do not update this repository or curate the canonical corpus.

@@ -6,50 +6,68 @@
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
       "uid": "",
-      "title": "",
-      "tags": [],
-      "bytes": 2387,
-      "sha256": "cf5f2e5857dd4245f78dd0e2bb5783f910749b6c455b16fb22ea986da671afec"
+      "title": "Canon reconciliation decision — 2026-11-26",
+      "tags": [
+        "knowledge",
+        "canon-reconciliation"
+      ],
+      "bytes": 2487,
+      "sha256": "f003086c6101b44a7b42ffa98954db79966e5e7b24a76ba5552b5387c4f9c837"
     },
     {
       "path": "CURATION-2026-11-26.md",
       "uid": "",
-      "title": "",
-      "tags": [],
-      "bytes": 3028,
-      "sha256": "42c8a92e772af724fa3f3a8597245072205f3f82c17263864234d64554a86e01"
+      "title": "Canon curation — tranche 1, 2026-11-26",
+      "tags": [
+        "knowledge",
+        "curation"
+      ],
+      "bytes": 3112,
+      "sha256": "664d0c4f86a29e6e2d91cf4a3c35679ceff0657bec3047cd87736b6725d4e334"
     },
     {
       "path": "CURATION-2026-11-27.md",
       "uid": "",
-      "title": "",
-      "tags": [],
-      "bytes": 3273,
-      "sha256": "46880d8337b90a140617836caaa5109c35752269c7b34d71d57c409bd18f649c"
+      "title": "Canon curation — tranche 2, 2026-11-27",
+      "tags": [
+        "knowledge",
+        "curation"
+      ],
+      "bytes": 3357,
+      "sha256": "9354712acc5c5be05dea519f49f0cc80f564f0d65b14b514fd44a7066bb4d6f1"
     },
     {
       "path": "EDITION_PLAN.md",
       "uid": "",
-      "title": "",
-      "tags": [],
-      "bytes": 1781,
-      "sha256": "31404af43588080da81c1a16ddd94023e97838e6d98d6ab6a310d0d74681ef32"
+      "title": "Offline knowledge editions",
+      "tags": [
+        "knowledge",
+        "edition-plan"
+      ],
+      "bytes": 1855,
+      "sha256": "856007789418661d665f0b4d57757d624520dfbb81d7fee05934e36a5c9ee089"
     },
     {
       "path": "KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md",
       "uid": "",
-      "title": "",
-      "tags": [],
-      "bytes": 2077,
-      "sha256": "133a24e3d49fba965d532ae6b4ef13d45d1d17bcde02a90d87ce1e1587c91dfd"
+      "title": "Knowledge layering and contribution contract",
+      "tags": [
+        "knowledge",
+        "knowledge-layering-and-contribution-spec"
+      ],
+      "bytes": 2197,
+      "sha256": "5c5112bd7a7f8dc705153a9ead406c0a661d5773e664da18b19d05b2f05b969d"
     },
     {
       "path": "README.md",
       "uid": "",
-      "title": "",
-      "tags": [],
-      "bytes": 1439,
-      "sha256": "c5a5e613410ba56b249e250a07e92353e8c48df749b4d8d2a3faf21ee9c0eb85"
+      "title": "Global Knowledge",
+      "tags": [
+        "knowledge",
+        "readme"
+      ],
+      "bytes": 1497,
+      "sha256": "7e5ff7ec9e58662c5f3054018ce934328f5569dad0852245b6dc9289efd92e79"
     },
     {
       "path": "communication/README.md",
@@ -139,9 +157,12 @@
       "path": "communication/message_systems.md",
       "uid": "udos-guide-communication-20260129200900-UTC-L300AB35",
       "title": "Message Systems",
-      "tags": [],
-      "bytes": 945,
-      "sha256": "b92d5474ab83a37498abe2bee481200a945b7abc79aec76f404ac6c69675fe7c"
+      "tags": [
+        "knowledge",
+        "message-systems"
+      ],
+      "bytes": 980,
+      "sha256": "744979cf4f649c6e41b5729d3d8f22287548c0fecbecfa01853088674f03b5d1"
     },
     {
       "path": "communication/mirror_signals.md",
@@ -242,10 +263,13 @@
     {
       "path": "datasets/SOVEREIGN_HOST_REFERENCE.md",
       "uid": "",
-      "title": "",
-      "tags": [],
-      "bytes": 1231,
-      "sha256": "f50592bd50698809d40fe7cf242da93e4f4666f91ee93392306b10910f0591a8"
+      "title": "Sovereign host reference",
+      "tags": [
+        "knowledge",
+        "sovereign-host-reference"
+      ],
+      "bytes": 1315,
+      "sha256": "582371b494e982db125b6ad22ea0db1e4f53b67cda900e9d41b5267f4a87bcef"
     },
     {
       "path": "fire/README.md",
@@ -1758,10 +1782,14 @@
     {
       "path": "research/core-scope.md",
       "uid": "",
-      "title": "",
-      "tags": [],
-      "bytes": 1061,
-      "sha256": "9b2008fbfe824835310a1b6ab28624dd0763f25baf562699841c3749bfb2bb0b"
+      "title": "Core edition candidate scope",
+      "tags": [
+        "knowledge",
+        "research",
+        "core-scope"
+      ],
+      "bytes": 1145,
+      "sha256": "93d18e0fbca25097e51335115b7ea375266d16fb8ffad31d815698af76b0b728"
     },
     {
       "path": "research/enhancement-plan.md",
@@ -1778,18 +1806,26 @@
     {
       "path": "research/length-conversions.md",
       "uid": "",
-      "title": "",
-      "tags": [],
-      "bytes": 1549,
-      "sha256": "c75c4293a141d4c81cae61d8a1ac9cb23323cf2315f9e968575a1375b7f24a6e"
+      "title": "Length conversion seed audit",
+      "tags": [
+        "knowledge",
+        "research",
+        "length-conversions"
+      ],
+      "bytes": 1641,
+      "sha256": "074de13139969af90c0a8785bfb14fc167440deab5d3b59bc712ba5382557380"
     },
     {
       "path": "research/navigation.md",
       "uid": "",
-      "title": "",
-      "tags": [],
-      "bytes": 2412,
-      "sha256": "e19b881ab32ad17171d07f7d7fbd6964cf4042f626f65e8af32578831538faa8"
+      "title": "Navigation curation proposal",
+      "tags": [
+        "knowledge",
+        "research",
+        "navigation"
+      ],
+      "bytes": 2496,
+      "sha256": "328a90d6bec39c0a7ad31b5aa24e0c9d9591247c4ea2e366604fe44e846711c3"
     },
     {
       "path": "shelter/README.md",
@@ -2107,18 +2143,26 @@
     {
       "path": "standards/COMMUNICATIONS-LOOP-SPEC.md",
       "uid": "",
-      "title": "",
-      "tags": [],
-      "bytes": 3436,
-      "sha256": "50467b914f903c160c7ef6a1e70833e90e668490195b4ee08cd0cf7ffa774f3e"
+      "title": "Sovereign Communications Loop & Tasker Autonomy Specification",
+      "tags": [
+        "knowledge",
+        "standard",
+        "communications-loop-spec"
+      ],
+      "bytes": 3567,
+      "sha256": "09997afd99664c54d50e3f3765d625edd807bfd66d2ace7a8892da5668ea1e80"
     },
     {
       "path": "standards/CONTAINER-STANDARDS.md",
       "uid": "",
-      "title": "",
-      "tags": [],
-      "bytes": 2405,
-      "sha256": "0355d7048b52f83abe5b5f9628613950d543252fda5d397de02b84b6341dfe96"
+      "title": "Container semantics and capacity planning",
+      "tags": [
+        "knowledge",
+        "standard",
+        "container-standards"
+      ],
+      "bytes": 2511,
+      "sha256": "e79204a81642d340c033dd7f711887cd1a6f46e385017295b3f8c2ec250e02c8"
     },
     {
       "path": "standards/DEVICE-DISPLAY-STANDARDS.md",
@@ -2139,10 +2183,14 @@
     {
       "path": "standards/GRIDCORE-LATTICE-SPEC.md",
       "uid": "",
-      "title": "",
-      "tags": [],
-      "bytes": 5100,
-      "sha256": "5e5fb1322211d912466d442049f335e40c1484a724c87d11ddd3867ae1cfcbb9"
+      "title": "GridCore Dot Lattice & Vector-to-Bitmap (V2B) Specification",
+      "tags": [
+        "knowledge",
+        "standard",
+        "gridcore-lattice-spec"
+      ],
+      "bytes": 5226,
+      "sha256": "36caa8e3c41dc695b32bd3129b1b963abc9ff9cea6889984e6813f623fa0a851"
     },
     {
       "path": "standards/PROSE-STANDARDS.md",
@@ -2160,10 +2208,14 @@
     {
       "path": "standards/USX-STYLE-SPEC.md",
       "uid": "",
-      "title": "",
-      "tags": [],
-      "bytes": 3359,
-      "sha256": "a2a8b893f1e254066317f59f471f9a37a40f857c1841317019800eadac569d04"
+      "title": "USX surface style",
+      "tags": [
+        "knowledge",
+        "standard",
+        "usx-style-spec"
+      ],
+      "bytes": 3436,
+      "sha256": "d68be9760cce7a9eaf4fe777ac63a43e0198a73d24c5742b64f91355a76d46da"
     },
     {
       "path": "survival/INDEX.md",

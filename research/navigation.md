@@ -1,3 +1,7 @@
+---
+title: Navigation curation proposal
+tags: [knowledge, research, navigation]
+---
 # Navigation curation proposal
 
 Status: source proposal for Wizard review. No installed edition change.
