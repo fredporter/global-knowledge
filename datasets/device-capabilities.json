@@ -55,6 +55,145 @@
   ],
   "records": [
     {
+      "id": "android-tablet",
+      "class": "tablet",
+      "vendor": "Google",
+      "model": "Android tablet",
+      "hardware_revision": null,
+      "mesh": {
+        "kind": "candidate",
+        "why": "planned: declared as a uCore client device"
+      },
+      "library_ids": [],
+      "identifiers": {},
+      "support": {},
+      "bindings": [],
+      "provisioning": {
+        "flash_eligible": false,
+        "boot_from_usb": null,
+        "ventoy_compatible": null,
+        "profile_fit": [
+          "browser-client"
+        ],
+        "firmware_lock": ""
+      },
+      "procedure": "tech/devices/android-tablet.md",
+      "references": [],
+      "legacy_claims": {},
+      "verification": {
+        "level": "unverified",
+        "evidence": {
+          "kind": "declared",
+          "source": "wizard declaration",
+          "at": "2026-12-01"
+        },
+        "at": "2026-12-01"
+      },
+      "caveats": [
+        "client only: hosts uCore surfaces in a browser, does not run uDos",
+        "remote access is refused by default; the uCore API is loopback-only unless UCORE_ALLOW_REMOTE=1"
+      ]
+    },
+    {
+      "id": "dell-2020-pc",
+      "class": "desktop",
+      "vendor": "Dell",
+      "model": "Dell PC (2020)",
+      "hardware_revision": null,
+      "mesh": {
+        "kind": "candidate",
+        "why": "in use: declared by the Wizard, running CMMint Linux"
+      },
+      "library_ids": [],
+      "identifiers": {},
+      "support": {},
+      "bindings": [],
+      "provisioning": {
+        "flash_eligible": false,
+        "boot_from_usb": null,
+        "ventoy_compatible": null,
+        "profile_fit": [
+          "cinnamon-full"
+        ],
+        "firmware_lock": ""
+      },
+      "procedure": "tech/devices/dell-2020-pc.md",
+      "references": [],
+      "legacy_claims": {},
+      "verification": {
+        "level": "unverified",
+        "evidence": {
+          "kind": "declared",
+          "source": "wizard declaration",
+          "at": "2026-12-01"
+        },
+        "at": "2026-12-01"
+      },
+      "caveats": [
+        "exact model unrecorded: capture on the machine will produce a precise record",
+        "the precise record will not match this declaration by model string, so archive this one after capture"
+      ]
+    },
+    {
+      "id": "esp32-c3-devkitm-1",
+      "class": "esp32",
+      "vendor": "Espressif",
+      "model": "ESP32-C3-DevKitM-1",
+      "hardware_revision": null,
+      "mesh": {
+        "kind": "candidate",
+        "why": "bundled Sonic library seed; no device of this model has been observed yet"
+      },
+      "library_ids": [
+        "esp32-c3-devkitm-1"
+      ],
+      "identifiers": {},
+      "support": {},
+      "bindings": [],
+      "provisioning": {
+        "flash_eligible": false,
+        "boot_from_usb": null,
+        "ventoy_compatible": null,
+        "profile_fit": [],
+        "firmware_lock": ""
+      },
+      "procedure": "tech/devices/esp32-c3-devkitm-1.md",
+      "references": [],
+      "legacy_claims": {
+        "capabilities": [
+          "wifi-4",
+          "bluetooth-5.0",
+          "usb-uart",
+          "gpio",
+          "i2c",
+          "spi",
+          "risc-v",
+          "meshcore"
+        ],
+        "cpu": "RISC-V 32-bit (single-core)",
+        "ram_mb": 4,
+        "storage_gb": 0,
+        "wifi_chip": "Built-in",
+        "bluetooth": true,
+        "meshcore_support": true,
+        "ewaste_category": "recyclable",
+        "notes": "RISC-V based ESP32, low-cost mesh node"
+      },
+      "verification": {
+        "level": "unverified",
+        "evidence": {
+          "kind": "spec",
+          "source": "legacy-sonic-seed:esp32.yaml",
+          "revision": "sha256:308cc25cac8403ed607075b3e876b9937cfc1a8411972385fa9c34e18210ec40"
+        },
+        "at": "2026-12-01"
+      },
+      "caveats": [
+        "class, support and bindings not yet established",
+        "legacy_claims are the seed author's assertions, not verified attributes"
+      ]
+    },
+    {
       "id": "esp32-devkitc-v4",
       "class": "esp32",
       "vendor": "Espressif",
@@ -77,7 +216,7 @@
         "profile_fit": [],
         "firmware_lock": ""
       },
-      "procedure": "",
+      "procedure": "tech/devices/esp32-devkitc-v4.md",
       "references": [],
       "legacy_claims": {
         "capabilities": [
@@ -136,7 +275,7 @@
         "profile_fit": [],
         "firmware_lock": ""
       },
-      "procedure": "",
+      "procedure": "tech/devices/esp32-s3-devkitc-1.md",
       "references": [],
       "legacy_claims": {
         "capabilities": [
@@ -174,17 +313,17 @@
       ]
     },
     {
-      "id": "esp32-c3-devkitm-1",
-      "class": "esp32",
-      "vendor": "Espressif",
-      "model": "ESP32-C3-DevKitM-1",
+      "id": "gl-inet-mt300n-v2",
+      "class": "router",
+      "vendor": "GL.iNet",
+      "model": "GL-MT300N-V2 (Mango)",
       "hardware_revision": null,
       "mesh": {
         "kind": "candidate",
         "why": "bundled Sonic library seed; no device of this model has been observed yet"
       },
       "library_ids": [
-        "esp32-c3-devkitm-1"
+        "gl-inet-mt300n-v2"
       ],
       "identifiers": {},
       "support": {},
@@ -196,155 +335,31 @@
         "profile_fit": [],
         "firmware_lock": ""
       },
-      "procedure": "",
+      "procedure": "tech/devices/gl-inet-mt300n-v2.md",
       "references": [],
       "legacy_claims": {
         "capabilities": [
           "wifi-4",
-          "bluetooth-5.0",
-          "usb-uart",
-          "gpio",
-          "i2c",
-          "spi",
-          "risc-v",
-          "meshcore"
+          "ethernet",
+          "usb-2.0",
+          "openwrt",
+          "portable"
         ],
-        "cpu": "RISC-V 32-bit (single-core)",
-        "ram_mb": 4,
-        "storage_gb": 0,
-        "wifi_chip": "Built-in",
-        "bluetooth": true,
+        "cpu": "MediaTek MT7628",
+        "ram_mb": 128,
+        "storage_gb": 16,
+        "wifi_chip": "MediaTek MT7628",
+        "openwrt_support": true,
         "meshcore_support": true,
-        "ewaste_category": "recyclable",
-        "notes": "RISC-V based ESP32, low-cost mesh node"
+        "ewaste_category": "reusable",
+        "notes": "Tiny travel router, great for mesh nodes"
       },
       "verification": {
         "level": "unverified",
         "evidence": {
           "kind": "spec",
-          "source": "legacy-sonic-seed:esp32.yaml",
-          "revision": "sha256:308cc25cac8403ed607075b3e876b9937cfc1a8411972385fa9c34e18210ec40"
-        },
-        "at": "2026-12-01"
-      },
-      "caveats": [
-        "class, support and bindings not yet established",
-        "legacy_claims are the seed author's assertions, not verified attributes"
-      ]
-    },
-    {
-      "id": "lilygo-ttgo-t-display",
-      "class": "esp32",
-      "vendor": "LILYGO",
-      "model": "TTGO T-Display",
-      "hardware_revision": null,
-      "mesh": {
-        "kind": "candidate",
-        "why": "bundled Sonic library seed; no device of this model has been observed yet"
-      },
-      "library_ids": [
-        "lilygo-ttgo-t-display"
-      ],
-      "identifiers": {},
-      "support": {},
-      "bindings": [],
-      "provisioning": {
-        "flash_eligible": false,
-        "boot_from_usb": null,
-        "ventoy_compatible": null,
-        "profile_fit": [],
-        "firmware_lock": ""
-      },
-      "procedure": "",
-      "references": [],
-      "legacy_claims": {
-        "capabilities": [
-          "wifi-4",
-          "bluetooth-4.2",
-          "usb-uart",
-          "gpio",
-          "i2c",
-          "spi",
-          "display-135x240",
-          "meshcore"
-        ],
-        "cpu": "Xtensa LX6 (dual-core)",
-        "ram_mb": 8,
-        "storage_gb": 0,
-        "wifi_chip": "Built-in",
-        "bluetooth": true,
-        "meshcore_support": true,
-        "ewaste_category": "recyclable",
-        "notes": "ESP32 with built-in 1.14\" LCD, great for mesh status display"
-      },
-      "verification": {
-        "level": "unverified",
-        "evidence": {
-          "kind": "spec",
-          "source": "legacy-sonic-seed:esp32.yaml",
-          "revision": "sha256:308cc25cac8403ed607075b3e876b9937cfc1a8411972385fa9c34e18210ec40"
-        },
-        "at": "2026-12-01"
-      },
-      "caveats": [
-        "class, support and bindings not yet established",
-        "legacy_claims are the seed author's assertions, not verified attributes"
-      ]
-    },
-    {
-      "id": "m5stack-stick-c-plus",
-      "class": "esp32",
-      "vendor": "M5Stack",
-      "model": "Stick C Plus",
-      "hardware_revision": null,
-      "mesh": {
-        "kind": "candidate",
-        "why": "bundled Sonic library seed; no device of this model has been observed yet"
-      },
-      "library_ids": [
-        "m5stack-stick-c-plus"
-      ],
-      "identifiers": {},
-      "support": {},
-      "bindings": [],
-      "provisioning": {
-        "flash_eligible": false,
-        "boot_from_usb": null,
-        "ventoy_compatible": null,
-        "profile_fit": [],
-        "firmware_lock": ""
-      },
-      "procedure": "",
-      "references": [],
-      "legacy_claims": {
-        "capabilities": [
-          "wifi-4",
-          "bluetooth-4.2",
-          "usb-uart",
-          "gpio",
-          "i2c",
-          "spi",
-          "display-80x160",
-          "ir",
-          "imu",
-          "mic",
-          "meshcore"
-        ],
-        "cpu": "Xtensa LX6 (dual-core)",
-        "ram_mb": 8,
-        "storage_gb": 0,
-        "wifi_chip": "Built-in",
-        "bluetooth": true,
-        "meshcore_support": true,
-        "ewaste_category": "recyclable",
-        "notes": "ESP32 in a stick form factor with display, sensors, and IR"
-      },
-      "verification": {
-        "level": "unverified",
-        "evidence": {
-          "kind": "spec",
-          "source": "legacy-sonic-seed:esp32.yaml",
-          "revision": "sha256:308cc25cac8403ed607075b3e876b9937cfc1a8411972385fa9c34e18210ec40"
+          "source": "legacy-sonic-seed:routers.yaml",
+          "revision": "sha256:97f191fab926d28aec03c36f073252651143b3c45e90d813a41248d3deedc8ca"
         },
         "at": "2026-12-01"
       },
@@ -376,7 +391,7 @@
         "profile_fit": [],
         "firmware_lock": ""
       },
-      "procedure": "",
+      "procedure": "tech/devices/heltec-wifi-lora-32-v2.md",
       "references": [],
       "legacy_claims": {
         "capabilities": [
@@ -414,18 +429,16 @@
       ]
     },
     {
-      "id": "macbook-pro-m1-2020",
-      "class": "laptop",
+      "id": "imac-m2",
+      "class": "desktop",
       "vendor": "Apple",
-      "model": "MacBook Pro (13-inch, M1, 2020)",
+      "model": "iMac (M2)",
       "hardware_revision": null,
       "mesh": {
         "kind": "candidate",
-        "why": "bundled Sonic library seed; no device of this model has been observed yet"
+        "why": "in use: declared by the Wizard as one of three working machines"
       },
-      "library_ids": [
-        "macbook-pro-m1-2020"
-      ],
+      "library_ids": [],
       "identifiers": {},
       "support": {},
       "bindings": [],
@@ -433,54 +446,39 @@
         "flash_eligible": false,
         "boot_from_usb": null,
         "ventoy_compatible": null,
-        "profile_fit": [],
+        "profile_fit": [
+          "workstation"
+        ],
         "firmware_lock": ""
       },
-      "procedure": "",
+      "procedure": "tech/devices/imac-m2.md",
       "references": [],
-      "legacy_claims": {
-        "capabilities": [
-          "usb-c",
-          "thunderbolt",
-          "wifi-6",
-          "bluetooth-5.0",
-          "apple-silicon",
-          "uefi"
-        ],
-        "cpu": "Apple M1",
-        "ram_mb": 8192,
-        "storage_gb": 256,
-        "wifi_chip": "Broadcom BCM4387",
-        "bluetooth": true,
-        "notes": "First-gen Apple Silicon MacBook Pro"
-      },
+      "legacy_claims": {},
       "verification": {
         "level": "unverified",
         "evidence": {
-          "kind": "spec",
-          "source": "legacy-sonic-seed:pcs.yaml",
-          "revision": "sha256:10540df3dec3f14ed379116ff784c1c8e911d2f5b6da9b2c406f49dcfd043501"
+          "kind": "declared",
+          "source": "wizard declaration",
+          "at": "2026-12-01"
         },
         "at": "2026-12-01"
       },
       "caveats": [
-        "class, support and bindings not yet established",
-        "legacy_claims are the seed author's assertions, not verified attributes"
+        "not yet captured: model identifier and support facts need a device_capture run on the machine",
+        "Apple Silicon: uDos runs natively, no Linux install is wanted or needed"
       ]
     },
     {
-      "id": "macbook-pro-m3-2023",
-      "class": "laptop",
+      "id": "ipad",
+      "class": "tablet",
       "vendor": "Apple",
-      "model": "MacBook Pro (14-inch, M3 Pro, 2023)",
+      "model": "iPad",
       "hardware_revision": null,
       "mesh": {
         "kind": "candidate",
-        "why": "bundled Sonic library seed; no device of this model has been observed yet"
+        "why": "planned: declared as a uCore client device"
       },
-      "library_ids": [
-        "macbook-pro-m3-2023"
-      ],
+      "library_ids": [],
       "identifiers": {},
       "support": {},
       "bindings": [],
@@ -488,54 +486,39 @@
         "flash_eligible": false,
         "boot_from_usb": null,
         "ventoy_compatible": null,
-        "profile_fit": [],
+        "profile_fit": [
+          "browser-client"
+        ],
         "firmware_lock": ""
       },
-      "procedure": "",
+      "procedure": "tech/devices/ipad.md",
       "references": [],
-      "legacy_claims": {
-        "capabilities": [
-          "usb-c",
-          "thunderbolt-4",
-          "wifi-6e",
-          "bluetooth-5.3",
-          "apple-silicon",
-          "uefi"
-        ],
-        "cpu": "Apple M3 Pro",
-        "ram_mb": 18432,
-        "storage_gb": 512,
-        "wifi_chip": "Broadcom BCM4389",
-        "bluetooth": true,
-        "notes": "Current-gen Apple Silicon MacBook Pro"
-      },
+      "legacy_claims": {},
       "verification": {
         "level": "unverified",
         "evidence": {
-          "kind": "spec",
-          "source": "legacy-sonic-seed:pcs.yaml",
-          "revision": "sha256:10540df3dec3f14ed379116ff784c1c8e911d2f5b6da9b2c406f49dcfd043501"
+          "kind": "declared",
+          "source": "wizard declaration",
+          "at": "2026-12-01"
         },
         "at": "2026-12-01"
       },
       "caveats": [
-        "class, support and bindings not yet established",
-        "legacy_claims are the seed author's assertions, not verified attributes"
+        "client only: hosts uCore surfaces in a browser, does not run uDos",
+        "remote access is refused by default; the uCore API is loopback-only unless UCORE_ALLOW_REMOTE=1"
       ]
     },
     {
-      "id": "mac-mini-m2-2023",
-      "class": "pc",
+      "id": "ipad-pro",
+      "class": "tablet",
       "vendor": "Apple",
-      "model": "Mac Mini (M2, 2023)",
+      "model": "iPad Pro",
       "hardware_revision": null,
       "mesh": {
         "kind": "candidate",
-        "why": "bundled Sonic library seed; no device of this model has been observed yet"
+        "why": "planned: declared as a uCore client device"
       },
-      "library_ids": [
-        "mac-mini-m2-2023"
-      ],
+      "library_ids": [],
       "identifiers": {},
       "support": {},
       "bindings": [],
@@ -543,53 +526,40 @@
         "flash_eligible": false,
         "boot_from_usb": null,
         "ventoy_compatible": null,
-        "profile_fit": [],
+        "profile_fit": [
+          "browser-client"
+        ],
         "firmware_lock": ""
       },
-      "procedure": "",
+      "procedure": "tech/devices/ipad-pro.md",
       "references": [],
-      "legacy_claims": {
-        "capabilities": [
-          "usb-c",
-          "thunderbolt-4",
-          "wifi-6e",
-          "bluetooth-5.3",
-          "apple-silicon",
-          "uefi",
-          "hdmi"
-        ],
-        "cpu": "Apple M2",
-        "ram_mb": 8192,
-        "storage_gb": 256,
-        "bluetooth": true,
-        "notes": "Compact desktop, good for Sonic Beacon"
-      },
+      "legacy_claims": {},
       "verification": {
         "level": "unverified",
         "evidence": {
-          "kind": "spec",
-          "source": "legacy-sonic-seed:pcs.yaml",
-          "revision": "sha256:10540df3dec3f14ed379116ff784c1c8e911d2f5b6da9b2c406f49dcfd043501"
+          "kind": "declared",
+          "source": "wizard declaration",
+          "at": "2026-12-01"
         },
         "at": "2026-12-01"
       },
       "caveats": [
-        "class, support and bindings not yet established",
-        "legacy_claims are the seed author's assertions, not verified attributes"
+        "client only: hosts uCore surfaces in a browser, does not run uDos",
+        "remote access is refused by default; the uCore API is loopback-only unless UCORE_ALLOW_REMOTE=1"
       ]
     },
     {
-      "id": "thinkpad-x1-carbon-gen11",
-      "class": "laptop",
-      "vendor": "Lenovo",
-      "model": "ThinkPad X1 Carbon Gen 11",
+      "id": "lilygo-ttgo-t-display",
+      "class": "esp32",
+      "vendor": "LILYGO",
+      "model": "TTGO T-Display",
       "hardware_revision": null,
       "mesh": {
         "kind": "candidate",
         "why": "bundled Sonic library seed; no device of this model has been observed yet"
       },
       "library_ids": [
-        "thinkpad-x1-carbon-gen11"
+        "lilygo-ttgo-t-display"
       ],
       "identifiers": {},
       "support": {},
@@ -601,418 +571,34 @@
         "profile_fit": [],
         "firmware_lock": ""
       },
-      "procedure": "",
+      "procedure": "tech/devices/lilygo-ttgo-t-display.md",
       "references": [],
       "legacy_claims": {
         "capabilities": [
-          "usb-c",
-          "thunderbolt-4",
-          "wifi-6e",
-          "bluetooth-5.3",
-          "x86-64",
-          "uefi",
-          "tpm-2.0"
-        ],
-        "cpu": "Intel Core i7-1365U",
-        "ram_mb": 16384,
-        "storage_gb": 512,
-        "bluetooth": true,
-        "notes": "Excellent Linux compatibility"
-      },
-      "verification": {
-        "level": "unverified",
-        "evidence": {
-          "kind": "spec",
-          "source": "legacy-sonic-seed:pcs.yaml",
-          "revision": "sha256:10540df3dec3f14ed379116ff784c1c8e911d2f5b6da9b2c406f49dcfd043501"
-        },
-        "at": "2026-12-01"
-      },
-      "caveats": [
-        "class, support and bindings not yet established",
-        "legacy_claims are the seed author's assertions, not verified attributes"
-      ]
-    },
-    {
-      "id": "thinkpad-t480",
-      "class": "laptop",
-      "vendor": "Lenovo",
-      "model": "ThinkPad T480",
-      "hardware_revision": null,
-      "mesh": {
-        "kind": "candidate",
-        "why": "bundled Sonic library seed; no device of this model has been observed yet"
-      },
-      "library_ids": [
-        "thinkpad-t480"
-      ],
-      "identifiers": {},
-      "support": {},
-      "bindings": [],
-      "provisioning": {
-        "flash_eligible": false,
-        "boot_from_usb": null,
-        "ventoy_compatible": null,
-        "profile_fit": [],
-        "firmware_lock": ""
-      },
-      "procedure": "",
-      "references": [],
-      "legacy_claims": {
-        "capabilities": [
-          "usb-c",
-          "thunderbolt-3",
-          "wifi-5",
+          "wifi-4",
           "bluetooth-4.2",
-          "x86-64",
-          "uefi",
-          "tpm-2.0",
-          "ethernet"
-        ],
-        "cpu": "Intel Core i5-8350U",
-        "ram_mb": 16384,
-        "storage_gb": 256,
-        "bluetooth": true,
-        "openwrt_support": false,
-        "notes": "Popular Linux laptop, dual-battery design"
-      },
-      "verification": {
-        "level": "unverified",
-        "evidence": {
-          "kind": "spec",
-          "source": "legacy-sonic-seed:pcs.yaml",
-          "revision": "sha256:10540df3dec3f14ed379116ff784c1c8e911d2f5b6da9b2c406f49dcfd043501"
-        },
-        "at": "2026-12-01"
-      },
-      "caveats": [
-        "class, support and bindings not yet established",
-        "legacy_claims are the seed author's assertions, not verified attributes"
-      ]
-    },
-    {
-      "id": "dell-optiplex-7080",
-      "class": "pc",
-      "vendor": "Dell",
-      "model": "OptiPlex 7080 Micro",
-      "hardware_revision": null,
-      "mesh": {
-        "kind": "candidate",
-        "why": "bundled Sonic library seed; no device of this model has been observed yet"
-      },
-      "library_ids": [
-        "dell-optiplex-7080"
-      ],
-      "identifiers": {},
-      "support": {},
-      "bindings": [],
-      "provisioning": {
-        "flash_eligible": false,
-        "boot_from_usb": null,
-        "ventoy_compatible": null,
-        "profile_fit": [],
-        "firmware_lock": ""
-      },
-      "procedure": "",
-      "references": [],
-      "legacy_claims": {
-        "capabilities": [
-          "usb-c",
-          "wifi-6",
-          "bluetooth-5.1",
-          "x86-64",
-          "uefi",
-          "tpm-2.0",
-          "ethernet",
-          "displayport"
-        ],
-        "cpu": "Intel Core i7-10700T",
-        "ram_mb": 16384,
-        "storage_gb": 512,
-        "bluetooth": true,
-        "notes": "Small form factor, ideal for repurposing"
-      },
-      "verification": {
-        "level": "unverified",
-        "evidence": {
-          "kind": "spec",
-          "source": "legacy-sonic-seed:pcs.yaml",
-          "revision": "sha256:10540df3dec3f14ed379116ff784c1c8e911d2f5b6da9b2c406f49dcfd043501"
-        },
-        "at": "2026-12-01"
-      },
-      "caveats": [
-        "class, support and bindings not yet established",
-        "legacy_claims are the seed author's assertions, not verified attributes"
-      ]
-    },
-    {
-      "id": "raspberry-pi-5",
-      "class": "pc",
-      "vendor": "Raspberry Pi Foundation",
-      "model": "Raspberry Pi 5",
-      "hardware_revision": null,
-      "mesh": {
-        "kind": "candidate",
-        "why": "bundled Sonic library seed; no device of this model has been observed yet"
-      },
-      "library_ids": [
-        "raspberry-pi-5"
-      ],
-      "identifiers": {},
-      "support": {},
-      "bindings": [],
-      "provisioning": {
-        "flash_eligible": false,
-        "boot_from_usb": null,
-        "ventoy_compatible": null,
-        "profile_fit": [],
-        "firmware_lock": ""
-      },
-      "procedure": "",
-      "references": [],
-      "legacy_claims": {
-        "capabilities": [
-          "usb-c",
-          "usb-3.0",
-          "wifi-5",
-          "bluetooth-5.0",
-          "arm64",
+          "usb-uart",
           "gpio",
-          "uefi"
+          "i2c",
+          "spi",
+          "display-135x240",
+          "meshcore"
         ],
-        "cpu": "Broadcom BCM2712 (Cortex-A76)",
-        "ram_mb": 8192,
+        "cpu": "Xtensa LX6 (dual-core)",
+        "ram_mb": 8,
         "storage_gb": 0,
+        "wifi_chip": "Built-in",
         "bluetooth": true,
         "meshcore_support": true,
-        "notes": "Excellent for mesh networking nodes"
+        "ewaste_category": "recyclable",
+        "notes": "ESP32 with built-in 1.14\" LCD, great for mesh status display"
       },
       "verification": {
         "level": "unverified",
         "evidence": {
           "kind": "spec",
-          "source": "legacy-sonic-seed:pcs.yaml",
-          "revision": "sha256:10540df3dec3f14ed379116ff784c1c8e911d2f5b6da9b2c406f49dcfd043501"
-        },
-        "at": "2026-12-01"
-      },
-      "caveats": [
-        "class, support and bindings not yet established",
-        "legacy_claims are the seed author's assertions, not verified attributes"
-      ]
-    },
-    {
-      "id": "tp-link-archer-c7",
-      "class": "router",
-      "vendor": "TP-Link",
-      "model": "Archer C7 AC1750",
-      "hardware_revision": null,
-      "mesh": {
-        "kind": "candidate",
-        "why": "bundled Sonic library seed; no device of this model has been observed yet"
-      },
-      "library_ids": [
-        "tp-link-archer-c7"
-      ],
-      "identifiers": {},
-      "support": {},
-      "bindings": [],
-      "provisioning": {
-        "flash_eligible": false,
-        "boot_from_usb": null,
-        "ventoy_compatible": null,
-        "profile_fit": [],
-        "firmware_lock": ""
-      },
-      "procedure": "",
-      "references": [],
-      "legacy_claims": {
-        "capabilities": [
-          "wifi-5",
-          "gigabit-ethernet",
-          "usb-2.0",
-          "openwrt"
-        ],
-        "cpu": "Qualcomm Atheros QCA9558",
-        "ram_mb": 128,
-        "storage_gb": 16,
-        "wifi_chip": "Qualcomm Atheros QCA9880",
-        "openwrt_support": true,
-        "meshcore_support": true,
-        "ewaste_category": "reusable",
-        "notes": "Most popular OpenWrt router, excellent for Sonic Beacon"
-      },
-      "verification": {
-        "level": "unverified",
-        "evidence": {
-          "kind": "spec",
-          "source": "legacy-sonic-seed:routers.yaml",
-          "revision": "sha256:97f191fab926d28aec03c36f073252651143b3c45e90d813a41248d3deedc8ca"
-        },
-        "at": "2026-12-01"
-      },
-      "caveats": [
-        "class, support and bindings not yet established",
-        "legacy_claims are the seed author's assertions, not verified attributes"
-      ]
-    },
-    {
-      "id": "tp-link-archer-a7",
-      "class": "router",
-      "vendor": "TP-Link",
-      "model": "Archer A7 AC1750",
-      "hardware_revision": null,
-      "mesh": {
-        "kind": "candidate",
-        "why": "bundled Sonic library seed; no device of this model has been observed yet"
-      },
-      "library_ids": [
-        "tp-link-archer-a7"
-      ],
-      "identifiers": {},
-      "support": {},
-      "bindings": [],
-      "provisioning": {
-        "flash_eligible": false,
-        "boot_from_usb": null,
-        "ventoy_compatible": null,
-        "profile_fit": [],
-        "firmware_lock": ""
-      },
-      "procedure": "",
-      "references": [],
-      "legacy_claims": {
-        "capabilities": [
-          "wifi-5",
-          "gigabit-ethernet",
-          "usb-2.0",
-          "openwrt"
-        ],
-        "cpu": "Qualcomm Atheros QCA9563",
-        "ram_mb": 128,
-        "storage_gb": 16,
-        "wifi_chip": "Qualcomm Atheros QCA9882",
-        "openwrt_support": true,
-        "meshcore_support": true,
-        "ewaste_category": "reusable",
-        "notes": "Budget-friendly OpenWrt router"
-      },
-      "verification": {
-        "level": "unverified",
-        "evidence": {
-          "kind": "spec",
-          "source": "legacy-sonic-seed:routers.yaml",
-          "revision": "sha256:97f191fab926d28aec03c36f073252651143b3c45e90d813a41248d3deedc8ca"
-        },
-        "at": "2026-12-01"
-      },
-      "caveats": [
-        "class, support and bindings not yet established",
-        "legacy_claims are the seed author's assertions, not verified attributes"
-      ]
-    },
-    {
-      "id": "tp-link-archer-c6",
-      "class": "router",
-      "vendor": "TP-Link",
-      "model": "Archer C6 AC1200",
-      "hardware_revision": null,
-      "mesh": {
-        "kind": "candidate",
-        "why": "bundled Sonic library seed; no device of this model has been observed yet"
-      },
-      "library_ids": [
-        "tp-link-archer-c6"
-      ],
-      "identifiers": {},
-      "support": {},
-      "bindings": [],
-      "provisioning": {
-        "flash_eligible": false,
-        "boot_from_usb": null,
-        "ventoy_compatible": null,
-        "profile_fit": [],
-        "firmware_lock": ""
-      },
-      "procedure": "",
-      "references": [],
-      "legacy_claims": {
-        "capabilities": [
-          "wifi-5",
-          "gigabit-ethernet",
-          "openwrt"
-        ],
-        "cpu": "MediaTek MT7621",
-        "ram_mb": 128,
-        "storage_gb": 16,
-        "wifi_chip": "MediaTek MT7603 + MT7613",
-        "openwrt_support": true,
-        "meshcore_support": true,
-        "ewaste_category": "reusable",
-        "notes": "Good entry-level OpenWrt router"
-      },
-      "verification": {
-        "level": "unverified",
-        "evidence": {
-          "kind": "spec",
-          "source": "legacy-sonic-seed:routers.yaml",
-          "revision": "sha256:97f191fab926d28aec03c36f073252651143b3c45e90d813a41248d3deedc8ca"
-        },
-        "at": "2026-12-01"
-      },
-      "caveats": [
-        "class, support and bindings not yet established",
-        "legacy_claims are the seed author's assertions, not verified attributes"
-      ]
-    },
-    {
-      "id": "netgear-r7800",
-      "class": "router",
-      "vendor": "Netgear",
-      "model": "Nighthawk X4S R7800",
-      "hardware_revision": null,
-      "mesh": {
-        "kind": "candidate",
-        "why": "bundled Sonic library seed; no device of this model has been observed yet"
-      },
-      "library_ids": [
-        "netgear-r7800"
-      ],
-      "identifiers": {},
-      "support": {},
-      "bindings": [],
-      "provisioning": {
-        "flash_eligible": false,
-        "boot_from_usb": null,
-        "ventoy_compatible": null,
-        "profile_fit": [],
-        "firmware_lock": ""
-      },
-      "procedure": "",
-      "references": [],
-      "legacy_claims": {
-        "capabilities": [
-          "wifi-5",
-          "gigabit-ethernet",
-          "usb-3.0",
-          "openwrt"
-        ],
-        "cpu": "Qualcomm IPQ8065",
-        "ram_mb": 512,
-        "storage_gb": 128,
-        "wifi_chip": "Qualcomm Atheros QCA9984",
-        "openwrt_support": true,
-        "meshcore_support": true,
-        "ewaste_category": "reusable",
-        "notes": "High-performance OpenWrt router"
-      },
-      "verification": {
-        "level": "unverified",
-        "evidence": {
-          "kind": "spec",
-          "source": "legacy-sonic-seed:routers.yaml",
-          "revision": "sha256:97f191fab926d28aec03c36f073252651143b3c45e90d813a41248d3deedc8ca"
+          "source": "legacy-sonic-seed:esp32.yaml",
+          "revision": "sha256:308cc25cac8403ed607075b3e876b9937cfc1a8411972385fa9c34e18210ec40"
         },
         "at": "2026-12-01"
       },
@@ -1044,7 +630,7 @@
         "profile_fit": [],
         "firmware_lock": ""
       },
-      "procedure": "",
+      "procedure": "tech/devices/linksys-wrt3200acm.md",
       "references": [],
       "legacy_claims": {
         "capabilities": [
@@ -1078,17 +664,17 @@
       ]
     },
     {
-      "id": "gl-inet-mt300n-v2",
-      "class": "router",
-      "vendor": "GL.iNet",
-      "model": "GL-MT300N-V2 (Mango)",
+      "id": "m5stack-stick-c-plus",
+      "class": "esp32",
+      "vendor": "M5Stack",
+      "model": "Stick C Plus",
       "hardware_revision": null,
       "mesh": {
         "kind": "candidate",
         "why": "bundled Sonic library seed; no device of this model has been observed yet"
       },
       "library_ids": [
-        "gl-inet-mt300n-v2"
+        "m5stack-stick-c-plus"
       ],
       "identifiers": {},
       "support": {},
@@ -1100,140 +686,37 @@
         "profile_fit": [],
         "firmware_lock": ""
       },
-      "procedure": "",
+      "procedure": "tech/devices/m5stack-stick-c-plus.md",
       "references": [],
       "legacy_claims": {
         "capabilities": [
           "wifi-4",
-          "ethernet",
-          "usb-2.0",
-          "openwrt",
-          "portable"
+          "bluetooth-4.2",
+          "usb-uart",
+          "gpio",
+          "i2c",
+          "spi",
+          "display-80x160",
+          "ir",
+          "imu",
+          "mic",
+          "meshcore"
         ],
-        "cpu": "MediaTek MT7628",
-        "ram_mb": 128,
-        "storage_gb": 16,
-        "wifi_chip": "MediaTek MT7628",
-        "openwrt_support": true,
+        "cpu": "Xtensa LX6 (dual-core)",
+        "ram_mb": 8,
+        "storage_gb": 0,
+        "wifi_chip": "Built-in",
+        "bluetooth": true,
         "meshcore_support": true,
-        "ewaste_category": "reusable",
-        "notes": "Tiny travel router, great for mesh nodes"
+        "ewaste_category": "recyclable",
+        "notes": "ESP32 in a stick form factor with display, sensors, and IR"
       },
       "verification": {
         "level": "unverified",
         "evidence": {
           "kind": "spec",
-          "source": "legacy-sonic-seed:routers.yaml",
-          "revision": "sha256:97f191fab926d28aec03c36f073252651143b3c45e90d813a41248d3deedc8ca"
-        },
-        "at": "2026-12-01"
-      },
-      "caveats": [
-        "class, support and bindings not yet established",
-        "legacy_claims are the seed author's assertions, not verified attributes"
-      ]
-    },
-    {
-      "id": "gl-inet-b1300",
-      "class": "router",
-      "vendor": "GL.iNet",
-      "model": "GL-B1300 (Shadow)",
-      "hardware_revision": null,
-      "mesh": {
-        "kind": "candidate",
-        "why": "bundled Sonic library seed; no device of this model has been observed yet"
-      },
-      "library_ids": [
-        "gl-inet-b1300"
-      ],
-      "identifiers": {},
-      "support": {},
-      "bindings": [],
-      "provisioning": {
-        "flash_eligible": false,
-        "boot_from_usb": null,
-        "ventoy_compatible": null,
-        "profile_fit": [],
-        "firmware_lock": ""
-      },
-      "procedure": "",
-      "references": [],
-      "legacy_claims": {
-        "capabilities": [
-          "wifi-5",
-          "gigabit-ethernet",
-          "usb-3.0",
-          "openwrt",
-          "mesh"
-        ],
-        "cpu": "Qualcomm IPQ4029",
-        "ram_mb": 512,
-        "storage_gb": 32,
-        "wifi_chip": "Qualcomm QCA9984",
-        "openwrt_support": true,
-        "meshcore_support": true,
-        "ewaste_category": "reusable",
-        "notes": "Pre-flashed with OpenWrt, mesh-ready"
-      },
-      "verification": {
-        "level": "unverified",
-        "evidence": {
-          "kind": "spec",
-          "source": "legacy-sonic-seed:routers.yaml",
-          "revision": "sha256:97f191fab926d28aec03c36f073252651143b3c45e90d813a41248d3deedc8ca"
-        },
-        "at": "2026-12-01"
-      },
-      "caveats": [
-        "class, support and bindings not yet established",
-        "legacy_claims are the seed author's assertions, not verified attributes"
-      ]
-    },
-    {
-      "id": "ubiquiti-edgerouter-x",
-      "class": "router",
-      "vendor": "Ubiquiti",
-      "model": "EdgeRouter X",
-      "hardware_revision": null,
-      "mesh": {
-        "kind": "candidate",
-        "why": "bundled Sonic library seed; no device of this model has been observed yet"
-      },
-      "library_ids": [
-        "ubiquiti-edgerouter-x"
-      ],
-      "identifiers": {},
-      "support": {},
-      "bindings": [],
-      "provisioning": {
-        "flash_eligible": false,
-        "boot_from_usb": null,
-        "ventoy_compatible": null,
-        "profile_fit": [],
-        "firmware_lock": ""
-      },
-      "procedure": "",
-      "references": [],
-      "legacy_claims": {
-        "capabilities": [
-          "gigabit-ethernet",
-          "openwrt",
-          "poe"
-        ],
-        "cpu": "MediaTek MT7621",
-        "ram_mb": 256,
-        "storage_gb": 256,
-        "openwrt_support": true,
-        "meshcore_support": true,
-        "ewaste_category": "reusable",
-        "notes": "Wired router, excellent for Sonic Beacon backbone"
-      },
-      "verification": {
-        "level": "unverified",
-        "evidence": {
-          "kind": "spec",
-          "source": "legacy-sonic-seed:routers.yaml",
-          "revision": "sha256:97f191fab926d28aec03c36f073252651143b3c45e90d813a41248d3deedc8ca"
+          "source": "legacy-sonic-seed:esp32.yaml",
+          "revision": "sha256:308cc25cac8403ed607075b3e876b9937cfc1a8411972385fa9c34e18210ec40"
         },
         "at": "2026-12-01"
       },
@@ -1308,7 +791,7 @@
         "profile_fit": [],
         "firmware_lock": ""
       },
-      "procedure": "",
+      "procedure": "tech/devices/macbook-air.md",
       "references": [],
       "legacy_claims": {},
       "verification": {
@@ -1322,13 +805,175 @@
         "at": "2026-12-01"
       },
       "caveats": [
-        "observed once; verified needs a reproduced profile on this class",
         "observed once; verified needs a reproduced profile on this class"
       ],
       "platform": {
         "os": "darwin",
         "arch": "arm64"
       }
+    },
+    {
+      "id": "netgear-r7800",
+      "class": "router",
+      "vendor": "Netgear",
+      "model": "Nighthawk X4S R7800",
+      "hardware_revision": null,
+      "mesh": {
+        "kind": "candidate",
+        "why": "bundled Sonic library seed; no device of this model has been observed yet"
+      },
+      "library_ids": [
+        "netgear-r7800"
+      ],
+      "identifiers": {},
+      "support": {},
+      "bindings": [],
+      "provisioning": {
+        "flash_eligible": false,
+        "boot_from_usb": null,
+        "ventoy_compatible": null,
+        "profile_fit": [],
+        "firmware_lock": ""
+      },
+      "procedure": "tech/devices/netgear-r7800.md",
+      "references": [],
+      "legacy_claims": {
+        "capabilities": [
+          "wifi-5",
+          "gigabit-ethernet",
+          "usb-3.0",
+          "openwrt"
+        ],
+        "cpu": "Qualcomm IPQ8065",
+        "ram_mb": 512,
+        "storage_gb": 128,
+        "wifi_chip": "Qualcomm Atheros QCA9984",
+        "openwrt_support": true,
+        "meshcore_support": true,
+        "ewaste_category": "reusable",
+        "notes": "High-performance OpenWrt router"
+      },
+      "verification": {
+        "level": "unverified",
+        "evidence": {
+          "kind": "spec",
+          "source": "legacy-sonic-seed:routers.yaml",
+          "revision": "sha256:97f191fab926d28aec03c36f073252651143b3c45e90d813a41248d3deedc8ca"
+        },
+        "at": "2026-12-01"
+      },
+      "caveats": [
+        "class, support and bindings not yet established",
+        "legacy_claims are the seed author's assertions, not verified attributes"
+      ]
+    },
+    {
+      "id": "tp-link-archer-c7",
+      "class": "router",
+      "vendor": "TP-Link",
+      "model": "Archer C7 AC1750",
+      "hardware_revision": null,
+      "mesh": {
+        "kind": "candidate",
+        "why": "bundled Sonic library seed; no device of this model has been observed yet"
+      },
+      "library_ids": [
+        "tp-link-archer-c7"
+      ],
+      "identifiers": {},
+      "support": {},
+      "bindings": [],
+      "provisioning": {
+        "flash_eligible": false,
+        "boot_from_usb": null,
+        "ventoy_compatible": null,
+        "profile_fit": [],
+        "firmware_lock": ""
+      },
+      "procedure": "tech/devices/tp-link-archer-c7.md",
+      "references": [],
+      "legacy_claims": {
+        "capabilities": [
+          "wifi-5",
+          "gigabit-ethernet",
+          "usb-2.0",
+          "openwrt"
+        ],
+        "cpu": "Qualcomm Atheros QCA9558",
+        "ram_mb": 128,
+        "storage_gb": 16,
+        "wifi_chip": "Qualcomm Atheros QCA9880",
+        "openwrt_support": true,
+        "meshcore_support": true,
+        "ewaste_category": "reusable",
+        "notes": "Most popular OpenWrt router, excellent for Sonic Beacon"
+      },
+      "verification": {
+        "level": "unverified",
+        "evidence": {
+          "kind": "spec",
+          "source": "legacy-sonic-seed:routers.yaml",
+          "revision": "sha256:97f191fab926d28aec03c36f073252651143b3c45e90d813a41248d3deedc8ca"
+        },
+        "at": "2026-12-01"
+      },
+      "caveats": [
+        "class, support and bindings not yet established",
+        "legacy_claims are the seed author's assertions, not verified attributes"
+      ]
+    },
+    {
+      "id": "ubiquiti-edgerouter-x",
+      "class": "router",
+      "vendor": "Ubiquiti",
+      "model": "EdgeRouter X",
+      "hardware_revision": null,
+      "mesh": {
+        "kind": "candidate",
+        "why": "bundled Sonic library seed; no device of this model has been observed yet"
+      },
+      "library_ids": [
+        "ubiquiti-edgerouter-x"
+      ],
+      "identifiers": {},
+      "support": {},
+      "bindings": [],
+      "provisioning": {
+        "flash_eligible": false,
+        "boot_from_usb": null,
+        "ventoy_compatible": null,
+        "profile_fit": [],
+        "firmware_lock": ""
+      },
+      "procedure": "tech/devices/ubiquiti-edgerouter-x.md",
+      "references": [],
+      "legacy_claims": {
+        "capabilities": [
+          "gigabit-ethernet",
+          "openwrt",
+          "poe"
+        ],
+        "cpu": "MediaTek MT7621",
+        "ram_mb": 256,
+        "storage_gb": 256,
+        "openwrt_support": true,
+        "meshcore_support": true,
+        "ewaste_category": "reusable",
+        "notes": "Wired router, excellent for Sonic Beacon backbone"
+      },
+      "verification": {
+        "level": "unverified",
+        "evidence": {
+          "kind": "spec",
+          "source": "legacy-sonic-seed:routers.yaml",
+          "revision": "sha256:97f191fab926d28aec03c36f073252651143b3c45e90d813a41248d3deedc8ca"
+        },
+        "at": "2026-12-01"
+      },
+      "caveats": [
+        "class, support and bindings not yet established",
+        "legacy_claims are the seed author's assertions, not verified attributes"
+      ]
     }
   ]
 }

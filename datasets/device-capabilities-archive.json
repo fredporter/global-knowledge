@@ -1,0 +1,599 @@
+{
+  "schema": "udos.device.capabilities.archive/1",
+  "archived": [
+    {
+      "record": {
+        "id": "dell-optiplex-7080",
+        "class": "pc",
+        "vendor": "Dell",
+        "model": "OptiPlex 7080 Micro",
+        "hardware_revision": null,
+        "mesh": {
+          "kind": "candidate",
+          "why": "bundled Sonic library seed; no device of this model has been observed yet"
+        },
+        "library_ids": [
+          "dell-optiplex-7080"
+        ],
+        "identifiers": {},
+        "support": {},
+        "bindings": [],
+        "provisioning": {
+          "flash_eligible": false,
+          "boot_from_usb": null,
+          "ventoy_compatible": null,
+          "profile_fit": [],
+          "firmware_lock": ""
+        },
+        "procedure": "",
+        "references": [],
+        "legacy_claims": {
+          "capabilities": [
+            "usb-c",
+            "wifi-6",
+            "bluetooth-5.1",
+            "x86-64",
+            "uefi",
+            "tpm-2.0",
+            "ethernet",
+            "displayport"
+          ],
+          "cpu": "Intel Core i7-10700T",
+          "ram_mb": 16384,
+          "storage_gb": 512,
+          "bluetooth": true,
+          "notes": "Small form factor, ideal for repurposing"
+        },
+        "verification": {
+          "level": "unverified",
+          "evidence": {
+            "kind": "spec",
+            "source": "legacy-sonic-seed:pcs.yaml",
+            "revision": "sha256:10540df3dec3f14ed379116ff784c1c8e911d2f5b6da9b2c406f49dcfd043501"
+          },
+          "at": "2026-12-01"
+        },
+        "caveats": [
+          "class, support and bindings not yet established",
+          "legacy_claims are the seed author's assertions, not verified attributes"
+        ]
+      },
+      "archived_at": "2026-12-01",
+      "reason": "strip back to the working set: three machines, small tech, chipset-diverse routers"
+    },
+    {
+      "record": {
+        "id": "gl-inet-b1300",
+        "class": "router",
+        "vendor": "GL.iNet",
+        "model": "GL-B1300 (Shadow)",
+        "hardware_revision": null,
+        "mesh": {
+          "kind": "candidate",
+          "why": "bundled Sonic library seed; no device of this model has been observed yet"
+        },
+        "library_ids": [
+          "gl-inet-b1300"
+        ],
+        "identifiers": {},
+        "support": {},
+        "bindings": [],
+        "provisioning": {
+          "flash_eligible": false,
+          "boot_from_usb": null,
+          "ventoy_compatible": null,
+          "profile_fit": [],
+          "firmware_lock": ""
+        },
+        "procedure": "",
+        "references": [],
+        "legacy_claims": {
+          "capabilities": [
+            "wifi-5",
+            "gigabit-ethernet",
+            "usb-3.0",
+            "openwrt",
+            "mesh"
+          ],
+          "cpu": "Qualcomm IPQ4029",
+          "ram_mb": 512,
+          "storage_gb": 32,
+          "wifi_chip": "Qualcomm QCA9984",
+          "openwrt_support": true,
+          "meshcore_support": true,
+          "ewaste_category": "reusable",
+          "notes": "Pre-flashed with OpenWrt, mesh-ready"
+        },
+        "verification": {
+          "level": "unverified",
+          "evidence": {
+            "kind": "spec",
+            "source": "legacy-sonic-seed:routers.yaml",
+            "revision": "sha256:97f191fab926d28aec03c36f073252651143b3c45e90d813a41248d3deedc8ca"
+          },
+          "at": "2026-12-01"
+        },
+        "caveats": [
+          "class, support and bindings not yet established",
+          "legacy_claims are the seed author's assertions, not verified attributes"
+        ]
+      },
+      "archived_at": "2026-12-01",
+      "reason": "strip back to the working set: three machines, small tech, chipset-diverse routers"
+    },
+    {
+      "record": {
+        "id": "mac-mini-m2-2023",
+        "class": "pc",
+        "vendor": "Apple",
+        "model": "Mac Mini (M2, 2023)",
+        "hardware_revision": null,
+        "mesh": {
+          "kind": "candidate",
+          "why": "bundled Sonic library seed; no device of this model has been observed yet"
+        },
+        "library_ids": [
+          "mac-mini-m2-2023"
+        ],
+        "identifiers": {},
+        "support": {},
+        "bindings": [],
+        "provisioning": {
+          "flash_eligible": false,
+          "boot_from_usb": null,
+          "ventoy_compatible": null,
+          "profile_fit": [],
+          "firmware_lock": ""
+        },
+        "procedure": "",
+        "references": [],
+        "legacy_claims": {
+          "capabilities": [
+            "usb-c",
+            "thunderbolt-4",
+            "wifi-6e",
+            "bluetooth-5.3",
+            "apple-silicon",
+            "uefi",
+            "hdmi"
+          ],
+          "cpu": "Apple M2",
+          "ram_mb": 8192,
+          "storage_gb": 256,
+          "bluetooth": true,
+          "notes": "Compact desktop, good for Sonic Beacon"
+        },
+        "verification": {
+          "level": "unverified",
+          "evidence": {
+            "kind": "spec",
+            "source": "legacy-sonic-seed:pcs.yaml",
+            "revision": "sha256:10540df3dec3f14ed379116ff784c1c8e911d2f5b6da9b2c406f49dcfd043501"
+          },
+          "at": "2026-12-01"
+        },
+        "caveats": [
+          "class, support and bindings not yet established",
+          "legacy_claims are the seed author's assertions, not verified attributes"
+        ]
+      },
+      "archived_at": "2026-12-01",
+      "reason": "strip back to the working set: three machines, small tech, chipset-diverse routers"
+    },
+    {
+      "record": {
+        "id": "macbook-pro-m1-2020",
+        "class": "laptop",
+        "vendor": "Apple",
+        "model": "MacBook Pro (13-inch, M1, 2020)",
+        "hardware_revision": null,
+        "mesh": {
+          "kind": "candidate",
+          "why": "bundled Sonic library seed; no device of this model has been observed yet"
+        },
+        "library_ids": [
+          "macbook-pro-m1-2020"
+        ],
+        "identifiers": {},
+        "support": {},
+        "bindings": [],
+        "provisioning": {
+          "flash_eligible": false,
+          "boot_from_usb": null,
+          "ventoy_compatible": null,
+          "profile_fit": [],
+          "firmware_lock": ""
+        },
+        "procedure": "",
+        "references": [],
+        "legacy_claims": {
+          "capabilities": [
+            "usb-c",
+            "thunderbolt",
+            "wifi-6",
+            "bluetooth-5.0",
+            "apple-silicon",
+            "uefi"
+          ],
+          "cpu": "Apple M1",
+          "ram_mb": 8192,
+          "storage_gb": 256,
+          "wifi_chip": "Broadcom BCM4387",
+          "bluetooth": true,
+          "notes": "First-gen Apple Silicon MacBook Pro"
+        },
+        "verification": {
+          "level": "unverified",
+          "evidence": {
+            "kind": "spec",
+            "source": "legacy-sonic-seed:pcs.yaml",
+            "revision": "sha256:10540df3dec3f14ed379116ff784c1c8e911d2f5b6da9b2c406f49dcfd043501"
+          },
+          "at": "2026-12-01"
+        },
+        "caveats": [
+          "class, support and bindings not yet established",
+          "legacy_claims are the seed author's assertions, not verified attributes"
+        ]
+      },
+      "archived_at": "2026-12-01",
+      "reason": "strip back to the working set: three machines, small tech, chipset-diverse routers"
+    },
+    {
+      "record": {
+        "id": "macbook-pro-m3-2023",
+        "class": "laptop",
+        "vendor": "Apple",
+        "model": "MacBook Pro (14-inch, M3 Pro, 2023)",
+        "hardware_revision": null,
+        "mesh": {
+          "kind": "candidate",
+          "why": "bundled Sonic library seed; no device of this model has been observed yet"
+        },
+        "library_ids": [
+          "macbook-pro-m3-2023"
+        ],
+        "identifiers": {},
+        "support": {},
+        "bindings": [],
+        "provisioning": {
+          "flash_eligible": false,
+          "boot_from_usb": null,
+          "ventoy_compatible": null,
+          "profile_fit": [],
+          "firmware_lock": ""
+        },
+        "procedure": "",
+        "references": [],
+        "legacy_claims": {
+          "capabilities": [
+            "usb-c",
+            "thunderbolt-4",
+            "wifi-6e",
+            "bluetooth-5.3",
+            "apple-silicon",
+            "uefi"
+          ],
+          "cpu": "Apple M3 Pro",
+          "ram_mb": 18432,
+          "storage_gb": 512,
+          "wifi_chip": "Broadcom BCM4389",
+          "bluetooth": true,
+          "notes": "Current-gen Apple Silicon MacBook Pro"
+        },
+        "verification": {
+          "level": "unverified",
+          "evidence": {
+            "kind": "spec",
+            "source": "legacy-sonic-seed:pcs.yaml",
+            "revision": "sha256:10540df3dec3f14ed379116ff784c1c8e911d2f5b6da9b2c406f49dcfd043501"
+          },
+          "at": "2026-12-01"
+        },
+        "caveats": [
+          "class, support and bindings not yet established",
+          "legacy_claims are the seed author's assertions, not verified attributes"
+        ]
+      },
+      "archived_at": "2026-12-01",
+      "reason": "strip back to the working set: three machines, small tech, chipset-diverse routers"
+    },
+    {
+      "record": {
+        "id": "raspberry-pi-5",
+        "class": "pc",
+        "vendor": "Raspberry Pi Foundation",
+        "model": "Raspberry Pi 5",
+        "hardware_revision": null,
+        "mesh": {
+          "kind": "candidate",
+          "why": "bundled Sonic library seed; no device of this model has been observed yet"
+        },
+        "library_ids": [
+          "raspberry-pi-5"
+        ],
+        "identifiers": {},
+        "support": {},
+        "bindings": [],
+        "provisioning": {
+          "flash_eligible": false,
+          "boot_from_usb": null,
+          "ventoy_compatible": null,
+          "profile_fit": [],
+          "firmware_lock": ""
+        },
+        "procedure": "",
+        "references": [],
+        "legacy_claims": {
+          "capabilities": [
+            "usb-c",
+            "usb-3.0",
+            "wifi-5",
+            "bluetooth-5.0",
+            "arm64",
+            "gpio",
+            "uefi"
+          ],
+          "cpu": "Broadcom BCM2712 (Cortex-A76)",
+          "ram_mb": 8192,
+          "storage_gb": 0,
+          "bluetooth": true,
+          "meshcore_support": true,
+          "notes": "Excellent for mesh networking nodes"
+        },
+        "verification": {
+          "level": "unverified",
+          "evidence": {
+            "kind": "spec",
+            "source": "legacy-sonic-seed:pcs.yaml",
+            "revision": "sha256:10540df3dec3f14ed379116ff784c1c8e911d2f5b6da9b2c406f49dcfd043501"
+          },
+          "at": "2026-12-01"
+        },
+        "caveats": [
+          "class, support and bindings not yet established",
+          "legacy_claims are the seed author's assertions, not verified attributes"
+        ]
+      },
+      "archived_at": "2026-12-01",
+      "reason": "strip back to the working set: three machines, small tech, chipset-diverse routers"
+    },
+    {
+      "record": {
+        "id": "thinkpad-t480",
+        "class": "laptop",
+        "vendor": "Lenovo",
+        "model": "ThinkPad T480",
+        "hardware_revision": null,
+        "mesh": {
+          "kind": "candidate",
+          "why": "bundled Sonic library seed; no device of this model has been observed yet"
+        },
+        "library_ids": [
+          "thinkpad-t480"
+        ],
+        "identifiers": {},
+        "support": {},
+        "bindings": [],
+        "provisioning": {
+          "flash_eligible": false,
+          "boot_from_usb": null,
+          "ventoy_compatible": null,
+          "profile_fit": [],
+          "firmware_lock": ""
+        },
+        "procedure": "",
+        "references": [],
+        "legacy_claims": {
+          "capabilities": [
+            "usb-c",
+            "thunderbolt-3",
+            "wifi-5",
+            "bluetooth-4.2",
+            "x86-64",
+            "uefi",
+            "tpm-2.0",
+            "ethernet"
+          ],
+          "cpu": "Intel Core i5-8350U",
+          "ram_mb": 16384,
+          "storage_gb": 256,
+          "bluetooth": true,
+          "openwrt_support": false,
+          "notes": "Popular Linux laptop, dual-battery design"
+        },
+        "verification": {
+          "level": "unverified",
+          "evidence": {
+            "kind": "spec",
+            "source": "legacy-sonic-seed:pcs.yaml",
+            "revision": "sha256:10540df3dec3f14ed379116ff784c1c8e911d2f5b6da9b2c406f49dcfd043501"
+          },
+          "at": "2026-12-01"
+        },
+        "caveats": [
+          "class, support and bindings not yet established",
+          "legacy_claims are the seed author's assertions, not verified attributes"
+        ]
+      },
+      "archived_at": "2026-12-01",
+      "reason": "strip back to the working set: three machines, small tech, chipset-diverse routers"
+    },
+    {
+      "record": {
+        "id": "thinkpad-x1-carbon-gen11",
+        "class": "laptop",
+        "vendor": "Lenovo",
+        "model": "ThinkPad X1 Carbon Gen 11",
+        "hardware_revision": null,
+        "mesh": {
+          "kind": "candidate",
+          "why": "bundled Sonic library seed; no device of this model has been observed yet"
+        },
+        "library_ids": [
+          "thinkpad-x1-carbon-gen11"
+        ],
+        "identifiers": {},
+        "support": {},
+        "bindings": [],
+        "provisioning": {
+          "flash_eligible": false,
+          "boot_from_usb": null,
+          "ventoy_compatible": null,
+          "profile_fit": [],
+          "firmware_lock": ""
+        },
+        "procedure": "",
+        "references": [],
+        "legacy_claims": {
+          "capabilities": [
+            "usb-c",
+            "thunderbolt-4",
+            "wifi-6e",
+            "bluetooth-5.3",
+            "x86-64",
+            "uefi",
+            "tpm-2.0"
+          ],
+          "cpu": "Intel Core i7-1365U",
+          "ram_mb": 16384,
+          "storage_gb": 512,
+          "bluetooth": true,
+          "notes": "Excellent Linux compatibility"
+        },
+        "verification": {
+          "level": "unverified",
+          "evidence": {
+            "kind": "spec",
+            "source": "legacy-sonic-seed:pcs.yaml",
+            "revision": "sha256:10540df3dec3f14ed379116ff784c1c8e911d2f5b6da9b2c406f49dcfd043501"
+          },
+          "at": "2026-12-01"
+        },
+        "caveats": [
+          "class, support and bindings not yet established",
+          "legacy_claims are the seed author's assertions, not verified attributes"
+        ]
+      },
+      "archived_at": "2026-12-01",
+      "reason": "strip back to the working set: three machines, small tech, chipset-diverse routers"
+    },
+    {
+      "record": {
+        "id": "tp-link-archer-a7",
+        "class": "router",
+        "vendor": "TP-Link",
+        "model": "Archer A7 AC1750",
+        "hardware_revision": null,
+        "mesh": {
+          "kind": "candidate",
+          "why": "bundled Sonic library seed; no device of this model has been observed yet"
+        },
+        "library_ids": [
+          "tp-link-archer-a7"
+        ],
+        "identifiers": {},
+        "support": {},
+        "bindings": [],
+        "provisioning": {
+          "flash_eligible": false,
+          "boot_from_usb": null,
+          "ventoy_compatible": null,
+          "profile_fit": [],
+          "firmware_lock": ""
+        },
+        "procedure": "",
+        "references": [],
+        "legacy_claims": {
+          "capabilities": [
+            "wifi-5",
+            "gigabit-ethernet",
+            "usb-2.0",
+            "openwrt"
+          ],
+          "cpu": "Qualcomm Atheros QCA9563",
+          "ram_mb": 128,
+          "storage_gb": 16,
+          "wifi_chip": "Qualcomm Atheros QCA9882",
+          "openwrt_support": true,
+          "meshcore_support": true,
+          "ewaste_category": "reusable",
+          "notes": "Budget-friendly OpenWrt router"
+        },
+        "verification": {
+          "level": "unverified",
+          "evidence": {
+            "kind": "spec",
+            "source": "legacy-sonic-seed:routers.yaml",
+            "revision": "sha256:97f191fab926d28aec03c36f073252651143b3c45e90d813a41248d3deedc8ca"
+          },
+          "at": "2026-12-01"
+        },
+        "caveats": [
+          "class, support and bindings not yet established",
+          "legacy_claims are the seed author's assertions, not verified attributes"
+        ]
+      },
+      "archived_at": "2026-12-01",
+      "reason": "strip back to the working set: three machines, small tech, chipset-diverse routers"
+    },
+    {
+      "record": {
+        "id": "tp-link-archer-c6",
+        "class": "router",
+        "vendor": "TP-Link",
+        "model": "Archer C6 AC1200",
+        "hardware_revision": null,
+        "mesh": {
+          "kind": "candidate",
+          "why": "bundled Sonic library seed; no device of this model has been observed yet"
+        },
+        "library_ids": [
+          "tp-link-archer-c6"
+        ],
+        "identifiers": {},
+        "support": {},
+        "bindings": [],
+        "provisioning": {
+          "flash_eligible": false,
+          "boot_from_usb": null,
+          "ventoy_compatible": null,
+          "profile_fit": [],
+          "firmware_lock": ""
+        },
+        "procedure": "",
+        "references": [],
+        "legacy_claims": {
+          "capabilities": [
+            "wifi-5",
+            "gigabit-ethernet",
+            "openwrt"
+          ],
+          "cpu": "MediaTek MT7621",
+          "ram_mb": 128,
+          "storage_gb": 16,
+          "wifi_chip": "MediaTek MT7603 + MT7613",
+          "openwrt_support": true,
+          "meshcore_support": true,
+          "ewaste_category": "reusable",
+          "notes": "Good entry-level OpenWrt router"
+        },
+        "verification": {
+          "level": "unverified",
+          "evidence": {
+            "kind": "spec",
+            "source": "legacy-sonic-seed:routers.yaml",
+            "revision": "sha256:97f191fab926d28aec03c36f073252651143b3c45e90d813a41248d3deedc8ca"
+          },
+          "at": "2026-12-01"
+        },
+        "caveats": [
+          "class, support and bindings not yet established",
+          "legacy_claims are the seed author's assertions, not verified attributes"
+        ]
+      },
+      "archived_at": "2026-12-01",
+      "reason": "strip back to the working set: three machines, small tech, chipset-diverse routers"
+    }
+  ]
+}
