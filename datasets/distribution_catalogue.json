@@ -51,7 +51,7 @@
     {
       "id": "linuxmint",
       "title": "Linux Mint",
-      "summary": "Bootable Linux Mint media for Sonic revival profiles",
+      "summary": "Linux Mint media as the Linux base for uCore: bootable revival images for the cinnamon-full and xfce-light Sonic profiles",
       "provenance": "upstream",
       "license": "Various (distribution media)",
       "upstream_url": "https://linuxmint.com/download.php",
@@ -59,14 +59,34 @@
         {
           "id": "linuxmint-cinnamon-full",
           "treatment": "authentic",
-          "status": "research",
+          "status": "verified",
           "media_policy": "bundled",
-          "resolved_ref": "unpinned",
+          "resolved_ref": "22.3",
           "capsules": [
             {
               "id": "mint-cinnamon-iso",
-              "kind": "image",
-              "version": "unpinned"
+              "kind": "iso",
+              "version": "22.3",
+              "file_name": "linuxmint-22.3-cinnamon-64bit.iso",
+              "sha256": "a081ab202cfda17f6924128dbd2de8b63518ac0531bcfe3f1a1b88097c459bd4",
+              "bytes": 3091660800
+            }
+          ]
+        },
+        {
+          "id": "linuxmint-xfce-light",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "22.3",
+          "capsules": [
+            {
+              "id": "mint-xfce-iso",
+              "kind": "iso",
+              "version": "22.3",
+              "file_name": "linuxmint-22.3-xfce-64bit.iso",
+              "sha256": "45a835b5dddaf40e84d776549e0b19b3fbd49673b6cc6434ebddbfcd217df776",
+              "bytes": 3033710592
             }
           ]
         }
