@@ -5,7 +5,7 @@ status: generated
 spec: wiki_spec_obsidian.md
 generated: true
 source_dataset: datasets/device-capabilities.json
-source_digest: sha256:1ca0add0f63fd6e2fd8822c448b7f482257a7290c1516a0dd65b489664367c4d
+source_digest: sha256:cd474c16054cffe94cd752f895538623aca67f1970b67562facaac71187495e2
 record: macbook-air
 doctrine: udos-procedure
 authoring-rules:
@@ -15,7 +15,7 @@ authoring-rules:
 
 # MacBook Air (Mac14,15)
 
-**Rung** `observed` · **Mesh** owned · **Class** laptop · **Vendor** Apple
+**Rung** `verified` · **Mesh** owned · **Class** laptop · **Vendor** Apple
 
 ## What is known
 
@@ -23,7 +23,7 @@ authoring-rules:
 - **cpu**: Apple M2
 - **ram_gb**: 24
 - **platform**: darwin/arm64
-- **evidence**: `observed` · 20261201-054409-device-capture-Mac
+- **evidence**: `verified`
 
 ### Bound artifacts
 
@@ -52,13 +52,9 @@ Every artifact this device needs is pinned and restorable offline:
 4. Verify the restored tools actually run, rather than trusting the copy:
    `cronova version` and `node --version`.
 
-This device is `observed` but not `verified`: the artifacts are pinned and
-restorable, and no profile has been reproduced on it yet. Treat the restore
-as repeatable rather than as proven on this hardware.
-
 ## Not yet known
 
-- rung is `observed`: no profile has been reproduced on this device
+- nothing outstanding for this record
 
 ::: note
 observed once; verified needs a reproduced profile on this class

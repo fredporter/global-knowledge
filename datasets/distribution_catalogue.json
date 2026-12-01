@@ -41,6 +41,33 @@
       ]
     },
     {
+      "id": "bedstead",
+      "title": "Bedstead (teletext font)",
+      "summary": "Bedstead (teletext font), adopted into the Depot as an offline-restorable artifact",
+      "provenance": "local-asset",
+      "license": "Public domain (Bedstead by Ben Harris)",
+      "upstream_url": "https://bjh21.me.uk/bedstead/",
+      "editions": [
+        {
+          "id": "bedstead-3.261",
+          "treatment": "authentic",
+          "status": "release",
+          "media_policy": "bundled",
+          "resolved_ref": "3.261",
+          "capsules": [
+            {
+              "id": "bedstead-3.261",
+              "kind": "package",
+              "version": "3.261",
+              "file_name": "bedstead-3.261.zip",
+              "sha256": "697b61ef9236031d45456d3dd5469feab7801a4a711a236f210d31d4dfaecac3",
+              "size_bytes": 1690374
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "cline",
       "title": "Cline CLI",
       "summary": "Cline coding agent CLI used for bounded development rounds and uCore Developer work",
@@ -390,6 +417,62 @@
               "sha256": "bfcc1bcbad279b13a516c446a75b3c58b6904b45d57a1951411015e50b751a80",
               "bytes": 4533784,
               "platform": "darwin-arm64"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retro-fonts",
+      "title": "Retro font set (teletext, C64, ZX, VGA, emoji)",
+      "summary": "Retro font set (teletext, C64, ZX, VGA, emoji), adopted into the Depot as an offline-restorable artifact",
+      "provenance": "local-asset",
+      "license": "Mixed: see font metadata",
+      "upstream_url": "",
+      "editions": [
+        {
+          "id": "retro-fonts",
+          "treatment": "authentic",
+          "status": "release",
+          "media_policy": "bundled",
+          "resolved_ref": "1",
+          "capsules": [
+            {
+              "id": "retro-fonts",
+              "kind": "asset-bundle",
+              "version": "1",
+              "file_name": "artifacts/asset/fonts",
+              "sha256": "d83e63774f8e34156a33b1bedc29e311423561cdfe41e92eddd7fa28605f68ce",
+              "files": 12,
+              "size_bytes": 14039402
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sonic-font-collection",
+      "title": "Sonic font collection (curated, with manifest)",
+      "summary": "Sonic font collection (curated, with manifest), adopted into the Depot as an offline-restorable artifact",
+      "provenance": "local-asset",
+      "license": "Mixed: see CREDITS.md",
+      "upstream_url": "",
+      "editions": [
+        {
+          "id": "sonic-font-collection",
+          "treatment": "authentic",
+          "status": "release",
+          "media_policy": "bundled",
+          "resolved_ref": "1",
+          "capsules": [
+            {
+              "id": "sonic-font-collection",
+              "kind": "asset-bundle",
+              "version": "1",
+              "file_name": "artifacts/asset/fonts-retro",
+              "sha256": "f741b168228123b7e825458fc988220f08f5efb4389256adef0d51c24622a2a6",
+              "files": 27,
+              "size_bytes": 9319070
             }
           ]
         }

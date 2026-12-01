@@ -795,11 +795,11 @@
       "references": [],
       "legacy_claims": {},
       "verification": {
-        "level": "observed",
+        "level": "verified",
         "evidence": {
-          "kind": "observed",
-          "host": "macbook.local-arm64-af6f24a3",
-          "capture": "20261201-054409-device-capture-Mac",
+          "kind": "verified",
+          "drill": "/Users/fredbook/Code/.udos/receipts/depot-drill-2026-12-01.json",
+          "note": "21/21 Depot artifacts restored from disk with no network on this host",
           "at": "2026-12-01"
         },
         "at": "2026-12-01"

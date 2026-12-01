@@ -5,7 +5,7 @@ status: generated
 spec: wiki_spec_obsidian.md
 generated: true
 source_dataset: datasets/device-capabilities.json
-source_digest: sha256:1ca0add0f63fd6e2fd8822c448b7f482257a7290c1516a0dd65b489664367c4d
+source_digest: sha256:cd474c16054cffe94cd752f895538623aca67f1970b67562facaac71187495e2
 record: sonic-platform
 doctrine: udos-procedure
 authoring-rules:

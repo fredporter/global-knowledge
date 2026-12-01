@@ -46,6 +46,22 @@
       "doc": "tech/software-library.md"
     },
     {
+      "id": "bedstead-3.261",
+      "kind": "artifact",
+      "title": "Bedstead (teletext font) 3.261",
+      "summary": "Bedstead (teletext font), adopted into the Depot as an offline-restorable artifact",
+      "status": "in-depot",
+      "version": "3.261",
+      "licence": "Public domain (Bedstead by Ben Harris)",
+      "digest": "697b61ef9236031d45456d3dd5469feab7801a4a711a236f210d31d4dfaecac3",
+      "bytes": 0,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "bedstead-3.261"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
       "id": "cline-3.0.76",
       "kind": "artifact",
       "title": "Cline CLI 3.0.76",
@@ -266,6 +282,38 @@
       "source": {
         "kind": "depot-capsule",
         "ref": "pnpm-10.33.0"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "retro-fonts",
+      "kind": "artifact",
+      "title": "Retro font set (teletext, C64, ZX, VGA, emoji) 1",
+      "summary": "Retro font set (teletext, C64, ZX, VGA, emoji), adopted into the Depot as an offline-restorable artifact",
+      "status": "in-depot",
+      "version": "1",
+      "licence": "Mixed: see font metadata",
+      "digest": "d83e63774f8e34156a33b1bedc29e311423561cdfe41e92eddd7fa28605f68ce",
+      "bytes": 0,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "retro-fonts"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "sonic-font-collection",
+      "kind": "artifact",
+      "title": "Sonic font collection (curated, with manifest) 1",
+      "summary": "Sonic font collection (curated, with manifest), adopted into the Depot as an offline-restorable artifact",
+      "status": "in-depot",
+      "version": "1",
+      "licence": "Mixed: see CREDITS.md",
+      "digest": "f741b168228123b7e825458fc988220f08f5efb4389256adef0d51c24622a2a6",
+      "bytes": 0,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "sonic-font-collection"
       },
       "doc": "tech/software-library.md"
     },
