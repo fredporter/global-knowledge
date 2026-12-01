@@ -234,6 +234,60 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ventoy",
+      "title": "Ventoy",
+      "summary": "Boot provider for uDOS media: unmodified upstream release, used as-is by the Sonic skin",
+      "provenance": "upstream",
+      "license": "GPLv3+ (bundled components carry their own notices)",
+      "upstream_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-linux.tar.gz",
+      "editions": [
+        {
+          "id": "ventoy-1.1.18",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "1.1.18",
+          "capsules": [
+            {
+              "id": "ventoy-1.1.18-linux",
+              "kind": "tool",
+              "version": "1.1.18",
+              "file_name": "ventoy-1.1.18-linux.tar.gz",
+              "sha256": "d86ff9de63d94c8b8f1f6b14d23c55af4b88e8207bf2893890892a6a97b1ad54",
+              "bytes": 20320548
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sonic-ventoy-skin",
+      "title": "Sonic boot skin",
+      "summary": "uDOS menu, theme and wording for Ventoy; requires the pinned ventoy-1.1.18-linux artifact",
+      "provenance": "ecosystem",
+      "license": "MIT",
+      "upstream_url": "https://github.com/fredporter/SonicScrewdriver",
+      "editions": [
+        {
+          "id": "sonic-ventoy-skin-1.1.18",
+          "treatment": "adapted",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "1.1.18",
+          "capsules": [
+            {
+              "id": "sonic-ventoy-skin-1.1.18",
+              "kind": "package",
+              "version": "1.1.18",
+              "file_name": "sonic-ventoy-skin-1.1.18.tar.gz",
+              "sha256": "51c8a7974614e40b53741e32cf77373f6bd591fe5a5e65c93a472529f21124c3",
+              "bytes": 1947
+            }
+          ]
+        }
+      ]
     }
   ],
   "managed_lanes": [
@@ -256,7 +310,21 @@
       "owner": "uCore",
       "root": "$UDOS_HOME/toolchains",
       "retained": false,
-      "note": "Shared compiler and runtime homes; rebuilt from their own pins."
+      "note": "Shared compiler and runtime homes; rebuilt from their own pins. Digests come from the upstream SHASUMS256.txt (Node) and the registry tarball (pnpm), so the lane is verifiable without copying the archives into the Depot.",
+      "digest_required": true,
+      "digests": {
+        "node-22.23.1-darwin-arm64.tar.gz": "ef28d8fab2c0e4314522d4bb1b7173270aa3937e93b92cb7de79c112ac1fa953",
+        "pnpm-10.33.0.tgz": "bfcc1bcbad279b13a516c446a75b3c58b6904b45d57a1951411015e50b751a80"
+      },
+      "installed": [
+        {
+          "id": "node-22.23.1",
+          "version": "22.23.1",
+          "path": "$UDOS_HOME/toolchains/node-22.23.1",
+          "bytes": 195885056,
+          "verified_by": "running bin/node --version and comparing to the version in the archive name"
+        }
+      ]
     }
   ]
 }
