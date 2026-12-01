@@ -1241,6 +1241,48 @@
         "class, support and bindings not yet established",
         "legacy_claims are the seed author's assertions, not verified attributes"
       ]
+    },
+    {
+      "id": "macbook-air",
+      "class": "laptop",
+      "vendor": "Apple",
+      "model": "MacBook Air (Mac14,15)",
+      "hardware_revision": null,
+      "mesh": {
+        "kind": "owned",
+        "why": "captured on this host"
+      },
+      "library_ids": [],
+      "identifiers": {},
+      "support": {
+        "cpu": "Apple M2",
+        "ram_gb": 24,
+        "cores": 8
+      },
+      "bindings": [],
+      "provisioning": {
+        "flash_eligible": false,
+        "boot_from_usb": null,
+        "ventoy_compatible": null,
+        "profile_fit": [],
+        "firmware_lock": ""
+      },
+      "procedure": "",
+      "references": [],
+      "legacy_claims": {},
+      "verification": {
+        "level": "observed",
+        "evidence": {
+          "kind": "observed",
+          "host": "macbook.local-arm64-af6f24a3",
+          "capture": "20261201-054409-device-capture-Mac",
+          "at": "2026-12-01"
+        },
+        "at": "2026-12-01"
+      },
+      "caveats": [
+        "observed once; verified needs a reproduced profile on this class"
+      ]
     }
   ]
 }
