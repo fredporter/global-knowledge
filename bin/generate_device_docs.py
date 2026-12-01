@@ -89,6 +89,27 @@ def render(dataset: dict) -> str:
         "seed, and the reason the research skill exists."
     )
     lines.append("")
+
+    bound = [r for r in dataset["records"] if r.get("bindings")]
+    lines.append("## Bindings")
+    lines.append("")
+    if not bound:
+        lines.append(
+            "No record is bound to a Depot artifact yet. A binding is a claim that the "
+            "artifact is needed to make the device useful, so it is computed from an "
+            "observed platform triple or declared deliberately — never guessed."
+        )
+        lines.append("")
+    for record in sorted(bound, key=lambda item: item["id"]):
+        lines.append(f"**{record['model']}** · `{record['id']}`")
+        lines.append("")
+        for binding in record["bindings"]:
+            lines.append(
+                f"- `{binding['artifact']}` ({binding.get('kind', 'artifact')}, "
+                f"{binding.get('pin', 'public')} pin, {binding.get('licence', 'bundled')})"
+                f" — {binding.get('why', '')}"
+            )
+        lines.append("")
     return "\n".join(lines)
 
 
