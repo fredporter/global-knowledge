@@ -478,6 +478,22 @@
       "doc": "tech/software-library.md"
     },
     {
+      "id": "codegemma-2b",
+      "kind": "model",
+      "title": "codegemma:2b",
+      "summary": "Ollama model in the owner-managed store at $UDOS_HOME/runtimes/ollama",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "926331004170",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "ollama-models"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
       "id": "codellama-7b",
       "kind": "model",
       "title": "codellama:7b",
@@ -518,6 +534,86 @@
       "version": "",
       "licence": "",
       "digest": "6577803aa9a0",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "ollama-models"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "nomic-embed-text-latest",
+      "kind": "model",
+      "title": "nomic-embed-text:latest",
+      "summary": "Ollama model in the owner-managed store at $UDOS_HOME/runtimes/ollama",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "0a109f422b47",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "ollama-models"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "qwen2.5-coder-0.5b",
+      "kind": "model",
+      "title": "qwen2.5-coder:0.5b",
+      "summary": "Ollama model in the owner-managed store at $UDOS_HOME/runtimes/ollama",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "4ff64a7f502a",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "ollama-models"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "qwen2.5-coder-1.5b",
+      "kind": "model",
+      "title": "qwen2.5-coder:1.5b",
+      "summary": "Ollama model in the owner-managed store at $UDOS_HOME/runtimes/ollama",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "d7372fd82851",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "ollama-models"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "qwen2.5-coder-3b",
+      "kind": "model",
+      "title": "qwen2.5-coder:3b",
+      "summary": "Ollama model in the owner-managed store at $UDOS_HOME/runtimes/ollama",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "f72c60cabf62",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "ollama-models"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "qwen2.5-coder-7b-instruct-q4_K_M",
+      "kind": "model",
+      "title": "qwen2.5-coder:7b-instruct-q4_K_M",
+      "summary": "Ollama model in the owner-managed store at $UDOS_HOME/runtimes/ollama",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "dae161e27b0e",
       "bytes": 0,
       "source": {
         "kind": "managed-lane",

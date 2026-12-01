@@ -572,7 +572,19 @@
         "qwen3:4b": "359d7dd4bcda",
         "format-smith:latest": "1ee6ffb986b6",
         "mistral:7b": "6577803aa9a0",
-        "codellama:7b": "8fdf8f752f6e"
+        "codellama:7b": "8fdf8f752f6e",
+        "qwen2.5-coder:0.5b": "4ff64a7f502a",
+        "codegemma:2b": "926331004170",
+        "qwen2.5-coder:3b": "f72c60cabf62",
+        "qwen2.5-coder:1.5b": "d7372fd82851",
+        "qwen2.5-coder:7b-instruct-q4_K_M": "dae161e27b0e",
+        "nomic-embed-text:latest": "0a109f422b47"
+      },
+      "defaults": {
+        "writing": "mistral:7b"
+      },
+      "rejected": {
+        "qwen3:4b": "roundtable 2026-12-01: returned no text for rewrite \u2014 a reasoning model spends its budget in `thinking` and leaves the answer empty. Kept installed as a candidate for a code roundtable, not eligible for writing."
       }
     },
     {
