@@ -569,7 +569,7 @@
       "note": "Owner-managed live store. Never copied into the Depot. `ollama list` reports a truncated manifest id rather than a full digest, so those ids are recorded as evidence of what is installed, not as content hashes; the blob digests stay in the owner-managed store.",
       "verification": "manifest-ids",
       "models": {
-        "qwen3:4b": "359d7dd4bcda",
+        "llama3.2:3b": "a80c4f17acd5",
         "format-smith:latest": "1ee6ffb986b6",
         "mistral:7b": "6577803aa9a0",
         "codellama:7b": "8fdf8f752f6e",
@@ -584,7 +584,7 @@
         "writing": "mistral:7b"
       },
       "rejected": {
-        "qwen3:4b": "roundtable 2026-12-01: returned no text for rewrite \u2014 a reasoning model spends its budget in `thinking` and leaves the answer empty. Kept installed as a candidate for a code roundtable, not eligible for writing."
+        "qwen3:4b": "Removed 2026-12-01 (receipt ollama-remove-qwen3-4b-20261201T115842Z.json): returned no text for every rewrite, a reasoning model spending its budget in `thinking`. Replaced by llama3.2:3b, which answered in 1.6-2.0s."
       }
     },
     {

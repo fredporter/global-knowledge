@@ -526,6 +526,22 @@
       "doc": "tech/software-library.md"
     },
     {
+      "id": "llama3.2-3b",
+      "kind": "model",
+      "title": "llama3.2:3b",
+      "summary": "Ollama model in the owner-managed store at $UDOS_HOME/runtimes/ollama",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "a80c4f17acd5",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "ollama-models"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
       "id": "mistral-7b",
       "kind": "model",
       "title": "mistral:7b",
@@ -614,22 +630,6 @@
       "version": "",
       "licence": "",
       "digest": "dae161e27b0e",
-      "bytes": 0,
-      "source": {
-        "kind": "managed-lane",
-        "ref": "ollama-models"
-      },
-      "doc": "tech/software-library.md"
-    },
-    {
-      "id": "qwen3-4b",
-      "kind": "model",
-      "title": "qwen3:4b",
-      "summary": "Ollama model in the owner-managed store at $UDOS_HOME/runtimes/ollama",
-      "status": "managed-lane",
-      "version": "",
-      "licence": "",
-      "digest": "359d7dd4bcda",
       "bytes": 0,
       "source": {
         "kind": "managed-lane",
