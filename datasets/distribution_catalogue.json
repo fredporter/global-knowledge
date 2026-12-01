@@ -316,14 +316,30 @@
       "owner": "Ollama",
       "root": "$UDOS_HOME/runtimes/ollama",
       "retained": false,
-      "note": "Owner-managed live store. Never copied into the Depot."
+      "note": "Owner-managed live store. Never copied into the Depot. `ollama list` reports a truncated manifest id rather than a full digest, so those ids are recorded as evidence of what is installed, not as content hashes; the blob digests stay in the owner-managed store.",
+      "verification": "manifest-ids",
+      "models": {
+        "qwen3:4b": "359d7dd4bcda",
+        "format-smith:latest": "1ee6ffb986b6",
+        "mistral:7b": "6577803aa9a0",
+        "codellama:7b": "8fdf8f752f6e"
+      }
     },
     {
       "id": "oci-images",
       "owner": "Colima/Docker",
       "root": "$UDOS_HOME/runtimes/colima",
       "retained": false,
-      "note": "Owner-managed live store. Reclaim decisions go through the Docker gate."
+      "note": "Owner-managed live store. Reclaim decisions go through the Docker gate. Digests are the registry manifest digests reported by `docker images --digests`, so an image can be re-pulled exactly without the Depot holding the layers.",
+      "digests": {
+        "wordpress:cli-php8.3": "sha256:0f7f0f895c379bb7b60b8f09562811084ac0424d544747f76d95cc785feccac0",
+        "wordpress:php8.3-apache": "sha256:e1736f6dba253975920681a6faf57f833973a5ae8a1057a495fe94bfced2d41c",
+        "mariadb:11": "sha256:79d59758afc91b89b120b0a8904d637f5a3b3e1c4900f29b740d6d46c72fef68",
+        "ghcr.io/okagentdigital/secret-server:latest": "sha256:37d9c6c232b2122a30c9c6ccb4f7b653cfde12f19749a06c86ba8c16d31a642e",
+        "python:3.12-alpine": "sha256:dbb1970cc04ce7d381c65efe8309c0c03d463e5b35c88f14d721796ad24cfbfd",
+        "traefik:v3.0": "sha256:a208c74fd80a566d4ea376053bff73d31616d7af3f1465a7747b8b89ee34d97e",
+        "ubuntu:24.04": "sha256:786a8b558f7be160c6c8c4a54f9a57274f3b4fb1491cf65146521ae77ff1dc54"
+      }
     },
     {
       "id": "toolchains",
