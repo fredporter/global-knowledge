@@ -1,43 +1,55 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "canon_version": "0.1.0-dev",
-  "total_entries": 245,
+  "total_entries": 274,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
       "uid": "",
       "title": "",
-      "tags": []
+      "tags": [],
+      "bytes": 2387,
+      "sha256": "cf5f2e5857dd4245f78dd0e2bb5783f910749b6c455b16fb22ea986da671afec"
     },
     {
       "path": "CURATION-2026-11-26.md",
       "uid": "",
       "title": "",
-      "tags": []
+      "tags": [],
+      "bytes": 3028,
+      "sha256": "42c8a92e772af724fa3f3a8597245072205f3f82c17263864234d64554a86e01"
     },
     {
       "path": "CURATION-2026-11-27.md",
       "uid": "",
       "title": "",
-      "tags": []
+      "tags": [],
+      "bytes": 3273,
+      "sha256": "46880d8337b90a140617836caaa5109c35752269c7b34d71d57c409bd18f649c"
     },
     {
       "path": "EDITION_PLAN.md",
       "uid": "",
       "title": "",
-      "tags": []
+      "tags": [],
+      "bytes": 1781,
+      "sha256": "31404af43588080da81c1a16ddd94023e97838e6d98d6ab6a310d0d74681ef32"
     },
     {
       "path": "KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md",
       "uid": "",
       "title": "",
-      "tags": []
+      "tags": [],
+      "bytes": 2077,
+      "sha256": "133a24e3d49fba965d532ae6b4ef13d45d1d17bcde02a90d87ce1e1587c91dfd"
     },
     {
       "path": "README.md",
       "uid": "",
       "title": "",
-      "tags": []
+      "tags": [],
+      "bytes": 1439,
+      "sha256": "c5a5e613410ba56b249e250a07e92353e8c48df749b4d8d2a3faf21ee9c0eb85"
     },
     {
       "path": "communication/README.md",
@@ -47,7 +59,9 @@
         "guide",
         "knowledge",
         "communication"
-      ]
+      ],
+      "bytes": 13222,
+      "sha256": "3e54758b43771e618fa2e315d197ee50777321d4b3ddc0afbcca6002c9d2f7d6"
     },
     {
       "path": "communication/community_coordination.md",
@@ -57,7 +71,9 @@
         "guide",
         "knowledge",
         "communication"
-      ]
+      ],
+      "bytes": 945,
+      "sha256": "a3b8ca65953b85d35de349638c4546c556e7a598ba597b96cb499c158ca54a0b"
     },
     {
       "path": "communication/dead_drop_techniques.md",
@@ -67,7 +83,9 @@
         "guide",
         "knowledge",
         "communication"
-      ]
+      ],
+      "bytes": 12106,
+      "sha256": "0a221ca219858d5c083aa8f9c114b7337e5f77f20fbb7e82f46b3382f8cb9c16"
     },
     {
       "path": "communication/emergency_communication.md",
@@ -77,7 +95,9 @@
         "guide",
         "knowledge",
         "communication"
-      ]
+      ],
+      "bytes": 947,
+      "sha256": "d5b02c95217849ad67dbf175ce86d24e2484c05423621f78e8f28a1d0bd065dc"
     },
     {
       "path": "communication/encrypted_messaging_basics.md",
@@ -87,7 +107,9 @@
         "guide",
         "knowledge",
         "communication"
-      ]
+      ],
+      "bytes": 13302,
+      "sha256": "44b966bbac7a2f54e92b68d5d49ea9c69c004dd6d3b55ceeeada18638c95dd4e"
     },
     {
       "path": "communication/ground-to-air_signals.md",
@@ -97,7 +119,9 @@
         "guide",
         "knowledge",
         "communication"
-      ]
+      ],
+      "bytes": 15453,
+      "sha256": "2daf3922e15556e92fcae0c4b4201aedfbdeba9ea35a735d09cc87590abbec96"
     },
     {
       "path": "communication/hand_signals.md",
@@ -107,13 +131,17 @@
         "guide",
         "knowledge",
         "communication"
-      ]
+      ],
+      "bytes": 925,
+      "sha256": "10db474d9a049a1cabe89c1baf398a130f4dcfaea8b29ea41b671718e76cf50e"
     },
     {
       "path": "communication/message_systems.md",
       "uid": "udos-guide-communication-20260129200900-UTC-L300AB35",
       "title": "Message Systems",
-      "tags": []
+      "tags": [],
+      "bytes": 945,
+      "sha256": "b92d5474ab83a37498abe2bee481200a945b7abc79aec76f404ac6c69675fe7c"
     },
     {
       "path": "communication/mirror_signals.md",
@@ -123,7 +151,9 @@
         "guide",
         "knowledge",
         "communication"
-      ]
+      ],
+      "bytes": 929,
+      "sha256": "590f17592663e5c6f5cd651170e1d774332ffdcf3bf4b3bfeba5248b0473bf2d"
     },
     {
       "path": "communication/morse_code.md",
@@ -133,7 +163,9 @@
         "guide",
         "knowledge",
         "communication"
-      ]
+      ],
+      "bytes": 921,
+      "sha256": "50120eecb19a717ccdd2558cacd87221ba97a8dcf341d369a156f1cba6f47c1d"
     },
     {
       "path": "communication/radio_basics.md",
@@ -143,7 +175,9 @@
         "guide",
         "knowledge",
         "communication"
-      ]
+      ],
+      "bytes": 925,
+      "sha256": "83c8a7f2ae1362c97890300af1a5abcbd5e41e8e674c2cc1677764dfacdefbf4"
     },
     {
       "path": "communication/security_protocols.md",
@@ -153,7 +187,9 @@
         "guide",
         "knowledge",
         "communication"
-      ]
+      ],
+      "bytes": 937,
+      "sha256": "82b9e3710f429fb46e8696871f31fe8d65c22d4153c02d4dfb7d77f1967a46e9"
     },
     {
       "path": "communication/semaphore_flag_system.md",
@@ -163,7 +199,9 @@
         "guide",
         "knowledge",
         "communication"
-      ]
+      ],
+      "bytes": 13214,
+      "sha256": "4d6494629f88e0873f3b8462120d8bad40bc426a39863157225bc8427b258c52"
     },
     {
       "path": "communication/smoke_signals.md",
@@ -173,7 +211,9 @@
         "guide",
         "knowledge",
         "communication"
-      ]
+      ],
+      "bytes": 927,
+      "sha256": "b197ac6cb4376d6a522aa56e9b70d7adae49eb9a4e185d2e3105f43ba6d65516"
     },
     {
       "path": "communication/visual_distress_signals.md",
@@ -183,7 +223,9 @@
         "guide",
         "knowledge",
         "communication"
-      ]
+      ],
+      "bytes": 14141,
+      "sha256": "d1cda673cca3cd3c650a4784f1c9fedfe7f70f195384606c69361f241ef13010"
     },
     {
       "path": "communication/whistle_codes.md",
@@ -193,13 +235,17 @@
         "guide",
         "knowledge",
         "communication"
-      ]
+      ],
+      "bytes": 927,
+      "sha256": "645d88c7b0c794c84d6f8c77869bda7e5184350c6a9d644118722d1fb42b1a8b"
     },
     {
       "path": "datasets/SOVEREIGN_HOST_REFERENCE.md",
       "uid": "",
       "title": "",
-      "tags": []
+      "tags": [],
+      "bytes": 1231,
+      "sha256": "f50592bd50698809d40fe7cf242da93e4f4666f91ee93392306b10910f0591a8"
     },
     {
       "path": "fire/README.md",
@@ -210,7 +256,9 @@
         "knowledge",
         "fire",
         "survival"
-      ]
+      ],
+      "bytes": 9039,
+      "sha256": "6611e7d70cbaf1bdf00549e4aa677dad71c2c690c89fa4e3b579430807639f24"
     },
     {
       "path": "fire/bow_drill_technique.md",
@@ -220,7 +268,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 5934,
+      "sha256": "081dcbdefdf202369af60d032bc21cd6ed06e76007ae9ef7664e3792ce36d0f6"
     },
     {
       "path": "fire/char_cloth_preparation.md",
@@ -230,7 +280,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 4113,
+      "sha256": "5dca3862567c01df00dd22752cdd2fc100f633e152f2d62af7a827520dad9738"
     },
     {
       "path": "fire/coal_bed_preservation.md",
@@ -240,7 +292,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 3095,
+      "sha256": "4b93aff91d56ba3127abe5f3b95dab5b48511645426ef27f73d1245a61f95bc7"
     },
     {
       "path": "fire/cooking_fires.md",
@@ -250,7 +304,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 3083,
+      "sha256": "7f38892a12ef4dfa87f061ab9113b703ca2c7fadac8c24d1b9e40e110bc3a27a"
     },
     {
       "path": "fire/emergency_fire_lighting.md",
@@ -260,7 +316,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 14314,
+      "sha256": "8dac4e5462ebdea29df05b7b9aa3691976b30ba7c50d1b511d4de0ba5e527cb2"
     },
     {
       "path": "fire/fire_banking_overnight.md",
@@ -270,7 +328,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 11572,
+      "sha256": "5d9fbbb7df07debe17a1ae7dd9b0fbf3f3ae5ee2dd83e15352b82b57c782cf72"
     },
     {
       "path": "fire/fire_in_wet_conditions.md",
@@ -280,7 +340,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 3710,
+      "sha256": "b422ccf186d6f9c952bea44c9e722b20fe1c8e26f52fdf83df97c1fba5477fb6"
     },
     {
       "path": "fire/fire_maintenance.md",
@@ -290,7 +352,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 6263,
+      "sha256": "008fbf216f78f4fb0428194d6acdc59434002bb130be6aed180b0d6319862ec4"
     },
     {
       "path": "fire/fire_plough_method.md",
@@ -300,7 +364,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 12073,
+      "sha256": "0a1533feb9ab52cbe4b950714b3ec484a6bed7728d51f26da28d313b7122f838"
     },
     {
       "path": "fire/fire_reflector_construction.md",
@@ -310,7 +376,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 11424,
+      "sha256": "5204cfe5e85b125539f0d05e96de660863f7ad114549c9c69d381d660fe90c24"
     },
     {
       "path": "fire/fire_safety_zones.md",
@@ -320,7 +388,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 4007,
+      "sha256": "c7d2ed3abd807b63752b478a5c64e821bc42313214ff0e7d59a7f2048c5cdbf6"
     },
     {
       "path": "fire/fire_starter_materials.md",
@@ -330,7 +400,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 5065,
+      "sha256": "60536bb52d6e004bfdc38112a8af589c128b9b02f88aeffef271d31346b8dc2c"
     },
     {
       "path": "fire/fire_starting_techniques.md",
@@ -340,7 +412,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 10065,
+      "sha256": "79cd66d13fdf02d88a44930f8fb585f1db9e0de0cfa40900b9039e806a8b332d"
     },
     {
       "path": "fire/flint_and_steel_methods.md",
@@ -350,7 +424,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 12341,
+      "sha256": "bd4b97f30ccbe9ca511612369aed53aa8c5098ff59ce7614517a80d2fa0c596b"
     },
     {
       "path": "fire/friction_fire_methods.md",
@@ -360,7 +436,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 11722,
+      "sha256": "e9f900855cecbbfc63d767dcede27f2bdca234cac7178cc651b000ecf00e5481"
     },
     {
       "path": "fire/hand_drill_fire_making.md",
@@ -370,7 +448,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 12063,
+      "sha256": "07cb66c1c805817fe8195c0f5e76022ea18a9b2c84ae7bd14c98c79a6c195651"
     },
     {
       "path": "fire/improvised_fire_starters.md",
@@ -380,7 +460,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 12837,
+      "sha256": "214ca3d4995a953c89fad6b0b9d2797d9860ff868930bc5202eefa211c178228"
     },
     {
       "path": "fire/signal_fires.md",
@@ -390,7 +472,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 3345,
+      "sha256": "201d146186e56db891d79904a7313142f4525f3143fbc28c203cacb7677d27dd"
     },
     {
       "path": "fire/smokeless_fires.md",
@@ -400,7 +484,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 5905,
+      "sha256": "ad6ffea656cbb157bdfd03ee27752c811004dbca8564f9420752f0244811fe51"
     },
     {
       "path": "fire/tinder_preparation.md",
@@ -410,7 +496,9 @@
         "guide",
         "knowledge",
         "fire"
-      ]
+      ],
+      "bytes": 4530,
+      "sha256": "ddd0c6fe94c66ef729274b9425fd0418ec4c92671e5c125e33699297c0b197b0"
     },
     {
       "path": "food/README.md",
@@ -421,7 +509,9 @@
         "knowledge",
         "food",
         "survival"
-      ]
+      ],
+      "bytes": 7548,
+      "sha256": "55e71066b3d221592a221c41cd2da5d1a4f4fbdc60a0306959fd37b679b873df"
     },
     {
       "path": "food/bird_snaring_techniques.md",
@@ -431,7 +521,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 3620,
+      "sha256": "f472df2548b0f04079d848aec4c16e9f2dbed942846180ffdd93f20a480e3aec"
     },
     {
       "path": "food/bush-tucker.md",
@@ -441,7 +533,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 4848,
+      "sha256": "2b031f2b6dcd8b3697ecb10c9526b3150e0bbacbea41b9fc56966cd53ef8a559"
     },
     {
       "path": "food/bushcraft-recipes.md",
@@ -451,7 +545,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 2508,
+      "sha256": "f51d055709bf425eac8d24587183d91ac3da68036c8a4a0e6ea70151214ff39e"
     },
     {
       "path": "food/composting-basics.md",
@@ -461,7 +557,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 12882,
+      "sha256": "264631cc21b383e01af64ada63a211f6c946c69b8233f9ec7eada2199cd2bc40"
     },
     {
       "path": "food/cooking_methods.md",
@@ -471,7 +569,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 26016,
+      "sha256": "1bc6f4d0331f71490858db1fe5929f4487479e97061afccc0dcab5644427a899"
     },
     {
       "path": "food/drying-dehydration.md",
@@ -481,7 +581,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 13690,
+      "sha256": "bc150bec340999c317740810afecb0e98440c6f1c8ddb1c36f0485e15af71e8c"
     },
     {
       "path": "food/drying_foods.md",
@@ -491,7 +593,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 2684,
+      "sha256": "449b2507a51514dc4cb9c2fed8aba8a546fb2b1d4fb40604f882a9d3e570a903"
     },
     {
       "path": "food/edible_plants_identification.md",
@@ -501,7 +605,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 4024,
+      "sha256": "e6e38b7c548ecdd85a6bd6982ee16894dc776ac9e5f5589436de17149062b92c"
     },
     {
       "path": "food/emergency_food_rationing.md",
@@ -511,7 +617,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 9359,
+      "sha256": "fbaa4e9cb1a4a7525a580db82b601b08f63299b717bf2d882f767ad009756970"
     },
     {
       "path": "food/fish_trap_construction.md",
@@ -521,7 +629,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 10804,
+      "sha256": "acfb37059755d32bd4eaf1dddc0002370b23dbacf228b7a83cdbe4f02beb3792"
     },
     {
       "path": "food/fishing_techniques.md",
@@ -531,7 +641,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 21682,
+      "sha256": "fba29d244b89917b687303b850f962b9509f1b786380846e0749c2c84bc1d183"
     },
     {
       "path": "food/food_preservation.md",
@@ -541,7 +653,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 5142,
+      "sha256": "2683d993a25e32a532e43e19c9039edccb845c0711cdf6aad6973200809905df"
     },
     {
       "path": "food/foraging_safety.md",
@@ -551,7 +665,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 5764,
+      "sha256": "003d506564f86f47cec95dd43f961b2aec6e6039615246f2be461192936384a7"
     },
     {
       "path": "food/insect_protein_sources.md",
@@ -561,7 +677,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 10427,
+      "sha256": "f75972ad824180c38c8c392ef1c7c83382c6c0e1a86854afcfba5d1083977d4d"
     },
     {
       "path": "food/nutrition_planning.md",
@@ -571,7 +689,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 3371,
+      "sha256": "be9c98d20be26504ca45555f7b316fc4f4db462667cae111ce5c9a3de89e7244"
     },
     {
       "path": "food/preservation-recipes.md",
@@ -581,7 +701,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 11103,
+      "sha256": "e9cde9851ac84faecea4a6d53bca7add4417a90b13580f7ad7b086a99efa5d3a"
     },
     {
       "path": "food/smoking_meat.md",
@@ -591,7 +713,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 2687,
+      "sha256": "8b0bac243bff4af7bda01c733baecd5e241ab63500d1689686d03cb429e9ec60"
     },
     {
       "path": "food/traditional-cooking-guide.md",
@@ -601,7 +725,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 38721,
+      "sha256": "86f5a49c665cb515a2d4ce924de46b10f341697fe851112f07a6850f163ed510"
     },
     {
       "path": "food/trapping_basics.md",
@@ -611,7 +737,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 4163,
+      "sha256": "d6253bc21b605a39c29f4285114148c6790b431333a57be6431fdd495567b42c"
     },
     {
       "path": "food/wild-edible-basics.md",
@@ -621,7 +749,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 12421,
+      "sha256": "896a38fd52be377be81bc61f362295f2443e2a2b13b1ef2eecda9224557f5fbb"
     },
     {
       "path": "food/wild_edible_roots_and_tubers.md",
@@ -631,7 +761,9 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 10003,
+      "sha256": "a21a43d4efcb9440e55a296ad12533fc5b170df55a12eccb9656b8352f1e768e"
     },
     {
       "path": "food/wild_game_preparation.md",
@@ -641,7 +773,85 @@
         "guide",
         "knowledge",
         "food"
-      ]
+      ],
+      "bytes": 3872,
+      "sha256": "a01d0cc97b73cb057a8aa936597e7c3c541345eed2f257c7b715e2f4262d7227"
+    },
+    {
+      "path": "learn/revival/01-choose-what-to-revive.md",
+      "uid": "",
+      "title": "Lesson 1 — Choose what to revive",
+      "tags": [
+        "learn",
+        "revival",
+        "devices"
+      ],
+      "bytes": 1748,
+      "sha256": "190051599b56cfaffa6748d6d39e2a177f14c50bb587fecb90c81f70c37a5cb2"
+    },
+    {
+      "path": "learn/revival/02-capture-and-identify.md",
+      "uid": "",
+      "title": "Lesson 2 — Capture and identify",
+      "tags": [
+        "learn",
+        "revival",
+        "devices",
+        "capture"
+      ],
+      "bytes": 2178,
+      "sha256": "34d51da04558d1e6eb1a6ad3ac08a810d2670107e49fc16af87c4a95430e1d17"
+    },
+    {
+      "path": "learn/revival/03-build-offline-media.md",
+      "uid": "",
+      "title": "Lesson 3 — Build offline media",
+      "tags": [
+        "learn",
+        "revival",
+        "depot",
+        "ventoy"
+      ],
+      "bytes": 2057,
+      "sha256": "c539ad0d76e2a998cb1491970933dfabd3d13307d095ce610bf38968081951ef"
+    },
+    {
+      "path": "learn/revival/04-small-tech-and-routers.md",
+      "uid": "",
+      "title": "Lesson 4 — Small tech and routers",
+      "tags": [
+        "learn",
+        "revival",
+        "esp32",
+        "routers"
+      ],
+      "bytes": 1952,
+      "sha256": "bfa025536c39a377aacfdec5bc91eb466354c371f772f70ab5308f77dad26002"
+    },
+    {
+      "path": "learn/revival/05-what-it-is-for.md",
+      "uid": "",
+      "title": "Lesson 5 — What it is for",
+      "tags": [
+        "learn",
+        "revival",
+        "ucore"
+      ],
+      "bytes": 2017,
+      "sha256": "19672a5ee0b242000a8bd1b8fed2a9d1df6eb3d7ea3c3e0302701f6407dba417"
+    },
+    {
+      "path": "learn/revival/README.md",
+      "uid": "",
+      "title": "Repurpose old tech — the revival pathway",
+      "tags": [
+        "learn",
+        "pathway",
+        "revival",
+        "devices"
+      ],
+      "bytes": 2091,
+      "sha256": "079fc90291d817770c1d23c3fe31407213859e1184aedf9e55a75a0bab9e9952"
     },
     {
       "path": "making/README.md",
@@ -651,7 +861,9 @@
         "guide",
         "knowledge",
         "making"
-      ]
+      ],
+      "bytes": 4531,
+      "sha256": "a03174aa9176146e15f6491f4fdac8201e4b33be37bc8b8bd2ae7fcd19ad2bfc"
     },
     {
       "path": "making/basic-woodworking.md",
@@ -661,7 +873,9 @@
         "guide",
         "knowledge",
         "making"
-      ]
+      ],
+      "bytes": 26809,
+      "sha256": "fb4348909598d7d32a972d879de3fa1fd48c79005d2e41ecaf19ccb97e57c846"
     },
     {
       "path": "making/rope-making-cordage.md",
@@ -671,7 +885,9 @@
         "guide",
         "knowledge",
         "making"
-      ]
+      ],
+      "bytes": 16231,
+      "sha256": "79e49468a1ccbe74e464c1a6462f5c3b27edbef78a0a8ff378815b3e442b7ca5"
     },
     {
       "path": "making/solar-power-basics.md",
@@ -681,7 +897,9 @@
         "guide",
         "knowledge",
         "making"
-      ]
+      ],
+      "bytes": 14299,
+      "sha256": "75cef5f526ec5006ddc747f58310891d2301c5e64a15d3f3da578c560bc19a41"
     },
     {
       "path": "making/water-collection-systems.md",
@@ -691,7 +909,9 @@
         "guide",
         "knowledge",
         "making"
-      ]
+      ],
+      "bytes": 17274,
+      "sha256": "89e8f5c488a055e85e8d5d7558a81af4e166d6964f24216afc644ba367d4c4b4"
     },
     {
       "path": "medical/README.md",
@@ -702,7 +922,9 @@
         "knowledge",
         "medical",
         "survival"
-      ]
+      ],
+      "bytes": 10010,
+      "sha256": "365e4f5e28c5524924d58aeaacfdf3888ae12a80e2d985ba7c50178e075f2b4b"
     },
     {
       "path": "medical/basic-cpr.md",
@@ -712,7 +934,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 4343,
+      "sha256": "559966b6a17cd196bab066eccb608ec8abf5ba6b81670ba8dc0c7e00688fad03"
     },
     {
       "path": "medical/burns-treatment.md",
@@ -722,7 +946,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 20388,
+      "sha256": "ca3e251d05f037a762a733ddec7bd6b63a7adb0dfb59f08d74ec2e6212d4eec3"
     },
     {
       "path": "medical/burns_treatment.md",
@@ -732,7 +958,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 17083,
+      "sha256": "9a5e655e102a636a9fef18498a75b34fc71f05fb3a4ca15b3d26c6731441af1b"
     },
     {
       "path": "medical/choking-heimlich.md",
@@ -742,7 +970,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 19167,
+      "sha256": "2180c2f20f8a130c4e0235785d2f9ee3d576b3ac0803a4186d8e80ba61b4efe1"
     },
     {
       "path": "medical/dehydration-treatment.md",
@@ -752,7 +982,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 16014,
+      "sha256": "31ce8643eb9e08356bf8f7bc2f5365ea043232fce70abc08a75bab6223986c0c"
     },
     {
       "path": "medical/emergency_cpr.md",
@@ -762,7 +994,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 5647,
+      "sha256": "3abefffb180e3d654724c9b6bd45d8adb77a693783ccda043d095a54c3e54cee"
     },
     {
       "path": "medical/first-aid-kit.md",
@@ -772,7 +1006,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 21011,
+      "sha256": "665124546bb5c45caa642a0baf6d7f7ca3af57ce258d6c31460240e49cdc63b4"
     },
     {
       "path": "medical/first_aid_basics.md",
@@ -782,7 +1018,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 4414,
+      "sha256": "a49cafdfb1267df2d95be28a51f841d978319c53c4aa86880c76e3b27dbdd09b"
     },
     {
       "path": "medical/fracture_treatment.md",
@@ -792,7 +1030,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 19229,
+      "sha256": "b65c005537e53732e1b5f12f769617b0595ab24006dd2225a0262bc992086f59"
     },
     {
       "path": "medical/fractures-sprains.md",
@@ -802,7 +1042,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 19293,
+      "sha256": "03f57a798d00e33cd9bcf7afabdce1e7018925e48f3fac6d0c493046e4652f32"
     },
     {
       "path": "medical/heat-illness.md",
@@ -812,7 +1054,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 14475,
+      "sha256": "a7fe989c3aa5549f39ca6e1037e49d2feb7898210aac96dcf4501af7cdaf69fe"
     },
     {
       "path": "medical/heat_exhaustion.md",
@@ -822,7 +1066,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 4892,
+      "sha256": "3de28f4dd5a3348358abbf5952e5e78a90e1f11d4a7413b41ddaf5c8ae119003"
     },
     {
       "path": "medical/hypothermia.md",
@@ -832,7 +1078,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 22013,
+      "sha256": "c16a330fabc10af85193046d1603b75d246e523c6b792546254d0a782405fa1a"
     },
     {
       "path": "medical/hypothermia_prevention.md",
@@ -842,7 +1090,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 2372,
+      "sha256": "7dc28c463d6b73e6625161ced8cc50e291270d95d116071452ce1c2d9711521d"
     },
     {
       "path": "medical/infection_prevention.md",
@@ -852,7 +1102,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 12433,
+      "sha256": "6bebeda6eb768eefca19e4b168d00552945fd4a1e0ebaff1cf5bf214c29f8a1d"
     },
     {
       "path": "medical/natural_antibiotics.md",
@@ -862,7 +1114,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 6510,
+      "sha256": "11921ded956b16990e33a30213bd252e372930e3de63ef26ff82e228ec7ae764"
     },
     {
       "path": "medical/pain_management_without_medication.md",
@@ -872,7 +1126,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 11067,
+      "sha256": "a080ac3817f4a6b2d87188b5a10e49b743b28148b186694016746fc8f72f78de"
     },
     {
       "path": "medical/plant_poisons.md",
@@ -882,7 +1138,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 2540,
+      "sha256": "e7620a902253b125e351c6b448dad5c1bac4894b56fa1041f4cd654fbfc63d47"
     },
     {
       "path": "medical/shock-treatment.md",
@@ -892,7 +1150,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 20040,
+      "sha256": "c61d19ef767042dcb654c6410446cb24ccc1f6a96de777088a14a7ac9edf3211"
     },
     {
       "path": "medical/shock_management.md",
@@ -902,7 +1162,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 10282,
+      "sha256": "ef11f3bee4e86a3269c6a91da1f0a796586eaa9101a2def5f534ed5f8d5f66e5"
     },
     {
       "path": "medical/snake_bites.md",
@@ -912,7 +1174,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 5943,
+      "sha256": "d1d5d199acbd5e61afbb37eda4fa4a10501bbf3b8a3abed6ab5eb555c1ff5b6c"
     },
     {
       "path": "medical/snakebite-treatment.md",
@@ -922,7 +1186,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 28838,
+      "sha256": "a0abe463abd6bbfba9b9d6cb3d4c0b8afcf61cd784cf2023b6fc4db2a834b33a"
     },
     {
       "path": "medical/splinting_techniques.md",
@@ -932,7 +1198,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 11893,
+      "sha256": "db270258ed1bbcd94e47f5643b078cdda9daf573df1b4661cb1795c82a76175b"
     },
     {
       "path": "medical/wilderness_medicine.md",
@@ -942,7 +1210,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 4003,
+      "sha256": "088750208528e7b427b64d3cde3f365a88d0763950f3ed1244828db24bb0990a"
     },
     {
       "path": "medical/wound-care-bleeding.md",
@@ -952,7 +1222,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 13199,
+      "sha256": "3335feb09fe9879743dc44ba8fcad2253af8601320bad949a9109aa62438234b"
     },
     {
       "path": "medical/wound_care.md",
@@ -962,7 +1234,9 @@
         "guide",
         "knowledge",
         "medical"
-      ]
+      ],
+      "bytes": 4023,
+      "sha256": "c1c40325a3a338fae2d9287b5ea32f5a044dbf787b949a843c52e090a36d064d"
     },
     {
       "path": "navigation/README.md",
@@ -973,7 +1247,9 @@
         "knowledge",
         "navigation",
         "survival"
-      ]
+      ],
+      "bytes": 11437,
+      "sha256": "b467e5de7470c5acb4acd337676d8bb099bb542db379742232f348a8960fd3e9"
     },
     {
       "path": "navigation/astronomy-navigation-guide.md",
@@ -984,7 +1260,9 @@
         "knowledge",
         "navigation",
         "astronomy"
-      ]
+      ],
+      "bytes": 11086,
+      "sha256": "5b57c0092f7d53b1c06fa6d41f688da112bd43c6bf4c1e591066bd926069b71b"
     },
     {
       "path": "navigation/compass_use.md",
@@ -994,7 +1272,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 2025,
+      "sha256": "a21521fd7f9ff1053090566590f57ab86b64c1fa144ce3b40bc73d44ba8fc266"
     },
     {
       "path": "navigation/dead_reckoning_navigation.md",
@@ -1004,7 +1284,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 11316,
+      "sha256": "3f44af3bc455e7d3dd5289a7734e58c1a7283f2d3f2cd449507fd2a015df732d"
     },
     {
       "path": "navigation/emergency_location_markers.md",
@@ -1014,7 +1296,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 12364,
+      "sha256": "18fef1167ae028ac55699ed1200c6443b1e4655b74389d206520d7266f1792ad"
     },
     {
       "path": "navigation/gps_basics_and_backup_methods.md",
@@ -1024,7 +1308,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 11253,
+      "sha256": "a7127cd5b57e5a60e4e48c2798ced194280384e2629805fc5cfee16e6c6d6f29"
     },
     {
       "path": "navigation/landmark_identification.md",
@@ -1034,7 +1320,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 11075,
+      "sha256": "1d7aa2508954a0ac7d895c0659435eaaf8cad389918da3fbcde2831f525de04a"
     },
     {
       "path": "navigation/map_reading.md",
@@ -1044,7 +1332,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 2317,
+      "sha256": "71ec5551aebfcc0e5b3d2ebb5c3ea96f25b7f21dae48c532039ca96e1aa49485"
     },
     {
       "path": "navigation/natural_navigation.md",
@@ -1054,7 +1344,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 6060,
+      "sha256": "bfd709c5fa4d901b6447ba6c687c3bb96bd166178563a1d57a83cb4aa3acd9e6"
     },
     {
       "path": "navigation/ocean_current_navigation.md",
@@ -1064,7 +1356,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 11657,
+      "sha256": "3c9cba07bb515b6620dfb141b49c60cce64d626070923db79b1242d587de27ba"
     },
     {
       "path": "navigation/rescue_signals.md",
@@ -1074,7 +1368,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 4538,
+      "sha256": "5e19a32584bcc2e5c556d89794369da47a7cb53aa62e07bf941f22f140719418"
     },
     {
       "path": "navigation/route_planning.md",
@@ -1084,7 +1380,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 3902,
+      "sha256": "a41d6ebb28102d9e3483a26d7f5b771b42f01433dfcd272b54a8ef1a48fb859f"
     },
     {
       "path": "navigation/shadow_stick_method.md",
@@ -1094,7 +1392,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 10202,
+      "sha256": "723afab47d02e55311f80f5345801120908d20a32248beba85e2928f5cf0f2fc"
     },
     {
       "path": "navigation/signaling_techniques.md",
@@ -1104,7 +1404,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 14573,
+      "sha256": "5170cf389b715bfdcf85ffa5be559c0c54d285d09b0f7783eaf7aa6c7a5ed648"
     },
     {
       "path": "navigation/sos_procedures.md",
@@ -1114,7 +1416,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 2810,
+      "sha256": "d6e58d38788fd4247ea1fab70b5668cea65142b8f71d8c6c00a33e6b30f04acd"
     },
     {
       "path": "navigation/star_navigation.md",
@@ -1124,7 +1428,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 5729,
+      "sha256": "645ccbbb5f8825bf62ada40a1476c410cc587ace19ef40d70bc392761885cdc3"
     },
     {
       "path": "navigation/sun_navigation.md",
@@ -1134,7 +1440,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 3735,
+      "sha256": "4deafe1f95063a634dd2b6bd8d5ccda3dc691ed1b9b70f562f74cee441ca67e9"
     },
     {
       "path": "navigation/terrain_features.md",
@@ -1144,7 +1452,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 4549,
+      "sha256": "2cb1cad3f0cdbeda6143a0eb1b9b595ceb7f812f8ffc08c81e7091f34fff70d3"
     },
     {
       "path": "navigation/topographic_map_interpretation.md",
@@ -1154,7 +1464,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 13026,
+      "sha256": "c8932da1a0be025964ec6d0be3b56cfa5ef97e79ad328e94d1acb8a09259f8e3"
     },
     {
       "path": "navigation/trail_marking_systems.md",
@@ -1164,7 +1476,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 11185,
+      "sha256": "bea099faa8eaac4075ed93f79218c1361f0529db0ac14f46721c283bac920835"
     },
     {
       "path": "navigation/watch_navigation_technique.md",
@@ -1174,7 +1488,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 9993,
+      "sha256": "cd395d78a6d85dcb4d73858f974901e4ceb70416ae9804a5b01c6a26f1a4c254"
     },
     {
       "path": "navigation/weather_pattern_navigation.md",
@@ -1184,7 +1500,9 @@
         "guide",
         "knowledge",
         "navigation"
-      ]
+      ],
+      "bytes": 10730,
+      "sha256": "d3c1fe7e923f78b6cecb4b5085da803d603eb48d97da609f6a8667a19c97e23c"
     },
     {
       "path": "reference/README.md",
@@ -1194,7 +1512,9 @@
         "guide",
         "knowledge",
         "reference"
-      ]
+      ],
+      "bytes": 1178,
+      "sha256": "94e3d064abbfea1f9d889e9223004cf179abdcf5388117ebe6c0d94cc0bc538d"
     },
     {
       "path": "reference/astrogeography.md",
@@ -1207,7 +1527,9 @@
         "astronomy",
         "cartography",
         "geography"
-      ]
+      ],
+      "bytes": 13492,
+      "sha256": "f3ec5728202d5338ff1f76cabcd5efa0c832958d08b8c42fe76aae887bcc5e10"
     },
     {
       "path": "reference/astronomy-mapping-system-index.md",
@@ -1219,7 +1541,9 @@
         "index",
         "astronomy",
         "cartography"
-      ]
+      ],
+      "bytes": 14748,
+      "sha256": "8a6ae261d6da5b78996cde81a4e3c343626249011ec3d5313cca1ea2667885d3"
     },
     {
       "path": "reference/celestial-coordinate-systems.md",
@@ -1231,7 +1555,9 @@
         "reference",
         "astronomy",
         "cartography"
-      ]
+      ],
+      "bytes": 12383,
+      "sha256": "7fb53c5eca12a924c16443db5b426623f690226d5bbc7dd438c4b2ae23476eb4"
     },
     {
       "path": "reference/celestial-mechanics.md",
@@ -1241,7 +1567,9 @@
         "guide",
         "knowledge",
         "reference"
-      ]
+      ],
+      "bytes": 4156,
+      "sha256": "0fc423507245c3edd9f9e41c33afec6d2737bb731a507db5923a83a4f8bbc4a7"
     },
     {
       "path": "reference/celestial-objects.md",
@@ -1252,7 +1580,9 @@
         "knowledge",
         "reference",
         "astronomy"
-      ]
+      ],
+      "bytes": 8425,
+      "sha256": "5e269354e1c7c1e218b2dd30a0f45798ed3c1e38038192df14e17fbcba67405f"
     },
     {
       "path": "reference/chinese-astrology.md",
@@ -1262,7 +1592,9 @@
         "guide",
         "knowledge",
         "reference"
-      ]
+      ],
+      "bytes": 5679,
+      "sha256": "513d2ee2ee80e42a44b6c448e594f45420596566eb2c01e704d5cc2b087bb76a"
     },
     {
       "path": "reference/edible-plants-australia.md",
@@ -1272,7 +1604,9 @@
         "guide",
         "knowledge",
         "reference"
-      ]
+      ],
+      "bytes": 11124,
+      "sha256": "ac50f23b97b2a2f420777098d15fd73051ec50605d18add31bf47ba60655f2b7"
     },
     {
       "path": "reference/essential-knots.md",
@@ -1282,7 +1616,9 @@
         "guide",
         "knowledge",
         "reference"
-      ]
+      ],
+      "bytes": 19241,
+      "sha256": "a5cabe597191d07c89db00bdf873eb75a64d0b87b2d0c44e8a05f5fc5ec9b340"
     },
     {
       "path": "reference/fire-starting-methods-comparison.md",
@@ -1292,7 +1628,9 @@
         "guide",
         "knowledge",
         "reference"
-      ]
+      ],
+      "bytes": 16944,
+      "sha256": "3e3de23d30d8abc10e3ec6734918e33f563f08ff175bb87256a48c1880306d81"
     },
     {
       "path": "reference/first-aid-quick-reference.md",
@@ -1302,7 +1640,9 @@
         "guide",
         "knowledge",
         "reference"
-      ]
+      ],
+      "bytes": 15285,
+      "sha256": "f027de7076739ee1a01e5c10d37b145b8d51770b601ff3d237079516cfecf636"
     },
     {
       "path": "reference/form-example.md",
@@ -1312,7 +1652,9 @@
         "guide",
         "knowledge",
         "reference"
-      ]
+      ],
+      "bytes": 2037,
+      "sha256": "0b1aa710ce1ffb0cc81c058d830d94897d8a91b439b5bd4aa74cdd91c9ff6d99"
     },
     {
       "path": "reference/knots-quick-reference.md",
@@ -1322,7 +1664,9 @@
         "guide",
         "knowledge",
         "reference"
-      ]
+      ],
+      "bytes": 13984,
+      "sha256": "fa1db0b4110d42fc910dfa85ee00d038e271ca1b47d41229231dc4b9f6819fbf"
     },
     {
       "path": "reference/navigation-techniques-field-guide.md",
@@ -1332,7 +1676,9 @@
         "guide",
         "knowledge",
         "reference"
-      ]
+      ],
+      "bytes": 12368,
+      "sha256": "fadbadaa7323157ea933da2f931b7716c50c100b954ffdcbe2bd7e3a9095e826"
     },
     {
       "path": "reference/numerology-basics.md",
@@ -1342,7 +1688,9 @@
         "guide",
         "knowledge",
         "reference"
-      ]
+      ],
+      "bytes": 5917,
+      "sha256": "0a9b5730c29d3168d73716053e8f9df495f5f308c729e29c6e2118db6d9db729"
     },
     {
       "path": "reference/planetary-systems-galaxies.md",
@@ -1354,7 +1702,9 @@
         "reference",
         "astronomy",
         "cosmology"
-      ]
+      ],
+      "bytes": 12895,
+      "sha256": "48f062fdcaea057d9dfa4c9fba3ab66494571072eec12ce7c61eff101a634872"
     },
     {
       "path": "reference/seasonal-calendar-australia.md",
@@ -1364,7 +1714,9 @@
         "guide",
         "knowledge",
         "reference"
-      ]
+      ],
+      "bytes": 21594,
+      "sha256": "95b23c1bdfb13e9544ffba351ca6920871dd57171a958e893f8c3852afbebeac"
     },
     {
       "path": "reference/survival-priorities-chart.md",
@@ -1374,7 +1726,9 @@
         "guide",
         "knowledge",
         "reference"
-      ]
+      ],
+      "bytes": 11335,
+      "sha256": "f496864b7e905a6475515f845486e93ad2d0917b1424a7b5a15363956785e8a8"
     },
     {
       "path": "reference/water-purification-methods-comparison.md",
@@ -1384,7 +1738,9 @@
         "guide",
         "knowledge",
         "reference"
-      ]
+      ],
+      "bytes": 19954,
+      "sha256": "9f45ce228a8d85ff4853f1bd963c146c8fbf44b97880eb0ea681128079f3b57d"
     },
     {
       "path": "reference/world-map-layers.md",
@@ -1395,13 +1751,17 @@
         "knowledge",
         "reference",
         "mapping"
-      ]
+      ],
+      "bytes": 7174,
+      "sha256": "88d86d857e6504f58ddb2d84c0c2ce3d42e1d39841b79ecab4a64fb672936e17"
     },
     {
       "path": "research/core-scope.md",
       "uid": "",
       "title": "",
-      "tags": []
+      "tags": [],
+      "bytes": 1061,
+      "sha256": "9b2008fbfe824835310a1b6ab28624dd0763f25baf562699841c3749bfb2bb0b"
     },
     {
       "path": "research/enhancement-plan.md",
@@ -1411,19 +1771,25 @@
         "planning",
         "curation",
         "evidence"
-      ]
+      ],
+      "bytes": 3912,
+      "sha256": "a1ae138061c9fd23109a597ff2ab407237cb4dd9dd48dcabb99307c9acccd785"
     },
     {
       "path": "research/length-conversions.md",
       "uid": "",
       "title": "",
-      "tags": []
+      "tags": [],
+      "bytes": 1549,
+      "sha256": "c75c4293a141d4c81cae61d8a1ac9cb23323cf2315f9e968575a1375b7f24a6e"
     },
     {
       "path": "research/navigation.md",
       "uid": "",
       "title": "",
-      "tags": []
+      "tags": [],
+      "bytes": 2412,
+      "sha256": "e19b881ab32ad17171d07f7d7fbd6964cf4042f626f65e8af32578831538faa8"
     },
     {
       "path": "shelter/README.md",
@@ -1434,7 +1800,9 @@
         "knowledge",
         "shelter",
         "survival"
-      ]
+      ],
+      "bytes": 8839,
+      "sha256": "a4cfa3e6947e804ace8042741c43e72324cee21359e4a6d36c05af5e6e659716"
     },
     {
       "path": "shelter/a-frame_shelters.md",
@@ -1444,7 +1812,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 4932,
+      "sha256": "01b6cb2206529a8598dc05ed6c339d49520da3a560acc2b716d754f4e419884e"
     },
     {
       "path": "shelter/camouflage_techniques.md",
@@ -1454,7 +1824,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 2650,
+      "sha256": "4bb6fd5c693ae49b46c004d63cfb7f95cc9c7eab08e38a27ecfc156333312711"
     },
     {
       "path": "shelter/debris_huts.md",
@@ -1464,7 +1836,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 5564,
+      "sha256": "1182359d92fe05b9dc4aad1e28eda9b938f21828c48b448954d8bb9c8b00c1d9"
     },
     {
       "path": "shelter/desert_shade_structures.md",
@@ -1474,7 +1848,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 3243,
+      "sha256": "b88c0b2412da57b1bba0b5c5a440b5c325f56a2b097a34802d9e930e3e43b413"
     },
     {
       "path": "shelter/elevated_platform_shelters.md",
@@ -1484,7 +1860,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 2603,
+      "sha256": "77e0fd2568f8bde236cb49b8c12d991faacc638bf6aaf82ef7261c559295b4eb"
     },
     {
       "path": "shelter/emergency_shelters.md",
@@ -1494,7 +1872,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 5442,
+      "sha256": "eeb95715e86796d23084fde9631ab90d9efba038c899a69bbeab5e498601a609"
     },
     {
       "path": "shelter/group_shelter_construction.md",
@@ -1504,7 +1884,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 12690,
+      "sha256": "31040391c36ce91924833b53425a0bb80502a3bd0bfa49d0987f85d826366db3"
     },
     {
       "path": "shelter/insulation_techniques.md",
@@ -1514,7 +1896,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 9554,
+      "sha256": "e1484d2d1b0d1c9398120d9a3939639dfb34484f16a6591b9260cf1170c7cfd4"
     },
     {
       "path": "shelter/knot_tying.md",
@@ -1524,7 +1908,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 5736,
+      "sha256": "b851658bb2ca861f3f33d55220cdcf67e6bcbc7258668b1afb2ccf2d729ce395"
     },
     {
       "path": "shelter/lashing_techniques.md",
@@ -1534,7 +1920,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 10147,
+      "sha256": "8e11d21fa593778921b1feba79851498c2aafdb54eb1073d41758f5ff11d3810"
     },
     {
       "path": "shelter/lean-to_construction.md",
@@ -1544,7 +1932,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 11801,
+      "sha256": "37decb25664d7aa51cc48721b95b833aa385d2e696729aa0469a991f516acfa6"
     },
     {
       "path": "shelter/natural_shelter_modifications.md",
@@ -1554,7 +1944,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 10744,
+      "sha256": "b12a5ede59ccba4073284bd01ba3d2f5bca661f05e0b061b023f09b291856870"
     },
     {
       "path": "shelter/shelter_drainage_systems.md",
@@ -1564,7 +1956,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 11847,
+      "sha256": "f8781cb7ca9643db2cbf3b3e9a243058b98af4df2c9500dbb7ed99aec0c052d5"
     },
     {
       "path": "shelter/shelter_site_selection.md",
@@ -1574,7 +1968,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 6836,
+      "sha256": "6e1d74b82a3166ec62e57d61ae8f927db42cce0c1df36a69273255010b12c3ce"
     },
     {
       "path": "shelter/shelter_ventilation.md",
@@ -1584,7 +1980,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 4080,
+      "sha256": "97f40e6fea98205ef0c5a19d584fa320e340712ff08bac9325c997c6c576d222"
     },
     {
       "path": "shelter/snow_cave_construction.md",
@@ -1594,7 +1992,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 10728,
+      "sha256": "187a5d518cf615cb10cdc95420563ef980b9cad93734ad22ea378ac27757dd8c"
     },
     {
       "path": "shelter/tarp_shelter_configurations.md",
@@ -1604,7 +2004,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 11273,
+      "sha256": "9f20fd053aa9ec8f084261913f4b9d7a64bfb75bee31d4d281f182ab9479f977"
     },
     {
       "path": "shelter/tropical_shelter_building.md",
@@ -1614,7 +2016,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 11163,
+      "sha256": "d6a65042206906d6e5e6817c4ea726570802935c821c74e5b6231549f564063b"
     },
     {
       "path": "shelter/underground_shelters.md",
@@ -1624,7 +2028,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 11225,
+      "sha256": "1d1ec6c39bf4fd6d609fb1b87d342d947b266bce789c86bd36bfa56f5a014954"
     },
     {
       "path": "shelter/weatherproofing.md",
@@ -1634,7 +2040,9 @@
         "guide",
         "knowledge",
         "shelter"
-      ]
+      ],
+      "bytes": 5081,
+      "sha256": "5083488692e5dc23475e3623f8929e2cb8d8afc0a04accc29acd083b0154b3d3"
     },
     {
       "path": "skills/campfire-activities.md",
@@ -1644,7 +2052,9 @@
         "guide",
         "knowledge",
         "skills"
-      ]
+      ],
+      "bytes": 2418,
+      "sha256": "ffacd72c63e70227c84ec5dd17c15e0799c865d6b5371e9a4998e9cfe711fcb2"
     },
     {
       "path": "skills/dice-games.md",
@@ -1654,7 +2064,9 @@
         "guide",
         "knowledge",
         "skills"
-      ]
+      ],
+      "bytes": 2799,
+      "sha256": "ef664de9a5a385e9c355af00b4146278c7eb515506fb4d2bdc5fdb6dae39ef17"
     },
     {
       "path": "skills/map-reading-basics.md",
@@ -1664,7 +2076,9 @@
         "guide",
         "knowledge",
         "skills"
-      ]
+      ],
+      "bytes": 1912,
+      "sha256": "c35883a531a47f3050e186835f051e0411d9494518832e59ed3c4e79c9307aa6"
     },
     {
       "path": "skills/sewing-mending-basics.md",
@@ -1674,7 +2088,9 @@
         "guide",
         "knowledge",
         "skills"
-      ]
+      ],
+      "bytes": 14258,
+      "sha256": "efad5b7155eab693a8eb21dae51850041202240151ac6ddd23add93ee1947133"
     },
     {
       "path": "skills/tool-skills-maintenance.md",
@@ -1684,19 +2100,25 @@
         "guide",
         "knowledge",
         "skills"
-      ]
+      ],
+      "bytes": 16826,
+      "sha256": "eba9ebe5b25e937b660f044407e50ea14fa541eecba99574e4fad2e5a1840b8b"
     },
     {
       "path": "standards/COMMUNICATIONS-LOOP-SPEC.md",
       "uid": "",
       "title": "",
-      "tags": []
+      "tags": [],
+      "bytes": 3436,
+      "sha256": "50467b914f903c160c7ef6a1e70833e90e668490195b4ee08cd0cf7ffa774f3e"
     },
     {
       "path": "standards/CONTAINER-STANDARDS.md",
       "uid": "",
       "title": "",
-      "tags": []
+      "tags": [],
+      "bytes": 2405,
+      "sha256": "0355d7048b52f83abe5b5f9628613950d543252fda5d397de02b84b6341dfe96"
     },
     {
       "path": "standards/DEVICE-DISPLAY-STANDARDS.md",
@@ -1710,13 +2132,17 @@
         "gridcore",
         "prose",
         "sonic-screwdriver"
-      ]
+      ],
+      "bytes": 4771,
+      "sha256": "a69dc372262dcaff29f86100be214d324d8d475203d46c37c6ac32db7ecc4a03"
     },
     {
       "path": "standards/GRIDCORE-LATTICE-SPEC.md",
       "uid": "",
       "title": "",
-      "tags": []
+      "tags": [],
+      "bytes": 5100,
+      "sha256": "5e5fb1322211d912466d442049f335e40c1484a724c87d11ddd3867ae1cfcbb9"
     },
     {
       "path": "standards/PROSE-STANDARDS.md",
@@ -1727,13 +2153,17 @@
         "prose",
         "typography",
         "usx"
-      ]
+      ],
+      "bytes": 2681,
+      "sha256": "028404cb19a445b2d8d2240322034abcebeb658656f8d24e6b8a29a442968cc5"
     },
     {
       "path": "standards/USX-STYLE-SPEC.md",
       "uid": "",
       "title": "",
-      "tags": []
+      "tags": [],
+      "bytes": 3359,
+      "sha256": "a2a8b893f1e254066317f59f471f9a37a40f857c1841317019800eadac569d04"
     },
     {
       "path": "survival/INDEX.md",
@@ -1743,7 +2173,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 7698,
+      "sha256": "de9561d638b01900ea8c7cd3fc59aa11315fdbdba1913d09cac70ef767ae29b6"
     },
     {
       "path": "survival/README.md",
@@ -1753,7 +2185,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 3302,
+      "sha256": "d3c8fc853f885e2014cc823e681c6756e68bd28a7ef6e78eb50b3a2c4537e6bf"
     },
     {
       "path": "survival/boiling-purification.md",
@@ -1763,7 +2197,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 7122,
+      "sha256": "625656298cd2ff60dd6ea68d24ce384958878b04cb83b981af6907310c96e8ef"
     },
     {
       "path": "survival/bush-navigation.md",
@@ -1773,7 +2209,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 21611,
+      "sha256": "115cda11089b524de15986bf725c8208abdaa1f9f55dd2edbc8f39bb50e94e42"
     },
     {
       "path": "survival/bush-tucker-foraging.md",
@@ -1783,7 +2221,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 21828,
+      "sha256": "f8f9a4c3a30698bbc95df718d5ecd184fd7bb1cbf304785c697be89861ee98a4"
     },
     {
       "path": "survival/bushfire-survival.md",
@@ -1793,7 +2233,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 25320,
+      "sha256": "cef7a25ad679f03cf66b3c87e4822e30a4fe3024d8009b409397748b0d6482d7"
     },
     {
       "path": "survival/chemical-purification.md",
@@ -1803,7 +2245,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 9159,
+      "sha256": "b04df518f8c4cb2594592ceb27926899b571b845d587599fe627a95b7e4984f4"
     },
     {
       "path": "survival/composting-basics.md",
@@ -1813,7 +2257,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 12604,
+      "sha256": "cf19337565180fcfdd43d604f848f5464178b1b116b2385c47d175a60fb3af63"
     },
     {
       "path": "survival/drying-dehydration.md",
@@ -1823,7 +2269,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 13458,
+      "sha256": "7efbbca4c34d78cbc1505807e1d68e61b1cdb4f915031c9d1a7544624036002d"
     },
     {
       "path": "survival/emergency-debris-hut.md",
@@ -1833,7 +2281,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 4968,
+      "sha256": "b09431ba704e0bc24359478287fe6f047353f831ecade4ab085602b5d3217795"
     },
     {
       "path": "survival/essential-knots.md",
@@ -1843,7 +2293,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 11157,
+      "sha256": "68684a8cb6ad7406df7537f62e51313abebca587d4b67bdbb86f30d482146e2c"
     },
     {
       "path": "survival/fire-building-basics.md",
@@ -1853,7 +2305,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 11154,
+      "sha256": "9b592d356af1cce88f4db81de97881572593ea1025b8b567737cd8c234fd1d89"
     },
     {
       "path": "survival/knife-sharpening.md",
@@ -1863,7 +2317,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 11523,
+      "sha256": "7e1fa4f8b1b340b51cdd83b387c26d29705584cf2cc0edd5ac5aa1927ac3565a"
     },
     {
       "path": "survival/knot-tying.md",
@@ -1873,7 +2329,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 18182,
+      "sha256": "8ed09e54f6c959e47f1a791614b0bc9f55726af9a34ba065873e399fc5e878c6"
     },
     {
       "path": "survival/lean-to-shelter.md",
@@ -1883,7 +2341,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 6271,
+      "sha256": "968342e4954d5024d15462b9802b4e402a62cdb6123c5465ff035a0a89809154"
     },
     {
       "path": "survival/map-compass-basics.md",
@@ -1893,7 +2353,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 12674,
+      "sha256": "009aa1a804cebaf9dc870c7155a8a254360864fdfe5e8a1cfb1c980a6f9074df"
     },
     {
       "path": "survival/rainwater-harvesting.md",
@@ -1903,7 +2365,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 12776,
+      "sha256": "8a8393cf6b2605f5bd321654afa81afb137c46987f8999f1537540c8e197ae31"
     },
     {
       "path": "survival/shelter-construction.md",
@@ -1913,7 +2377,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 19445,
+      "sha256": "fd589869ea3d454e735cd94b96207ada04dc4a5f170d554205616732b4b718ed"
     },
     {
       "path": "survival/situational-awareness.md",
@@ -1923,7 +2389,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 14298,
+      "sha256": "35f524d8e102cf8f41bf7fa731aff02e8fee33c6b5aaf36f683c118f4a4ed721"
     },
     {
       "path": "survival/snakebite-treatment.md",
@@ -1933,7 +2401,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 27044,
+      "sha256": "f14bf0b9151d620a382c0edc406da0ac4a20aa6399470f247d69c3fa894aa062"
     },
     {
       "path": "survival/snow-shelters.md",
@@ -1943,7 +2413,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 12108,
+      "sha256": "e9c59b590cdae35b2fff6a5a3c51609a49ce5244723e35e4ab40a0ae3a29ab17"
     },
     {
       "path": "survival/solar-power-basics.md",
@@ -1953,7 +2425,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 14303,
+      "sha256": "a2b93fe840c75761af967a57a12d329e844781e652313149d7c70942be609a64"
     },
     {
       "path": "survival/tarp-shelter-configurations.md",
@@ -1963,7 +2437,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 11394,
+      "sha256": "fb8d4b4b3d2454abc85598f474bd42437081207c35005771f381cf9a83ac1503"
     },
     {
       "path": "survival/water-purification-methods.md",
@@ -1973,7 +2449,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 27019,
+      "sha256": "2c3a9513c3458201553ac0af5bf3cb35c66c7e33622b2732fb1cfe40ce74c392"
     },
     {
       "path": "survival/water-sources-wilderness.md",
@@ -1983,7 +2461,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 28005,
+      "sha256": "d02de3576be88d58901abcefa2d22b0ecdde85b9cebec7d1e3dac39c2fe41879"
     },
     {
       "path": "survival/wild-edible-basics.md",
@@ -1993,7 +2473,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 12169,
+      "sha256": "090c440eee88f708f56040da72fd0ace2975f2ee6f6cf9d5861e3630a01fd92c"
     },
     {
       "path": "survival/wound-care-bleeding.md",
@@ -2003,7 +2485,9 @@
         "guide",
         "knowledge",
         "survival"
-      ]
+      ],
+      "bytes": 11566,
+      "sha256": "8d1658f212787167c71efb85e50281da500b3cd39a12f7e246adbaddc3144d4c"
     },
     {
       "path": "tech/README.md",
@@ -2013,7 +2497,9 @@
         "guide",
         "knowledge",
         "tech"
-      ]
+      ],
+      "bytes": 5632,
+      "sha256": "4837e53173ddd8bbdf502782748f2e69f535791f0b4e082979733e0c568f0b46"
     },
     {
       "path": "tech/control-flow.md",
@@ -2023,7 +2509,9 @@
         "guide",
         "knowledge",
         "tech"
-      ]
+      ],
+      "bytes": 15329,
+      "sha256": "fa3613a51a782920e8c2fd093ca359a24479c420cf5d31e40a48e611f9ea12ef"
     },
     {
       "path": "tech/daily-automation.md",
@@ -2033,7 +2521,9 @@
         "guide",
         "knowledge",
         "tech"
-      ]
+      ],
+      "bytes": 10798,
+      "sha256": "67a9247ac65bb6b7e2fb6fa8705e90a25ca756164cee2b9565f526d18979073c"
     },
     {
       "path": "tech/devices/README.md",
@@ -2043,7 +2533,81 @@
         "guide",
         "knowledge",
         "tech"
-      ]
+      ],
+      "bytes": 5720,
+      "sha256": "e39e630ee484109393670a25024e9560b406497ea24cbf1927bffb9153e1b504"
+    },
+    {
+      "path": "tech/devices/android-tablet.md",
+      "uid": "",
+      "title": "Procedure: Android tablet",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 1772,
+      "sha256": "5b1c48e93604fc39a21ed5a23cffe505b87815cead7af5b83513f57a8155ac19"
+    },
+    {
+      "path": "tech/devices/dell-2020-pc.md",
+      "uid": "",
+      "title": "Procedure: Dell PC (2020)",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 2100,
+      "sha256": "2541bfc98ffbc727d2da4ede4f37d0ee1eccb2b9b6ee0fbbf0a4c232169fe5d0"
+    },
+    {
+      "path": "tech/devices/device-capabilities.md",
+      "uid": "",
+      "title": "Device capabilities (generated)",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 5099,
+      "sha256": "06359ae7113c5ee1969c6db35dca564795b9a0e8523da1d0d634855dc3f98938"
+    },
+    {
+      "path": "tech/devices/esp32-c3-devkitm-1.md",
+      "uid": "",
+      "title": "Procedure: ESP32-C3-DevKitM-1",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 2019,
+      "sha256": "1efe57a451b7e6acb8fd76b2852e4d89b30aa568a9c15ad0e3d9a8e1549c1dc1"
+    },
+    {
+      "path": "tech/devices/esp32-devkitc-v4.md",
+      "uid": "",
+      "title": "Procedure: ESP32-DevKitC V4",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 2013,
+      "sha256": "a5d714c2902f30438a9d008ff1334c93ed17839754f80d35c6f47cec8726960e"
+    },
+    {
+      "path": "tech/devices/esp32-s3-devkitc-1.md",
+      "uid": "",
+      "title": "Procedure: ESP32-S3-DevKitC-1",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 2019,
+      "sha256": "09323ea89f69fabada75e7e1f582b427aae12bb43d2510c24acbf1b5f272300e"
     },
     {
       "path": "tech/devices/firmware.md",
@@ -2053,7 +2617,117 @@
         "guide",
         "knowledge",
         "tech"
-      ]
+      ],
+      "bytes": 7183,
+      "sha256": "805d6dc8712ed37241b79bd31937b4d08c52a2a09143831d68c3faf38cd659ed"
+    },
+    {
+      "path": "tech/devices/gl-inet-mt300n-v2.md",
+      "uid": "",
+      "title": "Procedure: GL-MT300N-V2 (Mango)",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 2023,
+      "sha256": "58db9420adc5f49a7e7a9c3b96237fe60d1c467ba62900f146482d3b921ad504"
+    },
+    {
+      "path": "tech/devices/heltec-wifi-lora-32-v2.md",
+      "uid": "",
+      "title": "Procedure: WiFi LoRa 32 V2",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 2014,
+      "sha256": "cd2bcd6b03eb7e3f45f41314b13e9386d3ddb37557a6519b79124e7c27c2e954"
+    },
+    {
+      "path": "tech/devices/imac-m2.md",
+      "uid": "",
+      "title": "Procedure: iMac (M2)",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 2071,
+      "sha256": "7ca03c493788a63c4a500ef572c782921c510f3f979c53b1475dff3e72fbf3f2"
+    },
+    {
+      "path": "tech/devices/ipad-pro.md",
+      "uid": "",
+      "title": "Procedure: iPad Pro",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 1753,
+      "sha256": "13e222662578adf0f88c5b3a74c52e52747ed0d01d9088f6c6c05716224a364f"
+    },
+    {
+      "path": "tech/devices/ipad.md",
+      "uid": "",
+      "title": "Procedure: iPad",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 1741,
+      "sha256": "06b8e73060ff6c8ed6fec7a6f69b903d78558f63527d072e72e020da122e938c"
+    },
+    {
+      "path": "tech/devices/lilygo-ttgo-t-display.md",
+      "uid": "",
+      "title": "Procedure: TTGO T-Display",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 2011,
+      "sha256": "78dfd8a0ca09a0ce1ff0fe365dc9700e9717786135fa5c203fb1253e0660c638"
+    },
+    {
+      "path": "tech/devices/linksys-wrt3200acm.md",
+      "uid": "",
+      "title": "Procedure: WRT3200ACM",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 2004,
+      "sha256": "dca49535db82b54df7bed02f2a74f0196e8651cfa6eef2b6ae881fe399eacae4"
+    },
+    {
+      "path": "tech/devices/m5stack-stick-c-plus.md",
+      "uid": "",
+      "title": "Procedure: Stick C Plus",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 2007,
+      "sha256": "cd8978a424528939ad6f14da00bb8b98c3e3c89af1ad57efadde8b960086bda7"
+    },
+    {
+      "path": "tech/devices/macbook-air.md",
+      "uid": "",
+      "title": "Procedure: MacBook Air (Mac14,15)",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 2514,
+      "sha256": "fc235f19e62a1e141a7299ddab90e950738f6628e92b9a6e429ca62e7b7b35af"
     },
     {
       "path": "tech/devices/meshcore.md",
@@ -2063,7 +2737,21 @@
         "guide",
         "knowledge",
         "tech"
-      ]
+      ],
+      "bytes": 7710,
+      "sha256": "9d3c118d1d86616c38e5e05209f5e38767f0c3b4b965e2fd9ae465c947b01891"
+    },
+    {
+      "path": "tech/devices/netgear-r7800.md",
+      "uid": "",
+      "title": "Procedure: Nighthawk X4S R7800",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 2017,
+      "sha256": "ef3e59c9ab02b46218799d5b26525f3e5b2d36994d03fd74534956a8f7cd0c45"
     },
     {
       "path": "tech/devices/screwdriver.md",
@@ -2073,7 +2761,81 @@
         "guide",
         "knowledge",
         "tech"
-      ]
+      ],
+      "bytes": 7380,
+      "sha256": "089f8d85d92f44c45f105a2f11ff68c5148afcab6db892c230dc3c065cea7cdf"
+    },
+    {
+      "path": "tech/devices/sonic-platform.md",
+      "uid": "",
+      "title": "Procedure: Sonic Screwdriver",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 2053,
+      "sha256": "20d54cf99cd6180f559e577c1bddd6aaac671e077e171b5b11c52d5eb3ba156a"
+    },
+    {
+      "path": "tech/devices/tp-link-archer-c7.md",
+      "uid": "",
+      "title": "Procedure: Archer C7 AC1750",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 2015,
+      "sha256": "66db5c7a9dd10db78aba28851976ed522fcfc9ee9a69635f92df8e44d84cb2dc"
+    },
+    {
+      "path": "tech/devices/ubiquiti-edgerouter-x.md",
+      "uid": "",
+      "title": "Procedure: EdgeRouter X",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 2012,
+      "sha256": "01433dc35d85ce9d2d2f906f15795d9bf8606a77ab1a5eee59049691a33736ec"
+    },
+    {
+      "path": "tech/devices/ucode-platform.md",
+      "uid": "",
+      "title": "Procedure: uCode",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 2019,
+      "sha256": "d5d67aad5be40babc3529adc8df85ad14ca7b6b3db9b47d6d2e55e9d32e572b5"
+    },
+    {
+      "path": "tech/devices/ucore-platform.md",
+      "uid": "",
+      "title": "Procedure: uCore",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 1980,
+      "sha256": "238109d9ae3d409590eacd0eb2f7b7a091abb6fe9fd23bc44891ce48da5c3e1b"
+    },
+    {
+      "path": "tech/devices/udos-platform.md",
+      "uid": "",
+      "title": "Procedure: uDos",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "bytes": 1987,
+      "sha256": "815a1c6bfedd88438ef4a3cfd4f60e5aba284d420095834f5b94c3f9c81fefb9"
     },
     {
       "path": "tech/pomodoro-guide.md",
@@ -2083,7 +2845,22 @@
         "guide",
         "knowledge",
         "tech"
-      ]
+      ],
+      "bytes": 10975,
+      "sha256": "161d4111fa041ab8c3675f558d5586a3800aa577c054307ebf613b392a578643"
+    },
+    {
+      "path": "tech/software-library.md",
+      "uid": "",
+      "title": "Software library",
+      "tags": [
+        "reference",
+        "software",
+        "library",
+        "generated"
+      ],
+      "bytes": 6999,
+      "sha256": "25518f735a1ba005a64698b8ee1f32be90acd7993e32b04de60d0323fd9ac743"
     },
     {
       "path": "tech/ucode-mini-game.md",
@@ -2093,7 +2870,9 @@
         "guide",
         "knowledge",
         "tech"
-      ]
+      ],
+      "bytes": 2079,
+      "sha256": "ba4024ff4963b095a7526fc1b1827c9a1d212477b850886863106b17ab572515"
     },
     {
       "path": "tech/variables.md",
@@ -2103,7 +2882,9 @@
         "guide",
         "knowledge",
         "tech"
-      ]
+      ],
+      "bytes": 7697,
+      "sha256": "ed06d45adfb8f1f6f7101376381b2f9e60c0635522a324aaf7247282aec34ad4"
     },
     {
       "path": "water/README.md",
@@ -2114,7 +2895,9 @@
         "knowledge",
         "water",
         "survival"
-      ]
+      ],
+      "bytes": 5143,
+      "sha256": "29f86ab6a958ae217f5b7fefae51dc30110a93417902ffe9396c7a03d29ac932"
     },
     {
       "path": "water/boiling-purification.md",
@@ -2124,7 +2907,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 8293,
+      "sha256": "3e6de65e5688120d5cc932e5c4ba11a41a3ae42b7c7dc292b0b99c7cabb7ee56"
     },
     {
       "path": "water/chemical-purification.md",
@@ -2134,7 +2919,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 9265,
+      "sha256": "75014c02a9bc5f0e2d8e2286138aa33606fe9d9dc1825528be5507cd05adcd3e"
     },
     {
       "path": "water/coastal_water_desalination.md",
@@ -2144,7 +2931,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 10694,
+      "sha256": "b5fee3122491466bfebba1db7134dcdfe7fd5fefd8437fa30644fc5fe6080446"
     },
     {
       "path": "water/desert_water_procurement.md",
@@ -2154,7 +2943,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 10282,
+      "sha256": "76cfe39206451966232cbdd4e68c17387399a956f64adf4a5192c103f3a068ec"
     },
     {
       "path": "water/emergency_water_sources.md",
@@ -2164,7 +2955,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 2379,
+      "sha256": "2653d49ccebf814738a4692cd560ba50eab09abfbdfa7af6088d7ff19e54c7d2"
     },
     {
       "path": "water/finding_water_sources.md",
@@ -2174,7 +2967,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 12296,
+      "sha256": "002338b77e68f149528dfb45d766874cfaa9d04d064d793d8941ac044787b87c"
     },
     {
       "path": "water/ice_and_snow_water_extraction.md",
@@ -2184,7 +2979,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 10585,
+      "sha256": "e421a86e8a98a17101395b85f0946ff7d57c5d50915c9646a81da94b35a07d0b"
     },
     {
       "path": "water/long-term_water_storage.md",
@@ -2194,7 +2991,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 13936,
+      "sha256": "0276eb96c28fc5344bcbb59b7a890200cf7a8b31ea0376578875462d5e1087d7"
     },
     {
       "path": "water/plant_water_sources.md",
@@ -2204,7 +3003,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 9711,
+      "sha256": "3c58965a9bb2b5f9797d28ecc1a68ff5ae75b4a32fd0540bd651bea820729b41"
     },
     {
       "path": "water/rainwater-harvesting.md",
@@ -2214,7 +3015,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 14103,
+      "sha256": "633965265efe8dd7c43753e5dd0e60dbddb10393fc44b363b41f51cfdd079249"
     },
     {
       "path": "water/rainwater_collection.md",
@@ -2224,7 +3027,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 3531,
+      "sha256": "a32c2a6166d844c2548d00fd9fb9a8660d8cacdcd739cddbd5adeec87b4eee6f"
     },
     {
       "path": "water/solar_still_construction.md",
@@ -2234,7 +3039,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 5523,
+      "sha256": "d493bc2e05b4931d17ebdf80daf7310a8a6c837ed62f62dfdb19bff496719fbb"
     },
     {
       "path": "water/spring_water_identification.md",
@@ -2244,7 +3051,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 11326,
+      "sha256": "d9cf5300d17b613d4279684a427f46532bb6717e1bfae0727af09b1bc9ee11c1"
     },
     {
       "path": "water/transpiration_bag_technique.md",
@@ -2254,7 +3063,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 11613,
+      "sha256": "073563ff0dc1792888c6f509ebc9a760f8dc662f144a5c063a92506feb652f9f"
     },
     {
       "path": "water/underground_water_detection.md",
@@ -2264,7 +3075,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 12291,
+      "sha256": "c0af27756e672a4a5985c67ab85af9f6b7106eaf05f1192d7aa298ef8cfab21e"
     },
     {
       "path": "water/water-purification-methods.md",
@@ -2274,7 +3087,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 27984,
+      "sha256": "3ea7c7536a978acdef784003249c87ebad771b0f99f73fbdf2db911deea2c210"
     },
     {
       "path": "water/water-sources.md",
@@ -2284,7 +3099,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 28776,
+      "sha256": "1bcce8d80139866c520b474c3a41022713ac55c0b79c637da2203dd1238f4cb9"
     },
     {
       "path": "water/water_conservation.md",
@@ -2294,7 +3111,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 6580,
+      "sha256": "8d89cafa3df7dc61ef58a41cab30b195948e1df7d81847eb29440cefb4196124"
     },
     {
       "path": "water/water_contamination_signs.md",
@@ -2304,7 +3123,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 10799,
+      "sha256": "ffa57e00c33cc0a4fb549b917c356bbf4f12b9adc49d9a9d770e0e12b53a8dea"
     },
     {
       "path": "water/water_filtration_systems.md",
@@ -2314,7 +3135,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 5505,
+      "sha256": "4085121e0c7549f0cbc2343d4a53d70d1468ae038fac5ffed8083e765c10a02d"
     },
     {
       "path": "water/water_purification_methods.md",
@@ -2324,7 +3147,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 7635,
+      "sha256": "7e6dd4fa0e01294c1ff1e5753eb6f053aba4333c72100af62f5d3ca2259a40f5"
     },
     {
       "path": "water/water_quality_testing.md",
@@ -2334,7 +3159,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 5025,
+      "sha256": "4fa4e127235b643c6a94721ed43b8e4a7f67f03445ae737293bcb44f34f74848"
     },
     {
       "path": "water/water_rationing_strategies.md",
@@ -2344,7 +3171,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 12592,
+      "sha256": "3c7372a532a3028ce3c70dc6237f495c57d97b7a591dd755b23b6544e160d90b"
     },
     {
       "path": "water/water_storage_techniques.md",
@@ -2354,7 +3183,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 9732,
+      "sha256": "aa20708b8420ab3cc3a31b57ba865ed0c15b5e9b4796b12179583b88b45459a2"
     },
     {
       "path": "water/well_digging_basics.md",
@@ -2364,7 +3195,9 @@
         "guide",
         "knowledge",
         "water"
-      ]
+      ],
+      "bytes": 2846,
+      "sha256": "8e9eb1cd2f6fe14b6ba3ab1d8711f165cdbddcf309f04048265ab90a1cb646eb"
     },
     {
       "path": "wellbeing/README.md",
@@ -2374,7 +3207,9 @@
         "guide",
         "knowledge",
         "wellbeing"
-      ]
+      ],
+      "bytes": 4312,
+      "sha256": "310c5203a092b59692587e41a92afdd1102cbc9737e7ddcb7af77069fb3343bb"
     },
     {
       "path": "wellbeing/circadian-rhythms.md",
@@ -2384,7 +3219,9 @@
         "guide",
         "knowledge",
         "wellbeing"
-      ]
+      ],
+      "bytes": 5816,
+      "sha256": "29c18735be1b86ecf840f25b16fa45e7eb7ea384294a7809b43103d3c8e4b534"
     },
     {
       "path": "wellbeing/mood-factors.md",
@@ -2394,7 +3231,9 @@
         "guide",
         "knowledge",
         "wellbeing"
-      ]
+      ],
+      "bytes": 5752,
+      "sha256": "e2bdfed97ad4cfcc357b75f20eb1a03b6a3aa7db3868f28c67629fc8ee19cbd7"
     },
     {
       "path": "wellbeing/sleep-hygiene-optimization.md",
@@ -2404,7 +3243,9 @@
         "guide",
         "knowledge",
         "wellbeing"
-      ]
+      ],
+      "bytes": 22633,
+      "sha256": "3f7da48ad355d1db22479465ceb1afe21379c45268ee6ce289853e98513d1cfb"
     },
     {
       "path": "wellbeing/stress-management-resilience.md",
@@ -2414,7 +3255,9 @@
         "guide",
         "knowledge",
         "wellbeing"
-      ]
+      ],
+      "bytes": 22898,
+      "sha256": "805b86bbb0eb8e3cb9308687dcc46bd8ff8d1df21b2abf49a25e3b87bb23fc13"
     }
   ]
 }
