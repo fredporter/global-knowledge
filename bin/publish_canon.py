@@ -54,10 +54,17 @@ def tracked_files() -> list[str]:
 
 
 def preconditions(skip_checks: bool) -> list[str]:
-    """Everything that must be true before canon is published. Returns failures."""
+    """Everything that must be true before canon is published. Returns failures.
+
+    Only *tracked* modifications block a publish: the publisher ships what git tracks, so
+    an untracked cache file cannot make the copy unsafe, and refusing over one turned a
+    bytecode directory into a publishing outage.
+    """
     failures: list[str] = []
 
-    status = run("git", "-C", str(ROOT), "status", "--porcelain")
+    status = run(
+        "git", "-C", str(ROOT), "status", "--porcelain", "--untracked-files=no"
+    )
     if status.stdout.strip():
         failures.append("working tree is dirty: commit or stash before publishing")
 
