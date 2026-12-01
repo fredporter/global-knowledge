@@ -91,7 +91,16 @@ def sha256_of(path: Path) -> str:
 
 
 def make_writable(root: Path) -> None:
-    """Published files are read-only; open them up before replacing them."""
+    """Published files are read-only; open them up before replacing them.
+
+    The root itself matters: sealing sets it to 0555, and a second publish that cannot
+    write to the top of the tree fails on its first top-level file.
+    """
+    if root.exists():
+        try:
+            root.chmod(0o755)
+        except OSError:
+            pass
     for path in sorted(root.rglob("*"), reverse=True):
         try:
             path.chmod(0o755 if path.is_dir() else 0o644)
