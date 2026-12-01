@@ -88,9 +88,148 @@
           "resolved_ref": "1.1.0",
           "capsules": [
             {
-              "id": "knowledge-edition",
+              "id": "knowledge-edition-1.1.0",
               "kind": "edition",
-              "version": "1.1.0"
+              "version": "1.1.0",
+              "file_name": "knowledge-edition-1.1.0.tar.gz",
+              "sha256": "37ab01c57ec9fc901568ad5555612551b28e4bc2ce8355a02ee475f7fc043815",
+              "bytes": 795876,
+              "source_commit": "e3ccdfd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cline",
+      "title": "Cline CLI",
+      "summary": "Cline coding agent CLI used for bounded development rounds and uCore Developer work",
+      "provenance": "upstream",
+      "license": "Apache-2.0",
+      "upstream_url": "https://registry.npmjs.org/cline/-/cline-3.0.76.tgz",
+      "editions": [
+        {
+          "id": "cline-3.0.76",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "3.0.76",
+          "capsules": [
+            {
+              "id": "cline-3.0.76",
+              "kind": "tool",
+              "version": "3.0.76",
+              "file_name": "cline-3.0.76.tgz",
+              "sha256": "34aa3b458039adbcebc9c0f486483df99d39d6b4723a9559ef02ea5c4c6612db",
+              "bytes": 208989
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kanban",
+      "title": "Cline Kanban",
+      "summary": "Board runtime behind the uCore Engineering board and the kanban CLI rounds",
+      "provenance": "upstream",
+      "license": "Apache-2.0",
+      "upstream_url": "https://registry.npmjs.org/kanban/-/kanban-0.1.70.tgz",
+      "editions": [
+        {
+          "id": "kanban-0.1.70",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "0.1.70",
+          "capsules": [
+            {
+              "id": "kanban-0.1.70",
+              "kind": "tool",
+              "version": "0.1.70",
+              "file_name": "kanban-0.1.70.tgz",
+              "sha256": "39084bbfd9a28d899fa63c914b9f6d8744cef1a9a6562a9964b6a36dcb63b429",
+              "bytes": 11362451
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kanban-cline-cache",
+      "title": "Kanban and Cline offline cache",
+      "summary": "Frozen npm cache so Kanban 0.1.70 and Cline 3.0.76 install with no network",
+      "provenance": "ecosystem",
+      "license": "Various (npm, per-package)",
+      "upstream_url": "https://registry.npmjs.org",
+      "editions": [
+        {
+          "id": "kanban-cline-cache-0.1.70-3.0.76",
+          "treatment": "adapted",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "0.1.70-3.0.76",
+          "capsules": [
+            {
+              "id": "kanban-cline-npm-cache-macos-arm64",
+              "kind": "package",
+              "version": "0.1.70-3.0.76",
+              "file_name": "kanban-0.1.70-cline-3.0.76-npm-cache-macos-arm64.tar.gz",
+              "sha256": "9553432923225bd4becd5c1823af39dd5ac72e201a22c602796c5e0c76398a84",
+              "bytes": 388967377
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ucode-dev-requirements",
+      "title": "uCode development requirements",
+      "summary": "Pinned Python wheelhouse for the uCode development environment on macOS arm64",
+      "provenance": "ecosystem",
+      "license": "Various (PyPI, per-package)",
+      "upstream_url": "https://pypi.org/simple",
+      "editions": [
+        {
+          "id": "ucode-dev-requirements-1.0.0-py312-macos-arm64",
+          "treatment": "adapted",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "1.0.0",
+          "capsules": [
+            {
+              "id": "ucode-dev-requirements",
+              "kind": "package",
+              "version": "1.0.0-py312-macos-arm64",
+              "file_name": "ucode-dev-requirements-py312-macos-arm64-1.0.0.tar.gz",
+              "sha256": "cdbaf9c74f4e8296f39118715c169718f7352c0e08e0c1fb9d17d00e8e8a1dee",
+              "bytes": 4578459
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cronova",
+      "title": "Cronova",
+      "summary": "DAG supervisor for finite background jobs: owns the clock, never the admission",
+      "provenance": "upstream",
+      "license": "MIT",
+      "upstream_url": "https://github.com/zoyluoblue/cronova/releases/download/v0.5.0/cronova_darwin_arm64.tar.gz",
+      "editions": [
+        {
+          "id": "cronova-0.5.0-darwin-arm64",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "0.5.0",
+          "capsules": [
+            {
+              "id": "cronova-v0.5.0-darwin-arm64",
+              "kind": "tool",
+              "version": "0.5.0",
+              "file_name": "cronova_darwin_arm64.tar.gz",
+              "sha256": "be95b8793e8b30de70c536276a0d5cca3352b7ffb86481a210298bfd70cc0d5c",
+              "bytes": 12680306
             }
           ]
         }
