@@ -2547,7 +2547,7 @@
         "generated"
       ],
       "bytes": 1772,
-      "sha256": "5b1c48e93604fc39a21ed5a23cffe505b87815cead7af5b83513f57a8155ac19"
+      "sha256": "03be571c9e3cfdf40ed7eb94512090564a26eeb225dc70c3711875a2488cd59d"
     },
     {
       "path": "tech/devices/dell-2020-pc.md",
@@ -2559,7 +2559,7 @@
         "generated"
       ],
       "bytes": 2100,
-      "sha256": "2541bfc98ffbc727d2da4ede4f37d0ee1eccb2b9b6ee0fbbf0a4c232169fe5d0"
+      "sha256": "369bc0fbdee5af273c00d6ea3d681692dee6fb80d5e0a6c74661eff6c6c67a51"
     },
     {
       "path": "tech/devices/device-capabilities.md",
@@ -2571,7 +2571,7 @@
         "generated"
       ],
       "bytes": 5099,
-      "sha256": "06359ae7113c5ee1969c6db35dca564795b9a0e8523da1d0d634855dc3f98938"
+      "sha256": "a9e78fd834b18a227073a588b33f8a67a8a2dc9a7aba0560185a223e2c0861b0"
     },
     {
       "path": "tech/devices/esp32-c3-devkitm-1.md",
@@ -2583,7 +2583,7 @@
         "generated"
       ],
       "bytes": 2019,
-      "sha256": "1efe57a451b7e6acb8fd76b2852e4d89b30aa568a9c15ad0e3d9a8e1549c1dc1"
+      "sha256": "e5913f5fe725ce4926f6ed7637c51ae558379fd30c5d303d0940bc0ff72adf5d"
     },
     {
       "path": "tech/devices/esp32-devkitc-v4.md",
@@ -2595,7 +2595,7 @@
         "generated"
       ],
       "bytes": 2013,
-      "sha256": "a5d714c2902f30438a9d008ff1334c93ed17839754f80d35c6f47cec8726960e"
+      "sha256": "11bf38f276c7773331d082fddc58260cf174dc43243c0c666035dec1671efce4"
     },
     {
       "path": "tech/devices/esp32-s3-devkitc-1.md",
@@ -2607,7 +2607,7 @@
         "generated"
       ],
       "bytes": 2019,
-      "sha256": "09323ea89f69fabada75e7e1f582b427aae12bb43d2510c24acbf1b5f272300e"
+      "sha256": "7bdf2cdb994018c3aa43fd2aaf01c4ed94d9a22551748fa3296b5f1b97c4c633"
     },
     {
       "path": "tech/devices/firmware.md",
@@ -2631,7 +2631,7 @@
         "generated"
       ],
       "bytes": 2023,
-      "sha256": "58db9420adc5f49a7e7a9c3b96237fe60d1c467ba62900f146482d3b921ad504"
+      "sha256": "7aef390f98289dbebc63e03a34a29732318700005ff8a2d87e6f58d4fd792721"
     },
     {
       "path": "tech/devices/heltec-wifi-lora-32-v2.md",
@@ -2643,7 +2643,7 @@
         "generated"
       ],
       "bytes": 2014,
-      "sha256": "cd2bcd6b03eb7e3f45f41314b13e9386d3ddb37557a6519b79124e7c27c2e954"
+      "sha256": "2436fa1032216e7614a71b7c74fc287751582d1c1c3aa749cd5323f2097d5855"
     },
     {
       "path": "tech/devices/imac-m2.md",
@@ -2655,7 +2655,7 @@
         "generated"
       ],
       "bytes": 2071,
-      "sha256": "7ca03c493788a63c4a500ef572c782921c510f3f979c53b1475dff3e72fbf3f2"
+      "sha256": "c1865753f46d2431677bd884d47bde8bb9f9c3fef05eedc25fe9b96b4e598a18"
     },
     {
       "path": "tech/devices/ipad-pro.md",
@@ -2667,7 +2667,7 @@
         "generated"
       ],
       "bytes": 1753,
-      "sha256": "13e222662578adf0f88c5b3a74c52e52747ed0d01d9088f6c6c05716224a364f"
+      "sha256": "47848ddfc8d242b5f27ca7fae14bd5049b65d73f14f76e456d629264663f36d1"
     },
     {
       "path": "tech/devices/ipad.md",
@@ -2679,7 +2679,7 @@
         "generated"
       ],
       "bytes": 1741,
-      "sha256": "06b8e73060ff6c8ed6fec7a6f69b903d78558f63527d072e72e020da122e938c"
+      "sha256": "8f2365b4e7c933ae43ab608e09ebdd7b188e367716a0d7346a340c3ded30bba7"
     },
     {
       "path": "tech/devices/lilygo-ttgo-t-display.md",
@@ -2691,7 +2691,7 @@
         "generated"
       ],
       "bytes": 2011,
-      "sha256": "78dfd8a0ca09a0ce1ff0fe365dc9700e9717786135fa5c203fb1253e0660c638"
+      "sha256": "71ec47a46630846dfed42b5fcea23f7edd826ee1f7e940c4113adef3c3d4ba41"
     },
     {
       "path": "tech/devices/linksys-wrt3200acm.md",
@@ -2703,7 +2703,7 @@
         "generated"
       ],
       "bytes": 2004,
-      "sha256": "dca49535db82b54df7bed02f2a74f0196e8651cfa6eef2b6ae881fe399eacae4"
+      "sha256": "79adb9341878406fb360de648dd24053f33254a5f986b334c95a3e3b50957cac"
     },
     {
       "path": "tech/devices/m5stack-stick-c-plus.md",
@@ -2715,7 +2715,7 @@
         "generated"
       ],
       "bytes": 2007,
-      "sha256": "cd8978a424528939ad6f14da00bb8b98c3e3c89af1ad57efadde8b960086bda7"
+      "sha256": "ae633378d687adaa227cba288c923921e0b16362bdb0600240e98662ca86d5f2"
     },
     {
       "path": "tech/devices/macbook-air.md",
@@ -2726,8 +2726,8 @@
         "devices",
         "generated"
       ],
-      "bytes": 2514,
-      "sha256": "fc235f19e62a1e141a7299ddab90e950738f6628e92b9a6e429ca62e7b7b35af"
+      "bytes": 2240,
+      "sha256": "f907c25060952aa8027fad1001d30b07e962adf421fa813ba07ffb414c39919f"
     },
     {
       "path": "tech/devices/meshcore.md",
@@ -2751,7 +2751,7 @@
         "generated"
       ],
       "bytes": 2017,
-      "sha256": "ef3e59c9ab02b46218799d5b26525f3e5b2d36994d03fd74534956a8f7cd0c45"
+      "sha256": "9f607535a31c1b5c82ec03bf69e585200355b40435d83b7774d7f1d0399783ea"
     },
     {
       "path": "tech/devices/screwdriver.md",
@@ -2775,7 +2775,7 @@
         "generated"
       ],
       "bytes": 2053,
-      "sha256": "20d54cf99cd6180f559e577c1bddd6aaac671e077e171b5b11c52d5eb3ba156a"
+      "sha256": "a770bb8ed2cae1af3518abbd0ea8f5ceb392c85105a97ff8b497e6455a40e2a1"
     },
     {
       "path": "tech/devices/tp-link-archer-c7.md",
@@ -2787,7 +2787,7 @@
         "generated"
       ],
       "bytes": 2015,
-      "sha256": "66db5c7a9dd10db78aba28851976ed522fcfc9ee9a69635f92df8e44d84cb2dc"
+      "sha256": "2678e0e7709baa06938411e342ec77529c3c6ac423092e7c62ab4f7ed1f5f94a"
     },
     {
       "path": "tech/devices/ubiquiti-edgerouter-x.md",
@@ -2799,7 +2799,7 @@
         "generated"
       ],
       "bytes": 2012,
-      "sha256": "01433dc35d85ce9d2d2f906f15795d9bf8606a77ab1a5eee59049691a33736ec"
+      "sha256": "ba0982c7a32beeffdaf898b17c35201a76455d0b1e31dd31499a9ab3de16ef72"
     },
     {
       "path": "tech/devices/ucode-platform.md",
@@ -2811,7 +2811,7 @@
         "generated"
       ],
       "bytes": 2019,
-      "sha256": "d5d67aad5be40babc3529adc8df85ad14ca7b6b3db9b47d6d2e55e9d32e572b5"
+      "sha256": "c2e63c38d45e250dda59c8d42c9a0a5d3a6eeb497abb35c04e5728722dd796f9"
     },
     {
       "path": "tech/devices/ucore-platform.md",
@@ -2823,7 +2823,7 @@
         "generated"
       ],
       "bytes": 1980,
-      "sha256": "238109d9ae3d409590eacd0eb2f7b7a091abb6fe9fd23bc44891ce48da5c3e1b"
+      "sha256": "3715a73a008ce11e96209ba3e4e2480c1ca0c295742f57aed239136bef926492"
     },
     {
       "path": "tech/devices/udos-platform.md",
@@ -2835,7 +2835,7 @@
         "generated"
       ],
       "bytes": 1987,
-      "sha256": "815a1c6bfedd88438ef4a3cfd4f60e5aba284d420095834f5b94c3f9c81fefb9"
+      "sha256": "3983c0d7f1e15eb970f18436b88702c790156ee4710df84c1d74170d5fe88799"
     },
     {
       "path": "tech/pomodoro-guide.md",
@@ -2859,8 +2859,8 @@
         "library",
         "generated"
       ],
-      "bytes": 6999,
-      "sha256": "25518f735a1ba005a64698b8ee1f32be90acd7993e32b04de60d0323fd9ac743"
+      "bytes": 7405,
+      "sha256": "c6b0b7668673e66b5aadaff5f8d6ef7cce4c21a7cef15f7626b60d9c1b4039e2"
     },
     {
       "path": "tech/ucode-mini-game.md",
