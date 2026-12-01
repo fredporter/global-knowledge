@@ -11,6 +11,10 @@ authoring-rules:
 - File-based, offline-first
 ---
 
+> **Canonical source:** `~/Code/uCode/docs/uCode-User-Manual.md` §4 (BASIC Fundamentals).
+> uCode is the tech stack for this knowledge base — see [README.md](README.md).
+
+
 
 # Variables in uCODE
 

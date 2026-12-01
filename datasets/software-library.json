@@ -1,0 +1,721 @@
+{
+  "schema": "udos.software.library/1",
+  "version": "0.1.0",
+  "status": "seed",
+  "description": "The software library global-knowledge refers to: the uDos stack, the artifacts the Depot restores, the models and images the host manages, and the programs uCode ships. Generated from its sources; do not hand-edit.",
+  "authoring": {
+    "owners": [
+      "Wizard"
+    ],
+    "kinds": [
+      "platform",
+      "artifact",
+      "model",
+      "container",
+      "toolchain",
+      "program"
+    ],
+    "statuses": [
+      "in-repo",
+      "in-depot",
+      "managed-lane",
+      "uCode-library"
+    ],
+    "doctrine": [
+      "uCode is the tech stack for global-knowledge, not other systems' tools",
+      "uDos and uCore principles are the baseline for everything here",
+      "canon cites public pins only; managed lanes are named, never bound",
+      "a Depot file that no manifest entry declares is untracked, not tracked"
+    ]
+  },
+  "entries": [
+    {
+      "id": "bbcbasic-sdl-linux",
+      "kind": "artifact",
+      "title": "BBC BASIC for SDL 2.0 unknown",
+      "summary": "BBC BASIC for SDL 2.0, adopted into the Depot as an offline-restorable artifact",
+      "status": "in-depot",
+      "version": "unknown",
+      "licence": "BBC BASIC licence (R. T. Russell)",
+      "digest": "8673856a9b9ba96e153a0d22836aa0182b0fe8f834c974a2483fa5a849721e60",
+      "bytes": 0,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "bbcbasic-sdl-linux"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "cline-3.0.76",
+      "kind": "artifact",
+      "title": "Cline CLI 3.0.76",
+      "summary": "Cline coding agent CLI used for bounded development rounds and uCore Developer work",
+      "status": "in-depot",
+      "version": "3.0.76",
+      "licence": "Apache-2.0",
+      "digest": "34aa3b458039adbcebc9c0f486483df99d39d6b4723a9559ef02ea5c4c6612db",
+      "bytes": 208989,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "cline-3.0.76"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "colima-0.10.3-darwin-arm64",
+      "kind": "artifact",
+      "title": "Colima 0.10.3",
+      "summary": "Container runtime host for macOS; runs the oci-images lane",
+      "status": "in-depot",
+      "version": "0.10.3",
+      "licence": "MIT",
+      "digest": "ca04c8325d83d475dad786b1e946b1aa7f2c9e19d81e1121ef29ffa431e65d87",
+      "bytes": 4411480,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "colima-0.10.3-darwin-arm64"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "cronova-v0.5.0-darwin-arm64",
+      "kind": "artifact",
+      "title": "Cronova 0.5.0",
+      "summary": "DAG supervisor for finite background jobs: owns the clock, never the admission",
+      "status": "in-depot",
+      "version": "0.5.0",
+      "licence": "MIT",
+      "digest": "be95b8793e8b30de70c536276a0d5cca3352b7ffb86481a210298bfd70cc0d5c",
+      "bytes": 12680306,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "cronova-v0.5.0-darwin-arm64"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "docker-cli-29.10.1-darwin-arm64",
+      "kind": "artifact",
+      "title": "Docker CLI 29.10.1",
+      "summary": "Container CLI; image layers stay in the owner-managed oci-images lane",
+      "status": "in-depot",
+      "version": "29.10.1",
+      "licence": "Apache-2.0",
+      "digest": "ea9b8f1d58e571f8107c687386dc86c9c2dd8248cc8285452e4419d7d4b9e6e8",
+      "bytes": 9935877,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "docker-cli-29.10.1-darwin-arm64"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "kanban-0.1.70",
+      "kind": "artifact",
+      "title": "Cline Kanban 0.1.70",
+      "summary": "Board runtime behind the uCore Engineering board and the kanban CLI rounds",
+      "status": "in-depot",
+      "version": "0.1.70",
+      "licence": "Apache-2.0",
+      "digest": "39084bbfd9a28d899fa63c914b9f6d8744cef1a9a6562a9964b6a36dcb63b429",
+      "bytes": 11362451,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "kanban-0.1.70"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "kanban-cline-npm-cache-macos-arm64",
+      "kind": "artifact",
+      "title": "Kanban and Cline offline cache 0.1.70-3.0.76",
+      "summary": "Frozen npm cache so Kanban 0.1.70 and Cline 3.0.76 install with no network",
+      "status": "in-depot",
+      "version": "0.1.70-3.0.76",
+      "licence": "Various (npm, per-package)",
+      "digest": "9553432923225bd4becd5c1823af39dd5ac72e201a22c602796c5e0c76398a84",
+      "bytes": 388967377,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "kanban-cline-npm-cache-macos-arm64"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "knowledge-edition-1.1.0",
+      "kind": "artifact",
+      "title": "Knowledge Edition 1.1.0",
+      "summary": "Canonical Layer 0 knowledge bank distributed with every device",
+      "status": "in-depot",
+      "version": "1.1.0",
+      "licence": "CC-BY-4.0",
+      "digest": "37ab01c57ec9fc901568ad5555612551b28e4bc2ce8355a02ee475f7fc043815",
+      "bytes": 795876,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "knowledge-edition-1.1.0"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "mint-cinnamon-iso",
+      "kind": "artifact",
+      "title": "Linux Mint 22.3",
+      "summary": "Linux Mint media as the Linux base for uCore: bootable revival images for the cinnamon-full and xfce-light Sonic profiles",
+      "status": "in-depot",
+      "version": "22.3",
+      "licence": "Various (distribution media)",
+      "digest": "a081ab202cfda17f6924128dbd2de8b63518ac0531bcfe3f1a1b88097c459bd4",
+      "bytes": 3091660800,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "mint-cinnamon-iso"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "mint-xfce-iso",
+      "kind": "artifact",
+      "title": "Linux Mint 22.3",
+      "summary": "Linux Mint media as the Linux base for uCore: bootable revival images for the cinnamon-full and xfce-light Sonic profiles",
+      "status": "in-depot",
+      "version": "22.3",
+      "licence": "Various (distribution media)",
+      "digest": "45a835b5dddaf40e84d776549e0b19b3fbd49673b6cc6434ebddbfcd217df776",
+      "bytes": 3033710592,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "mint-xfce-iso"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "nanocoder",
+      "kind": "artifact",
+      "title": "NanoCoder 1.30.0",
+      "summary": "Local coding agent runtime (ACP) used by the uCore Developer surface",
+      "status": "in-depot",
+      "version": "1.30.0",
+      "licence": "MIT",
+      "digest": "ba9323207bd2d2b4d5ac9d7c77f08f7c2405415d73e8fe0b8929e7366df6dccc",
+      "bytes": 1349964,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "nanocoder"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "nanocoder-npm-cache",
+      "kind": "artifact",
+      "title": "NanoCoder 1.30.0",
+      "summary": "Local coding agent runtime (ACP) used by the uCore Developer surface",
+      "status": "in-depot",
+      "version": "1.30.0",
+      "licence": "MIT",
+      "digest": "d7c9223d4faf67332cf5da7ded5b4d59f42433c8317f025b334cd002864871ff",
+      "bytes": 79618918,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "nanocoder-npm-cache"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "node-22.23.1-darwin-arm64",
+      "kind": "artifact",
+      "title": "Node.js 22.23.1",
+      "summary": "JavaScript runtime and npm; the toolchains lane is rebuilt from this archive",
+      "status": "in-depot",
+      "version": "22.23.1",
+      "licence": "MIT",
+      "digest": "ef28d8fab2c0e4314522d4bb1b7173270aa3937e93b92cb7de79c112ac1fa953",
+      "bytes": 50067502,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "node-22.23.1-darwin-arm64"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "ollama-0.40.19-darwin-arm64",
+      "kind": "artifact",
+      "title": "Ollama 0.40.19",
+      "summary": "Local model engine; weights stay in the owner-managed ollama-models lane",
+      "status": "in-depot",
+      "version": "0.40.19",
+      "licence": "MIT",
+      "digest": "36f170371d470f46c1369a842f45e79bf786967869c7857b5aeb46da2322159d",
+      "bytes": 23209911,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "ollama-0.40.19-darwin-arm64"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "pnpm-10.33.0",
+      "kind": "artifact",
+      "title": "pnpm 10.33.0",
+      "summary": "Package manager for the frontend and kanban toolchain; runs on the pinned Node runtime",
+      "status": "in-depot",
+      "version": "10.33.0",
+      "licence": "MIT",
+      "digest": "bfcc1bcbad279b13a516c446a75b3c58b6904b45d57a1951411015e50b751a80",
+      "bytes": 4533784,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "pnpm-10.33.0"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "sonic-ventoy-skin-1.1.18",
+      "kind": "artifact",
+      "title": "Sonic boot skin 1.1.18",
+      "summary": "uDOS menu, theme and wording for Ventoy; requires the pinned ventoy-1.1.18-linux artifact",
+      "status": "in-depot",
+      "version": "1.1.18",
+      "licence": "MIT",
+      "digest": "51c8a7974614e40b53741e32cf77373f6bd591fe5a5e65c93a472529f21124c3",
+      "bytes": 1947,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "sonic-ventoy-skin-1.1.18"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "ucode-dev-requirements",
+      "kind": "artifact",
+      "title": "uCode development requirements 1.0.0-py312-macos-arm64",
+      "summary": "Pinned Python wheelhouse for the uCode development environment on macOS arm64",
+      "status": "in-depot",
+      "version": "1.0.0-py312-macos-arm64",
+      "licence": "Various (PyPI, per-package)",
+      "digest": "cdbaf9c74f4e8296f39118715c169718f7352c0e08e0c1fb9d17d00e8e8a1dee",
+      "bytes": 4578459,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "ucode-dev-requirements"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "ventoy-1.1.18-linux",
+      "kind": "artifact",
+      "title": "Ventoy 1.1.18",
+      "summary": "Boot provider for uDOS media: unmodified upstream release, used as-is by the Sonic skin",
+      "status": "in-depot",
+      "version": "1.1.18",
+      "licence": "GPLv3+ (bundled components carry their own notices)",
+      "digest": "d86ff9de63d94c8b8f1f6b14d23c55af4b88e8207bf2893890892a6a97b1ad54",
+      "bytes": 20320548,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "ventoy-1.1.18-linux"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "ghcr.io-okagentdigital-secret-server-latest",
+      "kind": "container",
+      "title": "ghcr.io/okagentdigital/secret-server:latest",
+      "summary": "container in the owner-managed store at $UDOS_HOME/runtimes/colima",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "sha256:37d9c6c232b2122a30c9c6ccb4f7b653cfde12f19749a06c86ba8c16d31a642e",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "oci-images"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "mariadb-11",
+      "kind": "container",
+      "title": "mariadb:11",
+      "summary": "container in the owner-managed store at $UDOS_HOME/runtimes/colima",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "sha256:79d59758afc91b89b120b0a8904d637f5a3b3e1c4900f29b740d6d46c72fef68",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "oci-images"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "python-3.12-alpine",
+      "kind": "container",
+      "title": "python:3.12-alpine",
+      "summary": "container in the owner-managed store at $UDOS_HOME/runtimes/colima",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "sha256:dbb1970cc04ce7d381c65efe8309c0c03d463e5b35c88f14d721796ad24cfbfd",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "oci-images"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "traefik-v3.0",
+      "kind": "container",
+      "title": "traefik:v3.0",
+      "summary": "container in the owner-managed store at $UDOS_HOME/runtimes/colima",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "sha256:a208c74fd80a566d4ea376053bff73d31616d7af3f1465a7747b8b89ee34d97e",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "oci-images"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "ubuntu-24.04",
+      "kind": "container",
+      "title": "ubuntu:24.04",
+      "summary": "container in the owner-managed store at $UDOS_HOME/runtimes/colima",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "sha256:786a8b558f7be160c6c8c4a54f9a57274f3b4fb1491cf65146521ae77ff1dc54",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "oci-images"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "wordpress-cli-php8.3",
+      "kind": "container",
+      "title": "wordpress:cli-php8.3",
+      "summary": "container in the owner-managed store at $UDOS_HOME/runtimes/colima",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "sha256:0f7f0f895c379bb7b60b8f09562811084ac0424d544747f76d95cc785feccac0",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "oci-images"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "wordpress-php8.3-apache",
+      "kind": "container",
+      "title": "wordpress:php8.3-apache",
+      "summary": "container in the owner-managed store at $UDOS_HOME/runtimes/colima",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "sha256:e1736f6dba253975920681a6faf57f833973a5ae8a1057a495fe94bfced2d41c",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "oci-images"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "codellama-7b",
+      "kind": "model",
+      "title": "codellama:7b",
+      "summary": "Ollama model in the owner-managed store at $UDOS_HOME/runtimes/ollama",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "8fdf8f752f6e",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "ollama-models"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "format-smith-latest",
+      "kind": "model",
+      "title": "format-smith:latest",
+      "summary": "Ollama model in the owner-managed store at $UDOS_HOME/runtimes/ollama",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "1ee6ffb986b6",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "ollama-models"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "mistral-7b",
+      "kind": "model",
+      "title": "mistral:7b",
+      "summary": "Ollama model in the owner-managed store at $UDOS_HOME/runtimes/ollama",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "6577803aa9a0",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "ollama-models"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "qwen3-4b",
+      "kind": "model",
+      "title": "qwen3:4b",
+      "summary": "Ollama model in the owner-managed store at $UDOS_HOME/runtimes/ollama",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "359d7dd4bcda",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "ollama-models"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "sonic",
+      "kind": "platform",
+      "status": "in-repo",
+      "title": "Sonic Screwdriver",
+      "summary": "Hardware discovery, profiles and revival media: the device library's tool",
+      "source": {
+        "kind": "repo",
+        "ref": "~/Code/SonicScrewdriver"
+      },
+      "doc": "tech/devices/screwdriver.md"
+    },
+    {
+      "id": "ucode",
+      "kind": "platform",
+      "status": "in-repo",
+      "title": "uCode",
+      "summary": "The tech stack for global-knowledge: BBC BASIC programs, not other systems' tools",
+      "source": {
+        "kind": "repo",
+        "ref": "~/Code/uCode"
+      },
+      "doc": "~/Code/uCode/docs/uCode-User-Manual.md"
+    },
+    {
+      "id": "ucore",
+      "kind": "platform",
+      "status": "in-repo",
+      "title": "uCore",
+      "summary": "The UI and service host: surfaces, skills, tasks and the Developer workbench",
+      "source": {
+        "kind": "repo",
+        "ref": "~/Code/uCore"
+      },
+      "doc": "tech/README.md"
+    },
+    {
+      "id": "udos",
+      "kind": "platform",
+      "status": "in-repo",
+      "title": "uDos",
+      "summary": "The universal layer that preserves the host and puts the ecosystem on top of it",
+      "source": {
+        "kind": "doctrine",
+        "ref": "KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md"
+      },
+      "doc": "tech/README.md"
+    },
+    {
+      "id": "ucode-apple-panic",
+      "kind": "program",
+      "title": "Apple Panic",
+      "summary": "A compact platform game adapted for experimentation with sprites and collision state.",
+      "status": "uCode-library",
+      "version": "1981",
+      "licence": "catalogue-owned",
+      "digest": "",
+      "bytes": 0,
+      "source": {
+        "kind": "ucode-library",
+        "ref": "programs/apple-panic/src/apple_panic.bbc"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "ucode-basic-lab",
+      "kind": "program",
+      "title": "BBC BASIC Lab",
+      "summary": "A redistributable learning capsule used to verify the complete uCode library and BBC BASIC launch path.",
+      "status": "uCode-library",
+      "version": "2026",
+      "licence": "catalogue-owned",
+      "digest": "",
+      "bytes": 0,
+      "source": {
+        "kind": "ucode-library",
+        "ref": "programs/basic-lab/src/basic_lab.bbc"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "ucode-eamon",
+      "kind": "program",
+      "title": "Eamon",
+      "summary": "A learning-focused BBC BASIC adaptation of the modular Apple II adventure system.",
+      "status": "uCode-library",
+      "version": "1980",
+      "licence": "catalogue-owned",
+      "digest": "",
+      "bytes": 0,
+      "source": {
+        "kind": "ucode-library",
+        "ref": "programs/eamon/src/eamon.bbc"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "ucode-elite",
+      "kind": "program",
+      "title": "Elite",
+      "summary": "A legacy-capsule research record; original media is not distributed by uCode.",
+      "status": "uCode-library",
+      "version": "1984",
+      "licence": "user-supplied",
+      "digest": "",
+      "bytes": 0,
+      "source": {
+        "kind": "ucode-library",
+        "ref": "programs/elite/elite.ssd"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "ucode-knight-orc",
+      "kind": "program",
+      "title": "Knight Orc",
+      "summary": "An interactive-fiction reinterpretation with inspectable narrative state.",
+      "status": "uCode-library",
+      "version": "1987",
+      "licence": "catalogue-owned",
+      "digest": "",
+      "bytes": 0,
+      "source": {
+        "kind": "ucode-library",
+        "ref": "programs/knight-orc/src/knight_orc.bbc"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "ucode-nethack-basic-prototype",
+      "kind": "program",
+      "title": "NetHack prototype (BASIC)",
+      "summary": "An original uCode BBC BASIC dungeon prototype inspired by NetHack: 20x15 grid, turn counter and LENS state slots. Not a port and not the upstream game.",
+      "status": "uCode-library",
+      "version": "2026",
+      "licence": "catalogue-owned",
+      "digest": "",
+      "bytes": 0,
+      "source": {
+        "kind": "ucode-library",
+        "ref": "programs/nethack/src/nethack.bbc"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "ucode-nethack-upstream",
+      "kind": "program",
+      "title": "NetHack",
+      "summary": "Upstream NetHack, to run as a containerised console title with the original Amiga-inspired tiles. Edition, image digest and save lifecycle are pinned in Sprint 4.",
+      "status": "uCode-library",
+      "version": "1987",
+      "licence": "catalogue-owned",
+      "digest": "",
+      "bytes": 0,
+      "source": {
+        "kind": "ucode-library",
+        "ref": ""
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "ucode-repton",
+      "kind": "program",
+      "title": "Repton",
+      "summary": "A research capsule for a tile-game adaptation and future verified legacy edition.",
+      "status": "uCode-library",
+      "version": "1985",
+      "licence": "research-only",
+      "digest": "",
+      "bytes": 0,
+      "source": {
+        "kind": "ucode-library",
+        "ref": "programs/repton/src/repton.bbc"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "ucode-uconstruct",
+      "kind": "program",
+      "title": "uConstruct",
+      "summary": "A tile-based adventure builder designed for GridCore maps and learning.",
+      "status": "uCode-library",
+      "version": "2026",
+      "licence": "catalogue-owned",
+      "digest": "",
+      "bytes": 0,
+      "source": {
+        "kind": "ucode-library",
+        "ref": "programs/uconstruct/src/uconstruct.bbc"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "node-22.23.1-darwin-arm64",
+      "kind": "toolchain",
+      "title": "node-22.23.1-darwin-arm64.tar.gz",
+      "summary": "toolchain in the owner-managed store at $UDOS_HOME/toolchains",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "ef28d8fab2c0e4314522d4bb1b7173270aa3937e93b92cb7de79c112ac1fa953",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "toolchains"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "pnpm-10.33.0",
+      "kind": "toolchain",
+      "title": "pnpm-10.33.0.tgz",
+      "summary": "toolchain in the owner-managed store at $UDOS_HOME/toolchains",
+      "status": "managed-lane",
+      "version": "",
+      "licence": "",
+      "digest": "bfcc1bcbad279b13a516c446a75b3c58b6904b45d57a1951411015e50b751a80",
+      "bytes": 0,
+      "source": {
+        "kind": "managed-lane",
+        "ref": "toolchains"
+      },
+      "doc": "tech/software-library.md"
+    }
+  ]
+}

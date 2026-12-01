@@ -5,7 +5,7 @@ status: generated
 spec: wiki_spec_obsidian.md
 generated: true
 source_dataset: datasets/device-capabilities.json
-source_digest: sha256:011d733837a6ab124fdd89d91455f7b8065c7aa1e41db2113d520b629ee09f34
+source_digest: sha256:1ca0add0f63fd6e2fd8822c448b7f482257a7290c1516a0dd65b489664367c4d
 record: dell-2020-pc
 doctrine: udos-procedure
 authoring-rules:

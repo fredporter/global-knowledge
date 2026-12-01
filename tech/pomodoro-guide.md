@@ -11,6 +11,11 @@ authoring-rules:
 - File-based, offline-first
 ---
 
+> **Note:** this is a study technique, not a device or software procedure, so it does not
+> belong to the tech stack. The better home is [wellbeing](../wellbeing/); it is listed here
+> only because lessons quote it when pacing practice.
+
+
 
 # Pomodoro Technique Guide
 

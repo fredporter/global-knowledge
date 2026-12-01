@@ -11,6 +11,11 @@ authoring-rules:
 - File-based, offline-first
 ---
 
+> **Canonical source:** `~/Code/uCode/docs/uCode-User-Manual.md` §6 (Sprites) and §7 (BOBs),
+> with the worked path in `~/Code/uCode/docs/manual/06-game-development.md`.
+> Runnable programs live in the uCode library — see [software-library.md](software-library.md).
+
+
 # uCODE Mini-Game: Guess the Number
 
 **Category:** uCODE Basics — Practice Project

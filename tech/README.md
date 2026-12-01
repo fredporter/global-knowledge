@@ -3,8 +3,9 @@ uid: udos-guide-tech-20260129120000-UTC-L300AB18
 title: Tech Knowledge
 tags: [guide, knowledge, tech]
 status: living
-updated: 2026-01-29
+updated: 2026-12-01
 spec: wiki_spec_obsidian.md
+doctrine: udos-procedure
 authoring-rules:
   - Knowledge guides use 'guide' tag
   - Technical content for system setup
@@ -13,28 +14,59 @@ authoring-rules:
 
 # Tech Knowledge Category
 
-Hardware, devices, networking, and communication systems for uDOS.
+Everything technical in this knowledge base, and the one rule that decides what belongs
+here: **uCode is the tech stack**. Programs are written in BBC BASIC and run in uCode.
+uDos and uCore principles are the baseline — a sovereign host, offline first, data in
+lanes, nothing destructive without a qualified profile.
 
-## Structure
+If a page here can only be followed by installing another system's tooling, it is
+reference material, not a uDos procedure. Mark it `status: reference` and point at the
+uCode equivalent.
 
-```text
-tech/
-├── README.md           ← This file
-├── devices/            ← Hardware & device management
-│   ├── meshcore.md     ← MeshCore networking devices
-│   ├── screwdriver.md  ← Sonic Screwdriver provisioning
-│   └── firmware.md     ← Firmware management
-├── networking/         ← Network configuration
-│   ├── mesh-setup.md
-│   └── transport.md
-├── radio/              ← Radio communication
-│   ├── ham-basics.md
-│   ├── cb-radio.md
-│   └── emergency.md
-└── signaling/          ← Visual/acoustic signals
-    ├── morse-code.md
-    └── signal-mirrors.md
-```
+## Where things actually live
+
+| Question | Answer |
+| --- | --- |
+| What devices do I have, and what can they run? | [device capabilities](devices/device-capabilities.md) |
+| What do I do with *this* device? | one procedure per record in [devices/](devices/) |
+| What software do we use at all? | [software library](software-library.md) |
+| How do I program in uCode? | `~/Code/uCode/docs/uCode-User-Manual.md` |
+| Chapter-by-chapter learning path | `~/Code/uCode/docs/manual/` (01 First steps → 07 Physical computing) |
+| How do I revive an old machine? | [learn/revival](../learn/revival/README.md) |
+| What is pinned, and can it restore offline? | `python3 ~/Code/uCore/scripts/depot_drill.py` |
+
+## The stack, in the order it runs
+
+1. **uDos** — the universal layer: it preserves the host partitions and data and puts
+   the ecosystem on top. It does not wipe machines to make a point.
+2. **uCore** — the UI and service host: surfaces, skills, tasks, Developer workbench.
+   Its API binds `127.0.0.1` and refuses non-loopback requests unless
+   `UCORE_ALLOW_REMOTE=1`, which is a security boundary and not an inconvenience.
+3. **uCode** — the tech stack for *knowledge*: BBC BASIC programs, teletext MODE 7,
+   GridCore algebra, and the lessons that teach them.
+4. **Sonic Screwdriver** — the device tool: discovery, profiles, and revival media.
+
+## Documents in this category
+
+| Page | What it covers | Canonical source |
+| --- | --- | --- |
+| [variables.md](variables.md) | Variables in uCode | uCode manual §4 |
+| [control-flow.md](control-flow.md) | Control flow in uCode | uCode manual §4 |
+| [ucode-mini-game.md](ucode-mini-game.md) | A worked uCode program | uCode manual §6, §7 |
+| [daily-automation.md](daily-automation.md) | Automating a daily task | uCode manual, uCore skills |
+| [pomodoro-guide.md](pomodoro-guide.md) | A study technique, not a device procedure | [wellbeing](../wellbeing/) |
+| [devices/](devices/) | Device library and generated procedures | `datasets/device-capabilities.json` |
+| [software-library.md](software-library.md) | Generated software catalogue | `datasets/software-library.json` |
+
+## Rules for writing here
+
+- A device page is **generated** from the capability dataset. Edit the dataset, not the page.
+- A procedure says which command the reader runs. If it cannot, it is advice.
+- Never claim a rung a device has not earned: `unverified` → `observed` → `verified` →
+  `qualified`, and a datasheet never rises above `unverified`.
+- Do not tell anyone to flash a device that has no qualified profile.
+- Identifiers (serials, MACs) are personal and stay in `~/Vault`, never in canon.
+
 
 ## Database Links
 

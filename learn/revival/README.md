@@ -1,0 +1,45 @@
+---
+title: Repurpose old tech — the revival pathway
+tags: [learn, pathway, revival, devices]
+status: draft
+spec: wiki_spec_obsidian.md
+doctrine: udos-procedure
+updated: 2026-12-01
+---
+
+# Repurpose old tech
+
+A pathway for taking hardware that someone has finished with and giving it a second job,
+without destroying what is on it and without pretending to know things about it that
+nobody has checked.
+
+It is built on two habits the rest of the ecosystem already enforces: **capture before
+you act**, and **never claim more than you have observed**. A machine that has been
+photographed, probed and written down is worth more than one that has been flashed
+hopefully.
+
+## Lessons
+
+| # | Lesson | You end up with |
+| --- | --- | --- |
+| 1 | [Choose what to revive](01-choose-what-to-revive.md) | a shortlist with reasons, not a pile of junk |
+| 2 | [Capture and identify](02-capture-and-identify.md) | a record at the `observed` rung |
+| 3 | [Build offline media](03-build-offline-media.md) | a USB that installs with no network |
+| 4 | [Small tech and routers](04-small-tech-and-routers.md) | a board or router doing one useful job |
+| 5 | [What it is for](05-what-it-is-for.md) | a machine with a named purpose |
+
+## What this pathway refuses to do
+
+- It will not tell you to flash a device that has no qualified profile. `sonic` reports
+  what it knows; the dataset records the rung; the lesson waits.
+- It will not assume a machine is disposable because it is old. uDos is a universal layer
+  that preserves the host, and a revival that loses someone's photos is not a revival.
+- It will not teach a third-party stack. uCode is the tech stack here, BBC BASIC is the
+  language, and the programs you write in these lessons run in uCode.
+
+## The devices this pathway starts from
+
+Whatever is in the device library: see
+[device capabilities](../../tech/devices/device-capabilities.md). The records currently in
+scope are three working machines, three arriving tablets, six small-tech boards and five
+routers chosen for chipset spread. Anything else needs a record before it needs a lesson.

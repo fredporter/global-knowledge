@@ -868,6 +868,50 @@
       ]
     },
     {
+      "id": "sonic-platform",
+      "class": "platform",
+      "vendor": "uDos",
+      "model": "Sonic Screwdriver",
+      "hardware_revision": null,
+      "mesh": {
+        "kind": "owned",
+        "why": "in use: device discovery, profiles and revival media"
+      },
+      "library_ids": [],
+      "identifiers": {},
+      "support": {
+        "role": "device-tool",
+        "language": "Python",
+        "repo": "~/Code/SonicScrewdriver"
+      },
+      "bindings": [],
+      "provisioning": {
+        "flash_eligible": false,
+        "boot_from_usb": null,
+        "ventoy_compatible": null,
+        "profile_fit": [
+          "platform"
+        ],
+        "firmware_lock": ""
+      },
+      "procedure": "tech/devices/sonic-platform.md",
+      "references": [],
+      "legacy_claims": {},
+      "verification": {
+        "level": "unverified",
+        "evidence": {
+          "kind": "declared",
+          "source": "wizard declaration",
+          "at": "2026-12-01"
+        },
+        "at": "2026-12-01"
+      },
+      "caveats": [
+        "sonic scan is read-only by design; nothing here flashes without a qualified profile",
+        "the CLI is not on PATH by default: run it from the repo or install it first"
+      ]
+    },
+    {
       "id": "tp-link-archer-c7",
       "class": "router",
       "vendor": "TP-Link",
@@ -973,6 +1017,137 @@
       "caveats": [
         "class, support and bindings not yet established",
         "legacy_claims are the seed author's assertions, not verified attributes"
+      ]
+    },
+    {
+      "id": "ucode-platform",
+      "class": "platform",
+      "vendor": "uCode",
+      "model": "uCode",
+      "hardware_revision": null,
+      "mesh": {
+        "kind": "owned",
+        "why": "in use: the tech stack for global-knowledge, on BBC BASIC"
+      },
+      "library_ids": [],
+      "identifiers": {},
+      "support": {
+        "role": "tech-stack",
+        "language": "BBC BASIC (BBCSDL)",
+        "repo": "~/Code/uCode"
+      },
+      "bindings": [],
+      "provisioning": {
+        "flash_eligible": false,
+        "boot_from_usb": null,
+        "ventoy_compatible": null,
+        "profile_fit": [
+          "platform"
+        ],
+        "firmware_lock": ""
+      },
+      "procedure": "tech/devices/ucode-platform.md",
+      "references": [],
+      "legacy_claims": {},
+      "verification": {
+        "level": "unverified",
+        "evidence": {
+          "kind": "declared",
+          "source": "wizard declaration",
+          "at": "2026-12-01"
+        },
+        "at": "2026-12-01"
+      },
+      "caveats": [
+        "uCode is the tech stack for global-knowledge; other systems' tooling is not",
+        "manual: ~/Code/uCode/docs/uCode-User-Manual.md, chapters in docs/manual/"
+      ]
+    },
+    {
+      "id": "ucore-platform",
+      "class": "platform",
+      "vendor": "uDos",
+      "model": "uCore",
+      "hardware_revision": null,
+      "mesh": {
+        "kind": "owned",
+        "why": "in use: the UI and service host on the MacBook Air"
+      },
+      "library_ids": [],
+      "identifiers": {},
+      "support": {
+        "role": "host",
+        "language": "Python 3.12",
+        "repo": "~/Code/uCore"
+      },
+      "bindings": [],
+      "provisioning": {
+        "flash_eligible": false,
+        "boot_from_usb": null,
+        "ventoy_compatible": null,
+        "profile_fit": [
+          "platform"
+        ],
+        "firmware_lock": ""
+      },
+      "procedure": "tech/devices/ucore-platform.md",
+      "references": [],
+      "legacy_claims": {},
+      "verification": {
+        "level": "unverified",
+        "evidence": {
+          "kind": "declared",
+          "source": "wizard declaration",
+          "at": "2026-12-01"
+        },
+        "at": "2026-12-01"
+      },
+      "caveats": [
+        "boots the surfaces, skills and Developer workbench",
+        "API binds 127.0.0.1 and refuses non-loopback unless UCORE_ALLOW_REMOTE=1"
+      ]
+    },
+    {
+      "id": "udos-platform",
+      "class": "platform",
+      "vendor": "uDos",
+      "model": "uDos",
+      "hardware_revision": null,
+      "mesh": {
+        "kind": "owned",
+        "why": "in use: the universal layer this whole library describes"
+      },
+      "library_ids": [],
+      "identifiers": {},
+      "support": {
+        "role": "layer",
+        "baseline": "uCore principles apply to global-knowledge"
+      },
+      "bindings": [],
+      "provisioning": {
+        "flash_eligible": false,
+        "boot_from_usb": null,
+        "ventoy_compatible": null,
+        "profile_fit": [
+          "platform"
+        ],
+        "firmware_lock": ""
+      },
+      "procedure": "tech/devices/udos-platform.md",
+      "references": [],
+      "legacy_claims": {},
+      "verification": {
+        "level": "unverified",
+        "evidence": {
+          "kind": "declared",
+          "source": "wizard declaration",
+          "at": "2026-12-01"
+        },
+        "at": "2026-12-01"
+      },
+      "caveats": [
+        "not a device: this record describes the layer that runs on the devices below",
+        "docs: tech/README.md and tech/software-library.md"
       ]
     }
   ]

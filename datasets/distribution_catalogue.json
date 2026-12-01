@@ -14,107 +14,27 @@
   "generated_at": "2026-11-24T00:00:00Z",
   "titles": [
     {
-      "id": "nanocoder",
-      "title": "NanoCoder",
-      "summary": "Local coding agent runtime (ACP) used by the uCore Developer surface",
-      "provenance": "upstream",
-      "license": "MIT",
-      "upstream_url": "https://registry.npmjs.org/@nanocollective/nanocoder/-/nanocoder-1.30.0.tgz",
+      "id": "bbcbasic-sdl",
+      "title": "BBC BASIC for SDL 2.0",
+      "summary": "BBC BASIC for SDL 2.0, adopted into the Depot as an offline-restorable artifact",
+      "provenance": "local-asset",
+      "license": "BBC BASIC licence (R. T. Russell)",
+      "upstream_url": "https://www.bbcbasic.co.uk/bbcsdl/index.html",
       "editions": [
         {
-          "id": "nanocoder-1.30.0",
-          "treatment": "adapted",
+          "id": "bbcbasic-sdl-linux",
+          "treatment": "authentic",
           "status": "release",
           "media_policy": "bundled",
-          "resolved_ref": "1.30.0",
+          "resolved_ref": "unknown",
           "capsules": [
             {
-              "id": "nanocoder",
-              "kind": "installer",
-              "version": "1.30.0",
-              "file_name": "nanocollective-nanocoder-1.30.0.tgz",
-              "sha256": "ba9323207bd2d2b4d5ac9d7c77f08f7c2405415d73e8fe0b8929e7366df6dccc",
-              "bytes": 1349964
-            },
-            {
-              "id": "nanocoder-npm-cache",
+              "id": "bbcbasic-sdl-linux",
               "kind": "package",
-              "version": "1.30.0",
-              "file_name": "nanocoder-1.30.0-npm-cache.tar.gz",
-              "sha256": "d7c9223d4faf67332cf5da7ded5b4d59f42433c8317f025b334cd002864871ff",
-              "bytes": 79618918
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "linuxmint",
-      "title": "Linux Mint",
-      "summary": "Linux Mint media as the Linux base for uCore: bootable revival images for the cinnamon-full and xfce-light Sonic profiles",
-      "provenance": "upstream",
-      "license": "Various (distribution media)",
-      "upstream_url": "https://linuxmint.com/download.php",
-      "editions": [
-        {
-          "id": "linuxmint-cinnamon-full",
-          "treatment": "authentic",
-          "status": "verified",
-          "media_policy": "bundled",
-          "resolved_ref": "22.3",
-          "capsules": [
-            {
-              "id": "mint-cinnamon-iso",
-              "kind": "iso",
-              "version": "22.3",
-              "file_name": "linuxmint-22.3-cinnamon-64bit.iso",
-              "sha256": "a081ab202cfda17f6924128dbd2de8b63518ac0531bcfe3f1a1b88097c459bd4",
-              "bytes": 3091660800
-            }
-          ]
-        },
-        {
-          "id": "linuxmint-xfce-light",
-          "treatment": "authentic",
-          "status": "verified",
-          "media_policy": "bundled",
-          "resolved_ref": "22.3",
-          "capsules": [
-            {
-              "id": "mint-xfce-iso",
-              "kind": "iso",
-              "version": "22.3",
-              "file_name": "linuxmint-22.3-xfce-64bit.iso",
-              "sha256": "45a835b5dddaf40e84d776549e0b19b3fbd49673b6cc6434ebddbfcd217df776",
-              "bytes": 3033710592
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "knowledge-edition",
-      "title": "Knowledge Edition",
-      "summary": "Canonical Layer 0 knowledge bank distributed with every device",
-      "provenance": "ecosystem",
-      "license": "CC-BY-4.0",
-      "upstream_url": "https://github.com/uDosGo/global-knowledge",
-      "editions": [
-        {
-          "id": "knowledge-1.1.0",
-          "treatment": "authentic",
-          "status": "verified",
-          "media_policy": "bundled",
-          "resolved_ref": "1.1.0",
-          "capsules": [
-            {
-              "id": "knowledge-edition-1.1.0",
-              "kind": "edition",
-              "version": "1.1.0",
-              "file_name": "knowledge-edition-1.1.0.tar.gz",
-              "sha256": "37ab01c57ec9fc901568ad5555612551b28e4bc2ce8355a02ee475f7fc043815",
-              "bytes": 795876,
-              "source_commit": "e3ccdfd"
+              "version": "unknown",
+              "file_name": "bbclinux.zip",
+              "size_bytes": 22632505,
+              "sha256": "8673856a9b9ba96e153a0d22836aa0182b0fe8f834c974a2483fa5a849721e60"
             }
           ]
         }
@@ -142,6 +62,89 @@
               "file_name": "cline-3.0.76.tgz",
               "sha256": "34aa3b458039adbcebc9c0f486483df99d39d6b4723a9559ef02ea5c4c6612db",
               "bytes": 208989
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "colima",
+      "title": "Colima",
+      "summary": "Container runtime host for macOS; runs the oci-images lane",
+      "provenance": "upstream",
+      "license": "MIT",
+      "upstream_url": "https://colima.run",
+      "editions": [
+        {
+          "id": "colima-0.10.3",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "0.10.3",
+          "capsules": [
+            {
+              "id": "colima-0.10.3-darwin-arm64",
+              "kind": "package",
+              "version": "0.10.3",
+              "file_name": "5f3565dce20833b4776af6dc6f87ab5166e832a9c9961be96f79c7191fddb44d--colima--0.10.3.arm64_golden_gate.bottle.tar.gz",
+              "sha256": "ca04c8325d83d475dad786b1e946b1aa7f2c9e19d81e1121ef29ffa431e65d87",
+              "bytes": 4411480,
+              "platform": "darwin-arm64"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cronova",
+      "title": "Cronova",
+      "summary": "DAG supervisor for finite background jobs: owns the clock, never the admission",
+      "provenance": "upstream",
+      "license": "MIT",
+      "upstream_url": "https://github.com/zoyluoblue/cronova/releases/download/v0.5.0/cronova_darwin_arm64.tar.gz",
+      "editions": [
+        {
+          "id": "cronova-0.5.0-darwin-arm64",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "0.5.0",
+          "capsules": [
+            {
+              "id": "cronova-v0.5.0-darwin-arm64",
+              "kind": "tool",
+              "version": "0.5.0",
+              "file_name": "cronova_darwin_arm64.tar.gz",
+              "sha256": "be95b8793e8b30de70c536276a0d5cca3352b7ffb86481a210298bfd70cc0d5c",
+              "bytes": 12680306
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "docker-cli",
+      "title": "Docker CLI",
+      "summary": "Container CLI; image layers stay in the owner-managed oci-images lane",
+      "provenance": "upstream",
+      "license": "Apache-2.0",
+      "upstream_url": "https://www.docker.com/",
+      "editions": [
+        {
+          "id": "docker-cli-29.10.1",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "29.10.1",
+          "capsules": [
+            {
+              "id": "docker-cli-29.10.1-darwin-arm64",
+              "kind": "package",
+              "version": "29.10.1",
+              "file_name": "eb660c43458037d0f6281e8befb61ab07e465f375ab33092d554f86e85ae64d3--docker--29.10.1.arm64_golden_gate.bottle.tar.gz",
+              "sha256": "ea9b8f1d58e571f8107c687386dc86c9c2dd8248cc8285452e4419d7d4b9e6e8",
+              "bytes": 9935877,
+              "platform": "darwin-arm64"
             }
           ]
         }
@@ -202,192 +205,107 @@
       ]
     },
     {
-      "id": "ucode-dev-requirements",
-      "title": "uCode development requirements",
-      "summary": "Pinned Python wheelhouse for the uCode development environment on macOS arm64",
+      "id": "knowledge-edition",
+      "title": "Knowledge Edition",
+      "summary": "Canonical Layer 0 knowledge bank distributed with every device",
       "provenance": "ecosystem",
-      "license": "Various (PyPI, per-package)",
-      "upstream_url": "https://pypi.org/simple",
+      "license": "CC-BY-4.0",
+      "upstream_url": "https://github.com/uDosGo/global-knowledge",
       "editions": [
         {
-          "id": "ucode-dev-requirements-1.0.0-py312-macos-arm64",
+          "id": "knowledge-1.1.0",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "1.1.0",
+          "capsules": [
+            {
+              "id": "knowledge-edition-1.1.0",
+              "kind": "edition",
+              "version": "1.1.0",
+              "file_name": "knowledge-edition-1.1.0.tar.gz",
+              "sha256": "37ab01c57ec9fc901568ad5555612551b28e4bc2ce8355a02ee475f7fc043815",
+              "bytes": 795876,
+              "source_commit": "e3ccdfd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linuxmint",
+      "title": "Linux Mint",
+      "summary": "Linux Mint media as the Linux base for uCore: bootable revival images for the cinnamon-full and xfce-light Sonic profiles",
+      "provenance": "upstream",
+      "license": "Various (distribution media)",
+      "upstream_url": "https://linuxmint.com/download.php",
+      "editions": [
+        {
+          "id": "linuxmint-cinnamon-full",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "22.3",
+          "capsules": [
+            {
+              "id": "mint-cinnamon-iso",
+              "kind": "iso",
+              "version": "22.3",
+              "file_name": "linuxmint-22.3-cinnamon-64bit.iso",
+              "sha256": "a081ab202cfda17f6924128dbd2de8b63518ac0531bcfe3f1a1b88097c459bd4",
+              "bytes": 3091660800
+            }
+          ]
+        },
+        {
+          "id": "linuxmint-xfce-light",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "22.3",
+          "capsules": [
+            {
+              "id": "mint-xfce-iso",
+              "kind": "iso",
+              "version": "22.3",
+              "file_name": "linuxmint-22.3-xfce-64bit.iso",
+              "sha256": "45a835b5dddaf40e84d776549e0b19b3fbd49673b6cc6434ebddbfcd217df776",
+              "bytes": 3033710592
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nanocoder",
+      "title": "NanoCoder",
+      "summary": "Local coding agent runtime (ACP) used by the uCore Developer surface",
+      "provenance": "upstream",
+      "license": "MIT",
+      "upstream_url": "https://registry.npmjs.org/@nanocollective/nanocoder/-/nanocoder-1.30.0.tgz",
+      "editions": [
+        {
+          "id": "nanocoder-1.30.0",
           "treatment": "adapted",
-          "status": "verified",
+          "status": "release",
           "media_policy": "bundled",
-          "resolved_ref": "1.0.0",
+          "resolved_ref": "1.30.0",
           "capsules": [
             {
-              "id": "ucode-dev-requirements",
+              "id": "nanocoder",
+              "kind": "installer",
+              "version": "1.30.0",
+              "file_name": "nanocollective-nanocoder-1.30.0.tgz",
+              "sha256": "ba9323207bd2d2b4d5ac9d7c77f08f7c2405415d73e8fe0b8929e7366df6dccc",
+              "bytes": 1349964
+            },
+            {
+              "id": "nanocoder-npm-cache",
               "kind": "package",
-              "version": "1.0.0-py312-macos-arm64",
-              "file_name": "ucode-dev-requirements-py312-macos-arm64-1.0.0.tar.gz",
-              "sha256": "cdbaf9c74f4e8296f39118715c169718f7352c0e08e0c1fb9d17d00e8e8a1dee",
-              "bytes": 4578459
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cronova",
-      "title": "Cronova",
-      "summary": "DAG supervisor for finite background jobs: owns the clock, never the admission",
-      "provenance": "upstream",
-      "license": "MIT",
-      "upstream_url": "https://github.com/zoyluoblue/cronova/releases/download/v0.5.0/cronova_darwin_arm64.tar.gz",
-      "editions": [
-        {
-          "id": "cronova-0.5.0-darwin-arm64",
-          "treatment": "authentic",
-          "status": "verified",
-          "media_policy": "bundled",
-          "resolved_ref": "0.5.0",
-          "capsules": [
-            {
-              "id": "cronova-v0.5.0-darwin-arm64",
-              "kind": "tool",
-              "version": "0.5.0",
-              "file_name": "cronova_darwin_arm64.tar.gz",
-              "sha256": "be95b8793e8b30de70c536276a0d5cca3352b7ffb86481a210298bfd70cc0d5c",
-              "bytes": 12680306
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ventoy",
-      "title": "Ventoy",
-      "summary": "Boot provider for uDOS media: unmodified upstream release, used as-is by the Sonic skin",
-      "provenance": "upstream",
-      "license": "GPLv3+ (bundled components carry their own notices)",
-      "upstream_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-linux.tar.gz",
-      "editions": [
-        {
-          "id": "ventoy-1.1.18",
-          "treatment": "authentic",
-          "status": "verified",
-          "media_policy": "bundled",
-          "resolved_ref": "1.1.18",
-          "capsules": [
-            {
-              "id": "ventoy-1.1.18-linux",
-              "kind": "tool",
-              "version": "1.1.18",
-              "file_name": "ventoy-1.1.18-linux.tar.gz",
-              "sha256": "d86ff9de63d94c8b8f1f6b14d23c55af4b88e8207bf2893890892a6a97b1ad54",
-              "bytes": 20320548
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sonic-ventoy-skin",
-      "title": "Sonic boot skin",
-      "summary": "uDOS menu, theme and wording for Ventoy; requires the pinned ventoy-1.1.18-linux artifact",
-      "provenance": "ecosystem",
-      "license": "MIT",
-      "upstream_url": "https://github.com/fredporter/SonicScrewdriver",
-      "editions": [
-        {
-          "id": "sonic-ventoy-skin-1.1.18",
-          "treatment": "adapted",
-          "status": "verified",
-          "media_policy": "bundled",
-          "resolved_ref": "1.1.18",
-          "capsules": [
-            {
-              "id": "sonic-ventoy-skin-1.1.18",
-              "kind": "package",
-              "version": "1.1.18",
-              "file_name": "sonic-ventoy-skin-1.1.18.tar.gz",
-              "sha256": "51c8a7974614e40b53741e32cf77373f6bd591fe5a5e65c93a472529f21124c3",
-              "bytes": 1947
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ollama",
-      "title": "Ollama",
-      "summary": "Local model engine; weights stay in the owner-managed ollama-models lane",
-      "provenance": "upstream",
-      "license": "MIT",
-      "upstream_url": "https://ollama.com/",
-      "editions": [
-        {
-          "id": "ollama-0.40.19",
-          "treatment": "authentic",
-          "status": "verified",
-          "media_policy": "bundled",
-          "resolved_ref": "0.40.19",
-          "capsules": [
-            {
-              "id": "ollama-0.40.19-darwin-arm64",
-              "kind": "package",
-              "version": "0.40.19",
-              "file_name": "a93fc059da8bd810b36e200bdd2ec18f8e7836a75916720e1d330dce364e973d--ollama--0.40.19.arm64_golden_gate.bottle.tar.gz",
-              "sha256": "36f170371d470f46c1369a842f45e79bf786967869c7857b5aeb46da2322159d",
-              "bytes": 23209911,
-              "platform": "darwin-arm64"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "docker-cli",
-      "title": "Docker CLI",
-      "summary": "Container CLI; image layers stay in the owner-managed oci-images lane",
-      "provenance": "upstream",
-      "license": "Apache-2.0",
-      "upstream_url": "https://www.docker.com/",
-      "editions": [
-        {
-          "id": "docker-cli-29.10.1",
-          "treatment": "authentic",
-          "status": "verified",
-          "media_policy": "bundled",
-          "resolved_ref": "29.10.1",
-          "capsules": [
-            {
-              "id": "docker-cli-29.10.1-darwin-arm64",
-              "kind": "package",
-              "version": "29.10.1",
-              "file_name": "eb660c43458037d0f6281e8befb61ab07e465f375ab33092d554f86e85ae64d3--docker--29.10.1.arm64_golden_gate.bottle.tar.gz",
-              "sha256": "ea9b8f1d58e571f8107c687386dc86c9c2dd8248cc8285452e4419d7d4b9e6e8",
-              "bytes": 9935877,
-              "platform": "darwin-arm64"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "colima",
-      "title": "Colima",
-      "summary": "Container runtime host for macOS; runs the oci-images lane",
-      "provenance": "upstream",
-      "license": "MIT",
-      "upstream_url": "https://colima.run",
-      "editions": [
-        {
-          "id": "colima-0.10.3",
-          "treatment": "authentic",
-          "status": "verified",
-          "media_policy": "bundled",
-          "resolved_ref": "0.10.3",
-          "capsules": [
-            {
-              "id": "colima-0.10.3-darwin-arm64",
-              "kind": "package",
-              "version": "0.10.3",
-              "file_name": "5f3565dce20833b4776af6dc6f87ab5166e832a9c9961be96f79c7191fddb44d--colima--0.10.3.arm64_golden_gate.bottle.tar.gz",
-              "sha256": "ca04c8325d83d475dad786b1e946b1aa7f2c9e19d81e1121ef29ffa431e65d87",
-              "bytes": 4411480,
-              "platform": "darwin-arm64"
+              "version": "1.30.0",
+              "file_name": "nanocoder-1.30.0-npm-cache.tar.gz",
+              "sha256": "d7c9223d4faf67332cf5da7ded5b4d59f42433c8317f025b334cd002864871ff",
+              "bytes": 79618918
             }
           ]
         }
@@ -422,6 +340,34 @@
       ]
     },
     {
+      "id": "ollama",
+      "title": "Ollama",
+      "summary": "Local model engine; weights stay in the owner-managed ollama-models lane",
+      "provenance": "upstream",
+      "license": "MIT",
+      "upstream_url": "https://ollama.com/",
+      "editions": [
+        {
+          "id": "ollama-0.40.19",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "0.40.19",
+          "capsules": [
+            {
+              "id": "ollama-0.40.19-darwin-arm64",
+              "kind": "package",
+              "version": "0.40.19",
+              "file_name": "a93fc059da8bd810b36e200bdd2ec18f8e7836a75916720e1d330dce364e973d--ollama--0.40.19.arm64_golden_gate.bottle.tar.gz",
+              "sha256": "36f170371d470f46c1369a842f45e79bf786967869c7857b5aeb46da2322159d",
+              "bytes": 23209911,
+              "platform": "darwin-arm64"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "pnpm",
       "title": "pnpm",
       "summary": "Package manager for the frontend and kanban toolchain; runs on the pinned Node runtime",
@@ -444,6 +390,87 @@
               "sha256": "bfcc1bcbad279b13a516c446a75b3c58b6904b45d57a1951411015e50b751a80",
               "bytes": 4533784,
               "platform": "darwin-arm64"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sonic-ventoy-skin",
+      "title": "Sonic boot skin",
+      "summary": "uDOS menu, theme and wording for Ventoy; requires the pinned ventoy-1.1.18-linux artifact",
+      "provenance": "ecosystem",
+      "license": "MIT",
+      "upstream_url": "https://github.com/fredporter/SonicScrewdriver",
+      "editions": [
+        {
+          "id": "sonic-ventoy-skin-1.1.18",
+          "treatment": "adapted",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "1.1.18",
+          "capsules": [
+            {
+              "id": "sonic-ventoy-skin-1.1.18",
+              "kind": "package",
+              "version": "1.1.18",
+              "file_name": "sonic-ventoy-skin-1.1.18.tar.gz",
+              "sha256": "51c8a7974614e40b53741e32cf77373f6bd591fe5a5e65c93a472529f21124c3",
+              "bytes": 1947
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ucode-dev-requirements",
+      "title": "uCode development requirements",
+      "summary": "Pinned Python wheelhouse for the uCode development environment on macOS arm64",
+      "provenance": "ecosystem",
+      "license": "Various (PyPI, per-package)",
+      "upstream_url": "https://pypi.org/simple",
+      "editions": [
+        {
+          "id": "ucode-dev-requirements-1.0.0-py312-macos-arm64",
+          "treatment": "adapted",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "1.0.0",
+          "capsules": [
+            {
+              "id": "ucode-dev-requirements",
+              "kind": "package",
+              "version": "1.0.0-py312-macos-arm64",
+              "file_name": "ucode-dev-requirements-py312-macos-arm64-1.0.0.tar.gz",
+              "sha256": "cdbaf9c74f4e8296f39118715c169718f7352c0e08e0c1fb9d17d00e8e8a1dee",
+              "bytes": 4578459
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ventoy",
+      "title": "Ventoy",
+      "summary": "Boot provider for uDOS media: unmodified upstream release, used as-is by the Sonic skin",
+      "provenance": "upstream",
+      "license": "GPLv3+ (bundled components carry their own notices)",
+      "upstream_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-linux.tar.gz",
+      "editions": [
+        {
+          "id": "ventoy-1.1.18",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "1.1.18",
+          "capsules": [
+            {
+              "id": "ventoy-1.1.18-linux",
+              "kind": "tool",
+              "version": "1.1.18",
+              "file_name": "ventoy-1.1.18-linux.tar.gz",
+              "sha256": "d86ff9de63d94c8b8f1f6b14d23c55af4b88e8207bf2893890892a6a97b1ad54",
+              "bytes": 20320548
             }
           ]
         }

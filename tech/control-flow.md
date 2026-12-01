@@ -11,6 +11,11 @@ authoring-rules:
 - File-based, offline-first
 ---
 
+> **Canonical source:** `~/Code/uCode/docs/uCode-User-Manual.md` §4 (BASIC Fundamentals)
+> and `~/Code/uCode/docs/manual/02-control-flow.md`.
+> uCode is the tech stack for this knowledge base — see [README.md](README.md).
+
+
 
 # Control Flow Patterns in uCODE
 

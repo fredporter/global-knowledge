@@ -11,6 +11,11 @@ authoring-rules:
 - File-based, offline-first
 ---
 
+> **Canonical source:** `~/Code/uCode/docs/uCode-User-Manual.md` (BASIC fundamentals) for the
+> program, and the uCore skills list for scheduling it. uCode is the tech stack for this
+> knowledge base — see [README.md](README.md).
+
+
 
 # Daily Automation Script
 
