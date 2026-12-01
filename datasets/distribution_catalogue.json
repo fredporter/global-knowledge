@@ -392,6 +392,62 @@
           ]
         }
       ]
+    },
+    {
+      "id": "node",
+      "title": "Node.js",
+      "summary": "JavaScript runtime and npm; the toolchains lane is rebuilt from this archive",
+      "provenance": "upstream",
+      "license": "MIT",
+      "upstream_url": "https://nodejs.org/dist/v22.23.1/node-v22.23.1-darwin-arm64.tar.gz",
+      "editions": [
+        {
+          "id": "node-22.23.1",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "22.23.1",
+          "capsules": [
+            {
+              "id": "node-22.23.1-darwin-arm64",
+              "kind": "package",
+              "version": "22.23.1",
+              "file_name": "node-v22.23.1-darwin-arm64.tar.gz",
+              "sha256": "ef28d8fab2c0e4314522d4bb1b7173270aa3937e93b92cb7de79c112ac1fa953",
+              "bytes": 50067502,
+              "platform": "darwin-arm64"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pnpm",
+      "title": "pnpm",
+      "summary": "Package manager for the frontend and kanban toolchain; runs on the pinned Node runtime",
+      "provenance": "upstream",
+      "license": "MIT",
+      "upstream_url": "https://registry.npmjs.org/pnpm/-/pnpm-10.33.0.tgz",
+      "editions": [
+        {
+          "id": "pnpm-10.33.0",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "10.33.0",
+          "capsules": [
+            {
+              "id": "pnpm-10.33.0",
+              "kind": "package",
+              "version": "10.33.0",
+              "file_name": "pnpm-10.33.0.tgz",
+              "sha256": "bfcc1bcbad279b13a516c446a75b3c58b6904b45d57a1951411015e50b751a80",
+              "bytes": 4533784,
+              "platform": "darwin-arm64"
+            }
+          ]
+        }
+      ]
     }
   ],
   "managed_lanes": [
