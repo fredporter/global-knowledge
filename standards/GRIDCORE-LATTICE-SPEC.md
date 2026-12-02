@@ -37,6 +37,23 @@ A single **Super Cell** ($24\times 40\text{ px}$) harmonizes square and tall gri
 - **Column Pitch**: 24 px (6 dots). 3 square columns equal 2 tall columns (3:2 ratio).
 - **Row Pitch**: 40 px (10 dots). 5 square rows equal 2 tall rows (5:2 ratio).
 
+### Grid Container Invariant
+
+Every GridCore surface renders into the **same container**: **80 × 96 sub-cells =
+120 × 160 dots = 480 × 640 px** at the tall register. There is one grid size; scale is
+expressed by address level, never by changing the container.
+
+| Check | 120 × 160 | 120 × 125 (retired) |
+| --- | --- | --- |
+| Divisible by the 2-dot square pitch | 60 × 80 ✓ | 62.5 ✗ |
+| Divisible by the 10-dot super-cell pitch | 20 × 16 ✓ | 12.5 ✗ |
+| Clean 2×2 halvings (shared axes) | 4 | 0 |
+
+Of the 32 page rows, the top 24–25 carry content and **7–8 rows are reserved below it for a
+HUD or legend**. A teletext page is therefore a window into the container, not the container
+itself. The full contract, including the prefix UID and anchors, is
+[`uCode/docs/GRID_UNIVERSE_MAP_SPEC.md`](../../uCode/docs/GRID_UNIVERSE_MAP_SPEC.md).
+
 ---
 
 ## 3. Recipe display profiles
