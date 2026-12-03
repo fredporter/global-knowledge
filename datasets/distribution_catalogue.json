@@ -14,6 +14,33 @@
   "generated_at": "2026-11-24T00:00:00Z",
   "titles": [
     {
+      "id": "bbcbasic-console",
+      "title": "BBC BASIC Console Mode",
+      "summary": "Native offline BBC BASIC interpreter for uCode",
+      "provenance": "local-build",
+      "license": "zlib",
+      "upstream_url": "https://github.com/rtrussell/BBCSDL",
+      "editions": [
+        {
+          "id": "bbcbasic-console-darwin-arm64",
+          "treatment": "authentic",
+          "status": "release",
+          "media_policy": "bundled",
+          "resolved_ref": "6c302988ee2a08c5f9a65fa3eb8e76bcacc6079f",
+          "capsules": [
+            {
+              "id": "bbcbasic-console-darwin-arm64-6c302988",
+              "kind": "tool",
+              "version": "6c302988ee2a08c5f9a65fa3eb8e76bcacc6079f",
+              "file_name": "bbcbasic-console-darwin-arm64-6c302988",
+              "size_bytes": 202136,
+              "sha256": "9a5bea5c6241711178ad325dbb788a226b8613ad2b97cb67f34f22c4283b1e5f"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "bbcbasic-sdl",
       "title": "BBC BASIC for SDL 2.0",
       "summary": "BBC BASIC for SDL 2.0, adopted into the Depot as an offline-restorable artifact",
