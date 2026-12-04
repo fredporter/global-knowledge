@@ -30,6 +30,22 @@
   },
   "entries": [
     {
+      "id": "bbcbasic-console-darwin-arm64-6c302988",
+      "kind": "artifact",
+      "title": "BBC BASIC Console Mode 6c302988ee2a08c5f9a65fa3eb8e76bcacc6079f",
+      "summary": "Native offline BBC BASIC interpreter for uCode",
+      "status": "in-depot",
+      "version": "6c302988ee2a08c5f9a65fa3eb8e76bcacc6079f",
+      "licence": "zlib",
+      "digest": "9a5bea5c6241711178ad325dbb788a226b8613ad2b97cb67f34f22c4283b1e5f",
+      "bytes": 0,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "bbcbasic-console-darwin-arm64-6c302988"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
       "id": "bbcbasic-sdl-linux",
       "kind": "artifact",
       "title": "BBC BASIC for SDL 2.0 unknown",
@@ -74,6 +90,38 @@
       "source": {
         "kind": "depot-capsule",
         "ref": "cline-3.0.76"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "cogsend-1.32.3",
+      "kind": "artifact",
+      "title": "CogSend 1.32.3",
+      "summary": "Self-hosted social scheduler for Mastodon, Bluesky, LinkedIn, Threads, Instagram and X; the Worker, database and media bucket live in the operator's own Cloudflare account",
+      "status": "in-depot",
+      "version": "1.32.3",
+      "licence": "MIT",
+      "digest": "189a556e75c894bec4f76c609fd22b42e36ebbecbfd394768f3b295ed8dbdffb",
+      "bytes": 7159003,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "cogsend-1.32.3"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "cogsend-1.32.3-manifest",
+      "kind": "artifact",
+      "title": "CogSend 1.32.3",
+      "summary": "Self-hosted social scheduler for Mastodon, Bluesky, LinkedIn, Threads, Instagram and X; the Worker, database and media bucket live in the operator's own Cloudflare account",
+      "status": "in-depot",
+      "version": "1.32.3",
+      "licence": "MIT",
+      "digest": "d182418530d62fda278f1c184b8561d8f44dddff998b790382d37d2e7202a0bd",
+      "bytes": 20318,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "cogsend-1.32.3-manifest"
       },
       "doc": "tech/software-library.md"
     },

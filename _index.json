@@ -2189,8 +2189,8 @@
         "standard",
         "gridcore-lattice-spec"
       ],
-      "bytes": 5226,
-      "sha256": "36caa8e3c41dc695b32bd3129b1b963abc9ff9cea6889984e6813f623fa0a851"
+      "bytes": 6084,
+      "sha256": "a0ddb2a7728159cd19d802c9c5a9e83a84304b90e8177d4a6de04e5aaf9db419"
     },
     {
       "path": "standards/PROSE-STANDARDS.md",
