@@ -126,6 +126,22 @@
       "doc": "tech/software-library.md"
     },
     {
+      "id": "cogsend-1.32.3-manifest-sig",
+      "kind": "artifact",
+      "title": "CogSend 1.32.3",
+      "summary": "Self-hosted social scheduler for Mastodon, Bluesky, LinkedIn, Threads, Instagram and X; the Worker, database and media bucket live in the operator's own Cloudflare account",
+      "status": "in-depot",
+      "version": "1.32.3",
+      "licence": "MIT",
+      "digest": "efebd7f877d059fc9ae61cf8f2e942ba8585087aaf370f0099444fafeed5774c",
+      "bytes": 131,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "cogsend-1.32.3-manifest-sig"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
       "id": "colima-0.10.3-darwin-arm64",
       "kind": "artifact",
       "title": "Colima 0.10.3",

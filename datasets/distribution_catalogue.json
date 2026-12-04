@@ -151,6 +151,14 @@
               "file_name": "cogsend-1.32.3.manifest.json",
               "sha256": "d182418530d62fda278f1c184b8561d8f44dddff998b790382d37d2e7202a0bd",
               "bytes": 20318
+            },
+            {
+              "id": "cogsend-1.32.3-manifest-sig",
+              "kind": "package",
+              "version": "1.32.3",
+              "file_name": "cogsend-1.32.3.manifest.sig",
+              "sha256": "efebd7f877d059fc9ae61cf8f2e942ba8585087aaf370f0099444fafeed5774c",
+              "bytes": 131
             }
           ]
         }
