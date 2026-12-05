@@ -14,6 +14,60 @@
   "generated_at": "2026-11-24T00:00:00Z",
   "titles": [
     {
+      "id": "omnimux",
+      "title": "OmniMux",
+      "summary": "Local LLM routing gateway for uEngineering qualification",
+      "provenance": "upstream",
+      "license": "NOASSERTION",
+      "upstream_url": "https://pypi.org/project/omnimux/0.1.0/",
+      "editions": [
+        {
+          "id": "omnimux-0.1.0",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "0.1.0",
+          "capsules": [
+            {
+              "id": "omnimux-0.1.0-wheelhouse-py312-macos-arm64",
+              "kind": "tool",
+              "version": "0.1.0",
+              "file_name": "omnimux-0.1.0-wheelhouse-py312-macos-arm64.tar.gz",
+              "sha256": "f7e8db6add98b480431a1928696c578cf455b83b35dad29556aae663d20db425",
+              "size_bytes": 4009053
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepagents",
+      "title": "LangChain Deep Agents",
+      "summary": "Python orchestration library for uEngineering qualification",
+      "provenance": "upstream",
+      "license": "MIT",
+      "upstream_url": "https://pypi.org/project/deepagents/0.7.44/",
+      "editions": [
+        {
+          "id": "deepagents-0.7.44",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "bundled",
+          "resolved_ref": "0.7.44",
+          "capsules": [
+            {
+              "id": "deepagents-0.7.44-wheelhouse-py312-macos-arm64",
+              "kind": "tool",
+              "version": "0.7.44",
+              "file_name": "deepagents-0.7.44-wheelhouse-py312-macos-arm64.tar.gz",
+              "sha256": "7a36147c291b6ddab95019cc14df25165dc7f808a53278bb101fae06534b9839",
+              "size_bytes": 18371321
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "bbcbasic-console",
       "title": "BBC BASIC Console Mode",
       "summary": "Native offline BBC BASIC interpreter for uCode",
