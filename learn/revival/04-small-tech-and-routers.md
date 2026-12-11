@@ -38,7 +38,42 @@ there is: a router that becomes a mesh node costs nothing and saves a machine.
 3. Only when a profile is qualified do you move to firmware. The dataset will say
    `flash_eligible: true`; until then it says nothing and you do nothing.
 
-## Evidence of completion
+## Exercise
+
+Do the host-side half of this lesson honestly, in three parts. The board in the library is
+`esp32-devkitc-v4`: rung `unverified`, evidence kind `spec` (a legacy Sonic seed datasheet —
+"nobody has held the device"), `flash_eligible: false`, no support facts recorded.
+
+1. **Capture read, no flash.** Open
+   [tech/devices/esp32-devkitc-v4.md](../../tech/devices/esp32-devkitc-v4.md) and say what
+   capture from the host it is plugged into (Boards step 1) would change: it would replace
+   a datasheet with an observation. Until that capture exists, `spec` can never rise above
+   `unverified`, and nothing is flashed — the record's own procedure says "Do not flash
+   this device."
+2. **One-job program, drafted on the host.** Follow the physical-computing chapter this
+   lesson cites, `~/Code/uCode/docs/manual/07-physical-computing-robotics.md` (uCode manual
+   ch. 07: BBC BASIC serial verbs and a MODE 7 telemetry screen). Write — on paper, or in
+   the `bbcbasic-…` program the software library pins `in-depot` — a first program with
+   exactly one job (Boards step 4: a sensor that reports a number, an LED that shows
+   state, a button that logs an event), structured like the chapter's examples: open the
+   channel, read or send one value, print it, close. Do not use a vendor toolchain, and do
+   not claim the board ran it: with `flash_eligible: false` and no captured profile, the
+   program is a draft until a capture and a qualified profile exist.
+3. **Router branch, no-flash only.** If your candidate is a router instead, pass only by
+   stating the stock-firmware job: wired access point or mesh node on its stock firmware
+   (Routers step 2), because every router record likewise carries `flash_eligible: false`.
+
+**Pass if** you can read the capture result correctly — current rung `unverified`, evidence
+`spec`, the four "Not yet known" gaps named — and you have attempted a one-job program
+(drafted, not claimed as run on the board). The router branch passes only with the
+stock-firmware AP/mesh statement and no flash instruction.
+
+**Record:** [tech/devices/esp32-devkitc-v4.md](../../tech/devices/esp32-devkitc-v4.md)
+(dataset `datasets/device-capabilities.json`).
+
+**Stop / not yet:** the ESP32 records rest on `legacy_claims`, which the record itself
+calls "the seed author's assertions, not verified attributes". No vendor toolchain, no
+flash, and no rung above `unverified` may be claimed from this exercise.
 
 One device doing one job, and a record that says what it is being used for.
 

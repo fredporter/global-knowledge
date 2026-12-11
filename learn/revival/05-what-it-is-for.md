@@ -36,7 +36,54 @@ revival worked, and it is the one people skip.
 4. Optional: write a small uCode program that gives the machine a visible heartbeat — a
    clock, a status board in MODE 7 — so a dead machine looks dead.
 
-## Evidence of completion
+## Exercise
+
+Prove the job with a three-use log, following the worked program in
+[tech/ucode-mini-game.md](../../tech/ucode-mini-game.md) — uCode manual §6/§7 (variables, a
+`WHILE` loop, a conditional). Turn the loop into a use counter: keep a `uses` variable,
+increment it each time the machine does its job, and print "Too low" while the count is
+under three — exactly the shape of the mini-game's guess loop, with logging instead of
+guessing:
+
+```ucode
+SET uses = 0
+
+WHILE $uses < 3
+    SET uses = $uses + 1
+    PRINT "Use $uses of 3: date, job done, in the ~/Vault log"
+    IF $uses < 3 THEN
+        [ASSISTANT|ASK*Too low — log another use]
+    ELSE
+        [ASSISTANT|ASK*Passed: the machine has a job]
+    END
+END
+```
+
+1. Pick the named job from the table above for
+   [tech/devices/ipad.md](../../tech/devices/ipad.md): its record is rung `unverified`,
+   evidence `declared`, profile fit `browser-client`, client-only — it hosts uCore surfaces
+   in a browser and does not run uDos.
+2. Log three real uses (date + job done) in the **personal lane**, `~/Vault` — not in
+   canon, and not written into the dataset record's caveats (that is a Wizard-owned dataset
+   edit, not part of this exercise).
+3. State the loopback boundary correctly, in the record's own wording: the uCore API binds
+   to `127.0.0.1` and refuses non-loopback requests unless `UCORE_ALLOW_REMOTE=1` is set on
+   the host; a tablet browser reaches it at `http://<host>:8484` only because the host set
+   that variable deliberately. Setting it is a decision, never a fix to copy blindly.
+
+Optional, as in Step 4 above: sketch the MODE 7 heartbeat (clock or status board) the
+machine would show — modelled on the mini-game's print-and-ask shape — but the log, not
+the sketch, is what passes this exercise.
+
+**Pass if** three dated uses are logged in `~/Vault` (the personal lane, not canon), and
+the `UCORE_ALLOW_REMOTE=1` / loopback boundary is stated correctly.
+
+**Record:** [tech/devices/ipad.md](../../tech/devices/ipad.md) (dataset
+`datasets/device-capabilities.json`).
+
+**Stop / not yet:** `ipad` is `unverified` / `declared` with `flash_eligible: false`:
+client-only means nothing is installed on it, and using it three times earns a purpose —
+not a rung.
 
 The machine has been used for its job three times, and the record says what the job is.
 

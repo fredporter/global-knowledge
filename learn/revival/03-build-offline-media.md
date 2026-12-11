@@ -40,7 +40,49 @@ touching the candidate. If the internet is required, the rescue is not a rescue.
   an unverified image is a guess wearing a progress bar.
 - Nothing in this lesson writes to the candidate's disk. Booting is not installing.
 
-## Evidence of completion
+## Exercise
+
+Choose the ISO with a `SWITCH`, following §4 Switch/Case in
+[tech/control-flow.md](../../tech/control-flow.md) and this lesson's own rule (Step 2 in
+"What to notice": `mint-xfce-iso` for 4 GB or less, `mint-cinnamon-iso` wants more room).
+Start from the record, not from a hope: `dell-2020-pc` has profile fit `cinnamon-full`, but
+it records **no RAM figure** and no support facts, so the switch has three branches —
+including the one that refuses to guess:
+
+```
+SWITCH ram_gb          # read from the record; "not recorded" for dell-2020-pc today
+    CASE 4 or less:
+        copy mint-xfce-iso onto the stick
+    CASE more than 4:
+        copy mint-cinnamon-iso onto the stick
+    DEFAULT:           # RAM not recorded
+        stop: capture first (Lesson 2); do not choose an ISO yet
+END
+```
+
+1. Find all three media artifacts in [tech/software-library.md](../../tech/software-library.md):
+   `ventoy-1.1.18-linux`, `mint-cinnamon-iso` and `mint-xfce-iso` — each `in-depot` with a
+   digest — plus `sonic-ventoy-skin-1.1.18` if you apply the Step 4 skin.
+2. Run the switch with the RAM the record actually holds. For `dell-2020-pc` today that is
+   "not recorded", so the switch stops. Only a captured record with a real RAM figure may
+   take the `mint-xfce-iso` or `mint-cinnamon-iso` branch — and only as the *choice* of
+   file to copy, never as a claim about the machine.
+3. Treat Step 5 as a stop gate, not a pass step: `dell-2020-pc` records
+   `boot_from_usb: null`, `ventoy_compatible: null` and `flash_eligible: false`, so no boot
+   or install is claimed for it until the record says otherwise.
+
+**Pass if** the correct ISO is chosen from a recorded RAM figure (or the switch correctly
+stops when RAM is unrecorded), all three artifacts are found `in-depot` with digests, and
+you state the stop gate: `boot_from_usb` is `null`, so the boot test waits.
+
+**Record:** [tech/devices/dell-2020-pc.md](../../tech/devices/dell-2020-pc.md) (dataset
+`datasets/device-capabilities.json`); artifacts in
+[tech/software-library.md](../../tech/software-library.md) (dataset
+`datasets/software-library.json`).
+
+**Stop / not yet:** a stick can be built and hash-checked offline without touching the
+candidate, but booting it is not earned by any record in the library today — every record
+carries `boot_from_usb: null` and `ventoy_compatible: null`. Do not install from it.
 
 A stick that boots the candidate into a working desktop with the network cable unplugged.
 
