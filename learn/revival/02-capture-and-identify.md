@@ -40,7 +40,42 @@ claims.
   means *reproduced offline on a qualified profile*. The lessons stop at observed until
   Lesson 3 proves the restore.
 
-## Evidence of completion
+## Exercise
+
+Write the guard clause from [tech/control-flow.md](../../tech/control-flow.md) — uCode
+manual §4, Guard Clauses — and run it against a real record before you capture anything.
+The guard decides whether you may proceed; today it must refuse:
+
+```
+IF rung == "observed" THEN
+    proceed: the record now rests on a capture
+ELSE
+    stop: capture first (Steps 1–4 above), claim nothing yet
+END
+```
+
+1. Open [tech/devices/dell-2020-pc.md](../../tech/devices/dell-2020-pc.md) and read its
+   current rung and evidence kind. Say them out loud: rung `unverified`, evidence
+   `declared` (a wizard declaration, not an observation).
+2. List the four gaps from the record's "Not yet known" section: no support matrix, no
+   bindings, evidence is `declared`, rung is `unverified`.
+3. Run the guard above with those values. It takes the `ELSE` branch.
+4. Say what a capture would change if it succeeds — a precise model and support facts
+   recorded from the machine itself (the record's caveat: "exact model unrecorded: capture
+   on the machine will produce a precise record") — without claiming that change has
+   happened.
+
+**Pass if** you state the current rung `unverified` / evidence `declared`, list the four
+gaps from the generated page, and the guard stops you. Passing this exercise does not
+require claiming `observed`: no record in the library is at `observed` yet, so an honest
+stop is a pass.
+
+**Record:** [tech/devices/dell-2020-pc.md](../../tech/devices/dell-2020-pc.md) (dataset
+`datasets/device-capabilities.json`).
+
+**Stop / not yet:** `flash_eligible` is `false` and `boot_from_usb` / `ventoy_compatible`
+are `null` on this record, so nothing in Lesson 3 is earned until a capture moves the
+record — and even then only as far as the new evidence kind actually says.
 
 A record at rung `observed`, with `evidence.kind: observed` naming a capture bundle, and
 a support matrix containing facts you did not type yourself.

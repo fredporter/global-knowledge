@@ -32,7 +32,46 @@ machine that cannot do the job you have in mind.
 5. Write your two picks and their jobs into `~/Vault` — that is the personal lane, and
    ownership belongs there.
 
-## Evidence of completion
+## Exercise
+
+Turn your shortlist into variables, following Practice Exercise 1 (Personal Info) in
+[tech/variables.md](../../tech/variables.md) — uCode manual §4, Variables. Store each
+candidate as a name, a RAM figure, a job, and a rung, then print the shortlist:
+
+```ucode
+SET pick1 = "macbook-air"
+SET pick1_ram_gb = 24
+SET pick1_job = "name the job, not the machine"
+SET pick1_rung = "verified"
+
+SET pick2 = "dell-2020-pc"
+SET pick2_ram_gb = "not recorded"
+SET pick2_job = "name the job, not the machine"
+SET pick2_rung = "unverified"
+
+PRINT "$pick1: $pick1_ram_gb GB, rung $pick1_rung, job: $pick1_job"
+PRINT "$pick2: $pick2_ram_gb GB, rung $pick2_rung, job: $pick2_job"
+```
+
+Replace each job with the real job from Step 2 above, and read every rung and RAM figure
+off the record it names: `macbook-air` is the only record above `unverified` (level
+`verified`, evidence kind `verified`, Apple M2, 24 GB), while `dell-2020-pc` is
+`unverified` with evidence kind `declared` and no support facts recorded — so its RAM
+variable must say "not recorded", never a guessed number. Then check the trap: `imac-m2`
+must not appear as a USB/Linux pick, because its record says "Apple Silicon: uDos runs
+natively, no Linux install is wanted or needed".
+
+**Pass if** each pick names a job (not "something with Linux"), each quoted rung matches
+its record verbatim, and the iMac is not picked as a USB/Linux target.
+
+**Record:** [tech/devices/macbook-air.md](../../tech/devices/macbook-air.md) and
+[tech/devices/dell-2020-pc.md](../../tech/devices/dell-2020-pc.md) (dataset
+`datasets/device-capabilities.json`); contrast `imac-m2` in the same library.
+
+**Stop / not yet:** quote `macbook-air`'s level and evidence kind separately — the record
+says `verified` yet carries the caveat "observed once; verified needs a reproduced profile
+on this class", and its `flash_eligible` is `false` with `boot_from_usb` and
+`ventoy_compatible` still `null`. A shortlist earns a place in Lesson 2, not a boot.
 
 Two named machines, each with a named job and a stated reason. That is a shortlist, and
 it goes into the dataset as a declaration.
