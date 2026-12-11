@@ -818,8 +818,8 @@
         "revival",
         "devices"
       ],
-      "bytes": 1748,
-      "sha256": "190051599b56cfaffa6748d6d39e2a177f14c50bb587fecb90c81f70c37a5cb2"
+      "bytes": 3714,
+      "sha256": "6405117ceb22a7641b6f0d3cb8107186b09697090973de62b4640b1f787f9ac1"
     },
     {
       "path": "learn/revival/02-capture-and-identify.md",
@@ -831,8 +831,8 @@
         "devices",
         "capture"
       ],
-      "bytes": 2178,
-      "sha256": "34d51da04558d1e6eb1a6ad3ac08a810d2670107e49fc16af87c4a95430e1d17"
+      "bytes": 3952,
+      "sha256": "6a47224abf7bee68031b35574cbe4649ef12a674b5cc4657257db8f1c4cb91cb"
     },
     {
       "path": "learn/revival/03-build-offline-media.md",
@@ -844,8 +844,8 @@
         "depot",
         "ventoy"
       ],
-      "bytes": 2057,
-      "sha256": "c539ad0d76e2a998cb1491970933dfabd3d13307d095ce610bf38968081951ef"
+      "bytes": 4425,
+      "sha256": "75ee5388da5b3e9f91d08143d541bd6e25904f13991960da7080db5b0661938b"
     },
     {
       "path": "learn/revival/04-small-tech-and-routers.md",
@@ -857,8 +857,8 @@
         "esp32",
         "routers"
       ],
-      "bytes": 1952,
-      "sha256": "bfa025536c39a377aacfdec5bc91eb466354c371f772f70ab5308f77dad26002"
+      "bytes": 4390,
+      "sha256": "615b4041eaf40718967f356dfe544a9662181ac493b89552c70139bc3702872b"
     },
     {
       "path": "learn/revival/05-what-it-is-for.md",
@@ -869,8 +869,8 @@
         "revival",
         "ucore"
       ],
-      "bytes": 2017,
-      "sha256": "19672a5ee0b242000a8bd1b8fed2a9d1df6eb3d7ea3c3e0302701f6407dba417"
+      "bytes": 4250,
+      "sha256": "816409be1df8c2247c83b69ac727337ba61f8a7a3d2d4d2ed038f4826d4e7b9e"
     },
     {
       "path": "learn/revival/README.md",
@@ -882,8 +882,8 @@
         "revival",
         "devices"
       ],
-      "bytes": 2091,
-      "sha256": "079fc90291d817770c1d23c3fe31407213859e1184aedf9e55a75a0bab9e9952"
+      "bytes": 2331,
+      "sha256": "ed63742cb2ea4781f510f053c15b9ec0940d9bf80d1fc2a6ccdf8b4cdc448930"
     },
     {
       "path": "making/README.md",
