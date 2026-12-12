@@ -13,6 +13,7 @@ authoring-rules:
   - Content organized by technique/category
   - File-based, offline-first
 tags: [knowledge, message-systems]
+personal: false
 ---
 
 

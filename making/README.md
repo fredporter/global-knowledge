@@ -9,6 +9,7 @@ authoring-rules:
   - Knowledge guides use 'guide' tag
   - Environmental content organized by topic
   - File-based, offline-first
+personal: false
 ---
 
 # Environment Knowledge

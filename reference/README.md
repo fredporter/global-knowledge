@@ -9,6 +9,7 @@ authoring-rules:
   - Knowledge guides use 'guide' tag
   - Reference materials organized by type
   - File-based, offline-first
+personal: false
 ---
 
 # Tools & Equipment

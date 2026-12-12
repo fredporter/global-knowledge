@@ -3,6 +3,7 @@ title: "uDos Prose Typography & Presentation Standard"
 version: "1.0.0"
 status: "canonical"
 tags: [standards, prose, typography, usx]
+personal: false
 ---
 
 # uDos Prose Typography & Presentation Standard

@@ -4,6 +4,7 @@ tags: [reference, software, library, generated]
 status: generated
 spec: wiki_spec_obsidian.md
 generated: true
+personal: false
 source_dataset: datasets/software-library.json
 source_digest: sha256:f18642c8e588cc97690f7a194d957326c003924c70d9563c783595c0660e5edd
 authoring-rules:

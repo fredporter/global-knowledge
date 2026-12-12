@@ -5,6 +5,7 @@ status: draft
 spec: wiki_spec_obsidian.md
 doctrine: udos-procedure
 updated: 2026-12-01
+personal: false
 ---
 
 # Lesson 4 — Small tech and routers

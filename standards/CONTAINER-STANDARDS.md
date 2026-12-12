@@ -1,6 +1,7 @@
 ---
 title: Container semantics and capacity planning
 tags: [knowledge, standard, container-standards]
+personal: false
 ---
 # Container semantics and capacity planning
 

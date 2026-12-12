@@ -2,6 +2,7 @@
 uid: global-knowledge-enhancement-plan
 title: Global Knowledge enhancement plan
 tags: [planning, curation, evidence]
+personal: false
 ---
 
 # Global Knowledge enhancement plan

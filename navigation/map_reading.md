@@ -4,6 +4,7 @@ title: Map Reading
 tags: [guide, knowledge, navigation]
 status: living
 updated: 2026-11-12
+personal: false
 ---
 
 # Map Reading

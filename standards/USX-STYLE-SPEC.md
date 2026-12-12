@@ -1,6 +1,7 @@
 ---
 title: USX surface style
 tags: [knowledge, standard, usx-style-spec]
+personal: false
 ---
 # USX surface style
 

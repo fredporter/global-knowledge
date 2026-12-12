@@ -9,6 +9,7 @@ authoring-rules:
 - Knowledge guides use 'guide' tag
 - Content organized by technique/category
 - File-based, offline-first
+personal: false
 ---
 
 > **Note:** this is a study technique, not a device or software procedure, so it does not

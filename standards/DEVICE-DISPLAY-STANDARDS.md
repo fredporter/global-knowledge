@@ -3,6 +3,7 @@ title: "uDos Device Display Capability Standards & Calculation Engine"
 version: "1.0.0"
 status: "canonical"
 tags: [standards, display, hardware, geometry, gridcore, prose, sonic-screwdriver]
+personal: false
 ---
 
 # uDos Device Display Capability Standards & Calculation Engine

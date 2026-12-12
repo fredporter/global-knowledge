@@ -9,6 +9,7 @@ authoring-rules:
   - Knowledge guides use 'guide' tag
   - Survival guides organized by scenario
   - File-based, offline-first
+personal: false
 ---
 
 # Survival Knowledge

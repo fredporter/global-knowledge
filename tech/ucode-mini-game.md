@@ -9,6 +9,7 @@ authoring-rules:
 - Knowledge guides use 'guide' tag
 - Content organized by technique/category
 - File-based, offline-first
+personal: false
 ---
 
 > **Canonical source:** `~/Code/uCode/docs/uCode-User-Manual.md` §6 (Sprites) and §7 (BOBs),

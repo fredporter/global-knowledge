@@ -1,6 +1,7 @@
 ---
 title: Canon reconciliation decision — 2026-11-26
 tags: [knowledge, canon-reconciliation]
+personal: false
 ---
 # Canon reconciliation decision — 2026-11-26
 

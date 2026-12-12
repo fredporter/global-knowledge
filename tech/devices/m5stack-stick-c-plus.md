@@ -4,8 +4,9 @@ tags: [reference, devices, generated]
 status: generated
 spec: wiki_spec_obsidian.md
 generated: true
+personal: false
 source_dataset: datasets/device-capabilities.json
-source_digest: sha256:cd474c16054cffe94cd752f895538623aca67f1970b67562facaac71187495e2
+source_digest: sha256:4535b20e38d23ccbfac5bd983a61689d613fc079ad8aced9f8025cc886647288
 record: m5stack-stick-c-plus
 doctrine: udos-procedure
 authoring-rules:

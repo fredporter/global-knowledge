@@ -9,6 +9,7 @@ authoring-rules:
   - Knowledge guides use 'guide' tag
   - Survival content organized by technique
   - File-based, offline-first
+personal: false
 ---
 
 # Food & Foraging Knowledge

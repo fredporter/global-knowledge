@@ -9,6 +9,7 @@ authoring-rules:
 - Knowledge guides use 'guide' tag
 - Content organized by technique/category
 - File-based, offline-first
+personal: false
 ---
 
 # Advanced Astronomy Navigation Guide

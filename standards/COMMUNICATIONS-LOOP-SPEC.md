@@ -1,6 +1,7 @@
 ---
 title: Sovereign Communications Loop & Tasker Autonomy Specification
 tags: [knowledge, standard, communications-loop-spec]
+personal: false
 ---
 # Sovereign Communications Loop & Tasker Autonomy Specification
 

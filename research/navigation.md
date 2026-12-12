@@ -1,6 +1,7 @@
 ---
 title: Navigation curation proposal
 tags: [knowledge, research, navigation]
+personal: false
 ---
 # Navigation curation proposal
 

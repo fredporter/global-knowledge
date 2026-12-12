@@ -1,6 +1,7 @@
 ---
 title: Sovereign host reference
 tags: [knowledge, sovereign-host-reference]
+personal: false
 ---
 # Sovereign host reference
 

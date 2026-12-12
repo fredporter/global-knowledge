@@ -10,6 +10,7 @@ authoring-rules:
   - Knowledge guides use 'guide' tag
   - Technical content for system setup
   - File-based, offline-first
+personal: false
 ---
 
 # Tech Knowledge Category

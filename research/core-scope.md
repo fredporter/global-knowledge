@@ -1,6 +1,7 @@
 ---
 title: Core edition candidate scope
 tags: [knowledge, research, core-scope]
+personal: false
 ---
 # Core edition candidate scope
 

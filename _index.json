@@ -1,7 +1,7 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 276,
+  "total_entries": 275,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -11,8 +11,9 @@
         "knowledge",
         "canon-reconciliation"
       ],
-      "bytes": 2487,
-      "sha256": "f003086c6101b44a7b42ffa98954db79966e5e7b24a76ba5552b5387c4f9c837"
+      "personal": false,
+      "bytes": 2503,
+      "sha256": "ba42c5ae097148b6efff81796b2df906f3b641f48daaf340addd9593ceca57b6"
     },
     {
       "path": "CURATION-2026-11-26.md",
@@ -22,8 +23,9 @@
         "knowledge",
         "curation"
       ],
-      "bytes": 3112,
-      "sha256": "664d0c4f86a29e6e2d91cf4a3c35679ceff0657bec3047cd87736b6725d4e334"
+      "personal": false,
+      "bytes": 3128,
+      "sha256": "55bdc07a52e0c8cd67ead8a44a98d3876a121548f8d5f2ae5e1d93de55b103c5"
     },
     {
       "path": "CURATION-2026-11-27.md",
@@ -33,8 +35,9 @@
         "knowledge",
         "curation"
       ],
-      "bytes": 3357,
-      "sha256": "9354712acc5c5be05dea519f49f0cc80f564f0d65b14b514fd44a7066bb4d6f1"
+      "personal": false,
+      "bytes": 3373,
+      "sha256": "dceeade6b31b42721b94005035540642d10d4521684788f500831494ab735c1f"
     },
     {
       "path": "EDITION_PLAN.md",
@@ -44,8 +47,9 @@
         "knowledge",
         "edition-plan"
       ],
-      "bytes": 1855,
-      "sha256": "856007789418661d665f0b4d57757d624520dfbb81d7fee05934e36a5c9ee089"
+      "personal": false,
+      "bytes": 2130,
+      "sha256": "cdacb8e793101a58781585d73d6619cfad2c877bd657d2fc31e9074e3489017d"
     },
     {
       "path": "KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md",
@@ -55,8 +59,9 @@
         "knowledge",
         "knowledge-layering-and-contribution-spec"
       ],
-      "bytes": 2197,
-      "sha256": "5c5112bd7a7f8dc705153a9ead406c0a661d5773e664da18b19d05b2f05b969d"
+      "personal": false,
+      "bytes": 3990,
+      "sha256": "8bc3dc34dfc2bbb9ed86bb673ab7e14fa9e8271eab35ac7f674a0bc75d8450c3"
     },
     {
       "path": "README.md",
@@ -66,8 +71,9 @@
         "knowledge",
         "readme"
       ],
-      "bytes": 1497,
-      "sha256": "7e5ff7ec9e58662c5f3054018ce934328f5569dad0852245b6dc9289efd92e79"
+      "personal": false,
+      "bytes": 1746,
+      "sha256": "f85487501156307e377545c0a75799a5f60306f6acc5dd2c7f5b14e0899ae9ec"
     },
     {
       "path": "communication/README.md",
@@ -78,8 +84,9 @@
         "knowledge",
         "communication"
       ],
-      "bytes": 13222,
-      "sha256": "3e54758b43771e618fa2e315d197ee50777321d4b3ddc0afbcca6002c9d2f7d6"
+      "personal": false,
+      "bytes": 13238,
+      "sha256": "442ea63563f61f6df957f6d5d6a60521c52a1f33e11943509ed4307868f13e71"
     },
     {
       "path": "communication/community_coordination.md",
@@ -90,8 +97,9 @@
         "knowledge",
         "communication"
       ],
-      "bytes": 945,
-      "sha256": "a3b8ca65953b85d35de349638c4546c556e7a598ba597b96cb499c158ca54a0b"
+      "personal": false,
+      "bytes": 961,
+      "sha256": "7bf7337a7b1532af7286847fd7e1cd34b6f298fead25d514add98729a6ed5962"
     },
     {
       "path": "communication/dead_drop_techniques.md",
@@ -102,8 +110,9 @@
         "knowledge",
         "communication"
       ],
-      "bytes": 12106,
-      "sha256": "0a221ca219858d5c083aa8f9c114b7337e5f77f20fbb7e82f46b3382f8cb9c16"
+      "personal": false,
+      "bytes": 12122,
+      "sha256": "a93d39e437f159ccc7ed29d63d1008077691f15a0eda079e37b1d11c48d1e88d"
     },
     {
       "path": "communication/emergency_communication.md",
@@ -114,8 +123,9 @@
         "knowledge",
         "communication"
       ],
-      "bytes": 947,
-      "sha256": "d5b02c95217849ad67dbf175ce86d24e2484c05423621f78e8f28a1d0bd065dc"
+      "personal": false,
+      "bytes": 963,
+      "sha256": "71072ddaa61c55dc844f3a241a70fd14b256fd2a850ac41b5b90748ea7e8149a"
     },
     {
       "path": "communication/encrypted_messaging_basics.md",
@@ -126,8 +136,9 @@
         "knowledge",
         "communication"
       ],
-      "bytes": 13302,
-      "sha256": "44b966bbac7a2f54e92b68d5d49ea9c69c004dd6d3b55ceeeada18638c95dd4e"
+      "personal": false,
+      "bytes": 13318,
+      "sha256": "e658907c6e5a2ebdb36fa407122be56d3b1ab4ae4e9f5509142f9a34b31b9ec0"
     },
     {
       "path": "communication/ground-to-air_signals.md",
@@ -138,8 +149,9 @@
         "knowledge",
         "communication"
       ],
-      "bytes": 15453,
-      "sha256": "2daf3922e15556e92fcae0c4b4201aedfbdeba9ea35a735d09cc87590abbec96"
+      "personal": false,
+      "bytes": 15469,
+      "sha256": "bd9e9e01f67e04a26f9942a9d2b34215bf8f57acf8adf986fa4a9c8243d80e32"
     },
     {
       "path": "communication/hand_signals.md",
@@ -150,8 +162,9 @@
         "knowledge",
         "communication"
       ],
-      "bytes": 925,
-      "sha256": "10db474d9a049a1cabe89c1baf398a130f4dcfaea8b29ea41b671718e76cf50e"
+      "personal": false,
+      "bytes": 941,
+      "sha256": "1a0124f7c0d48d9b52e55646854ea52040717a3fe6b25044153f4784c75dbba3"
     },
     {
       "path": "communication/message_systems.md",
@@ -161,8 +174,9 @@
         "knowledge",
         "message-systems"
       ],
-      "bytes": 980,
-      "sha256": "744979cf4f649c6e41b5729d3d8f22287548c0fecbecfa01853088674f03b5d1"
+      "personal": false,
+      "bytes": 996,
+      "sha256": "1bd07adeb7a5e6ae6a95f7062672f5ae2ed9f540fa07f6378034b96f5b050629"
     },
     {
       "path": "communication/mirror_signals.md",
@@ -173,8 +187,9 @@
         "knowledge",
         "communication"
       ],
-      "bytes": 929,
-      "sha256": "590f17592663e5c6f5cd651170e1d774332ffdcf3bf4b3bfeba5248b0473bf2d"
+      "personal": false,
+      "bytes": 945,
+      "sha256": "b3933a9cb93a4fe85f19951c4d009bc8c69c4635130636cf7c2d12df76ec35ae"
     },
     {
       "path": "communication/morse_code.md",
@@ -185,8 +200,9 @@
         "knowledge",
         "communication"
       ],
-      "bytes": 921,
-      "sha256": "50120eecb19a717ccdd2558cacd87221ba97a8dcf341d369a156f1cba6f47c1d"
+      "personal": false,
+      "bytes": 937,
+      "sha256": "c2b0ea1cf0399428fdadbd3152b90d951dc104beda533111eae6b0f56b1d3810"
     },
     {
       "path": "communication/radio_basics.md",
@@ -197,8 +213,9 @@
         "knowledge",
         "communication"
       ],
-      "bytes": 925,
-      "sha256": "83c8a7f2ae1362c97890300af1a5abcbd5e41e8e674c2cc1677764dfacdefbf4"
+      "personal": false,
+      "bytes": 941,
+      "sha256": "5a5d55fb770a484ab3714f976b30485ca041d60970f4f40bc9f335bc607ea94a"
     },
     {
       "path": "communication/security_protocols.md",
@@ -209,8 +226,9 @@
         "knowledge",
         "communication"
       ],
-      "bytes": 937,
-      "sha256": "82b9e3710f429fb46e8696871f31fe8d65c22d4153c02d4dfb7d77f1967a46e9"
+      "personal": false,
+      "bytes": 953,
+      "sha256": "e59acb6fedfb064710b380bdb04f2a5eb2ff32aa6d8b755fd907d40fc939d77d"
     },
     {
       "path": "communication/semaphore_flag_system.md",
@@ -221,8 +239,9 @@
         "knowledge",
         "communication"
       ],
-      "bytes": 13214,
-      "sha256": "4d6494629f88e0873f3b8462120d8bad40bc426a39863157225bc8427b258c52"
+      "personal": false,
+      "bytes": 13230,
+      "sha256": "6089d2d527edc2c0caa7230a1053274ce1e4fe9dfe50915c6e3746f3f1d83ed7"
     },
     {
       "path": "communication/smoke_signals.md",
@@ -233,8 +252,9 @@
         "knowledge",
         "communication"
       ],
-      "bytes": 927,
-      "sha256": "b197ac6cb4376d6a522aa56e9b70d7adae49eb9a4e185d2e3105f43ba6d65516"
+      "personal": false,
+      "bytes": 943,
+      "sha256": "4d0c25304821e31812a94a610ed25ab4e6340b5401a307d877bdd56730a1a6fd"
     },
     {
       "path": "communication/visual_distress_signals.md",
@@ -245,8 +265,9 @@
         "knowledge",
         "communication"
       ],
-      "bytes": 14141,
-      "sha256": "d1cda673cca3cd3c650a4784f1c9fedfe7f70f195384606c69361f241ef13010"
+      "personal": false,
+      "bytes": 14157,
+      "sha256": "4bd9b4c05bd56ac8e184fefec1f7f5ce8f02d0d9b9dc170649f8675068bfa09b"
     },
     {
       "path": "communication/whistle_codes.md",
@@ -257,8 +278,9 @@
         "knowledge",
         "communication"
       ],
-      "bytes": 927,
-      "sha256": "645d88c7b0c794c84d6f8c77869bda7e5184350c6a9d644118722d1fb42b1a8b"
+      "personal": false,
+      "bytes": 943,
+      "sha256": "53f1ceaad3bd566f184c0eaff3a1005872e9b04a9115a9ff87032894952351f7"
     },
     {
       "path": "datasets/SOVEREIGN_HOST_REFERENCE.md",
@@ -268,16 +290,22 @@
         "knowledge",
         "sovereign-host-reference"
       ],
-      "bytes": 1315,
-      "sha256": "582371b494e982db125b6ad22ea0db1e4f53b67cda900e9d41b5267f4a87bcef"
+      "personal": false,
+      "bytes": 1331,
+      "sha256": "f9253980a1c09963ed49412d9a85cdb209cd35c09a9b1c41196384e24f39ce19"
     },
     {
       "path": "feed.md",
       "uid": "",
-      "title": "",
-      "tags": [],
-      "bytes": 174,
-      "sha256": "e1c1bb647f72eab5c5141965d5d0066bfb862b4ae9b193c76339ef5562687de7"
+      "title": "uCore Public Knowledge Feed",
+      "tags": [
+        "knowledge",
+        "feed",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 25709,
+      "sha256": "f9dcdbe40ad2cbf42ed15b36e44b67c9a080386e61d7453c87b29496bf355cc8"
     },
     {
       "path": "fire/README.md",
@@ -289,8 +317,9 @@
         "fire",
         "survival"
       ],
-      "bytes": 9039,
-      "sha256": "6611e7d70cbaf1bdf00549e4aa677dad71c2c690c89fa4e3b579430807639f24"
+      "personal": false,
+      "bytes": 9055,
+      "sha256": "f0b6cd3c792d974db4dd52725cdf4c37c4b0532c2176e0fbf234351321e54361"
     },
     {
       "path": "fire/bow_drill_technique.md",
@@ -301,8 +330,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 5934,
-      "sha256": "081dcbdefdf202369af60d032bc21cd6ed06e76007ae9ef7664e3792ce36d0f6"
+      "personal": false,
+      "bytes": 5950,
+      "sha256": "de081e52f1a095a31993f302d6d067b7529cbb704a3da06fe90087498d419830"
     },
     {
       "path": "fire/char_cloth_preparation.md",
@@ -313,8 +343,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 4113,
-      "sha256": "5dca3862567c01df00dd22752cdd2fc100f633e152f2d62af7a827520dad9738"
+      "personal": false,
+      "bytes": 4129,
+      "sha256": "5d7c3e8945b0e36d4e5541ae059a6475eca85a484f7eba7d8831d43bb22ce803"
     },
     {
       "path": "fire/coal_bed_preservation.md",
@@ -325,8 +356,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 3095,
-      "sha256": "4b93aff91d56ba3127abe5f3b95dab5b48511645426ef27f73d1245a61f95bc7"
+      "personal": false,
+      "bytes": 3111,
+      "sha256": "87ade2806e8155447386b606acab22190b98c04dc143f7a682ff04f15d9f5da4"
     },
     {
       "path": "fire/cooking_fires.md",
@@ -337,8 +369,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 3083,
-      "sha256": "7f38892a12ef4dfa87f061ab9113b703ca2c7fadac8c24d1b9e40e110bc3a27a"
+      "personal": false,
+      "bytes": 3099,
+      "sha256": "dbdc8959a9fdb59e9c33046619872af8bd7eb44779dc0e6821ef4e56b856022f"
     },
     {
       "path": "fire/emergency_fire_lighting.md",
@@ -349,8 +382,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 14314,
-      "sha256": "8dac4e5462ebdea29df05b7b9aa3691976b30ba7c50d1b511d4de0ba5e527cb2"
+      "personal": false,
+      "bytes": 14330,
+      "sha256": "64599f338e873b88d659a1be50ec3778e55c962baff8f1e2aed7a8c6b8b7fcaf"
     },
     {
       "path": "fire/fire_banking_overnight.md",
@@ -361,8 +395,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 11572,
-      "sha256": "5d9fbbb7df07debe17a1ae7dd9b0fbf3f3ae5ee2dd83e15352b82b57c782cf72"
+      "personal": false,
+      "bytes": 11588,
+      "sha256": "ef573889b3d3f78fa844797d038c1a37debc5faae5ae95b7dcc32bd7f19d0d71"
     },
     {
       "path": "fire/fire_in_wet_conditions.md",
@@ -373,8 +408,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 3710,
-      "sha256": "b422ccf186d6f9c952bea44c9e722b20fe1c8e26f52fdf83df97c1fba5477fb6"
+      "personal": false,
+      "bytes": 3726,
+      "sha256": "762a700fd031d4380943f7aecbad19162728e30796140b45bfd52c5716433d1a"
     },
     {
       "path": "fire/fire_maintenance.md",
@@ -385,8 +421,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 6263,
-      "sha256": "008fbf216f78f4fb0428194d6acdc59434002bb130be6aed180b0d6319862ec4"
+      "personal": false,
+      "bytes": 6279,
+      "sha256": "1419748644cd33a5a2063f33905edc4d1ab0b25585a8c59b86095754dd89da0e"
     },
     {
       "path": "fire/fire_plough_method.md",
@@ -397,8 +434,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 12073,
-      "sha256": "0a1533feb9ab52cbe4b950714b3ec484a6bed7728d51f26da28d313b7122f838"
+      "personal": false,
+      "bytes": 12089,
+      "sha256": "a22250033fe5f669e3f737067334832aea33780b6405f08ed275733f9ec94330"
     },
     {
       "path": "fire/fire_reflector_construction.md",
@@ -409,8 +447,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 11424,
-      "sha256": "5204cfe5e85b125539f0d05e96de660863f7ad114549c9c69d381d660fe90c24"
+      "personal": false,
+      "bytes": 11440,
+      "sha256": "9fd1c0ee6757d101aca2f7f04555f21878cbe81f8ae110c9975e27bc2daac47b"
     },
     {
       "path": "fire/fire_safety_zones.md",
@@ -421,8 +460,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 4007,
-      "sha256": "c7d2ed3abd807b63752b478a5c64e821bc42313214ff0e7d59a7f2048c5cdbf6"
+      "personal": false,
+      "bytes": 4023,
+      "sha256": "3f84079644a7ef60b6435af042d5cd261c9120d05249c53276085381f555d861"
     },
     {
       "path": "fire/fire_starter_materials.md",
@@ -433,8 +473,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 5065,
-      "sha256": "60536bb52d6e004bfdc38112a8af589c128b9b02f88aeffef271d31346b8dc2c"
+      "personal": false,
+      "bytes": 5081,
+      "sha256": "4c4959eba457c7fbcfbb5eb228dc1b685ad9ffb2923363ac27a6bbb0c2b177ea"
     },
     {
       "path": "fire/fire_starting_techniques.md",
@@ -445,8 +486,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 10065,
-      "sha256": "79cd66d13fdf02d88a44930f8fb585f1db9e0de0cfa40900b9039e806a8b332d"
+      "personal": false,
+      "bytes": 10081,
+      "sha256": "4f763882dda9e0294c174f6f5e2dc11fb12c28c8356c41f1d721eec6373dea04"
     },
     {
       "path": "fire/flint_and_steel_methods.md",
@@ -457,8 +499,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 12341,
-      "sha256": "bd4b97f30ccbe9ca511612369aed53aa8c5098ff59ce7614517a80d2fa0c596b"
+      "personal": false,
+      "bytes": 12357,
+      "sha256": "d02b486d46265f28d4df1a113d7976889aef6297e91e697b01a925c146790cfe"
     },
     {
       "path": "fire/friction_fire_methods.md",
@@ -469,8 +512,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 11722,
-      "sha256": "e9f900855cecbbfc63d767dcede27f2bdca234cac7178cc651b000ecf00e5481"
+      "personal": false,
+      "bytes": 11738,
+      "sha256": "2e036e130fdb7a31637841f1b6fb03cf8966f74c5d222617f8d031d97998c49e"
     },
     {
       "path": "fire/hand_drill_fire_making.md",
@@ -481,8 +525,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 12063,
-      "sha256": "07cb66c1c805817fe8195c0f5e76022ea18a9b2c84ae7bd14c98c79a6c195651"
+      "personal": false,
+      "bytes": 12079,
+      "sha256": "036e3fb2c4d0890800aa74b4ae4191f8fe05bcf966eda65c36082d1a6addc9b6"
     },
     {
       "path": "fire/improvised_fire_starters.md",
@@ -493,8 +538,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 12837,
-      "sha256": "214ca3d4995a953c89fad6b0b9d2797d9860ff868930bc5202eefa211c178228"
+      "personal": false,
+      "bytes": 12853,
+      "sha256": "b8263374e70d6c1c2d4ed2a7fed4a70b5b748be95f93ea5a3e1bb728388de483"
     },
     {
       "path": "fire/signal_fires.md",
@@ -505,8 +551,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 3345,
-      "sha256": "201d146186e56db891d79904a7313142f4525f3143fbc28c203cacb7677d27dd"
+      "personal": false,
+      "bytes": 3361,
+      "sha256": "d3b9a6b24c010183e22f5741bfd3bdcd586a30347882ed517c839cbaf6b79673"
     },
     {
       "path": "fire/smokeless_fires.md",
@@ -517,8 +564,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 5905,
-      "sha256": "ad6ffea656cbb157bdfd03ee27752c811004dbca8564f9420752f0244811fe51"
+      "personal": false,
+      "bytes": 5921,
+      "sha256": "99093bfbe575a697b27e9ce2f4e0fc49af387c86c51cd3c527f1a19278f67bb4"
     },
     {
       "path": "fire/tinder_preparation.md",
@@ -529,8 +577,9 @@
         "knowledge",
         "fire"
       ],
-      "bytes": 4530,
-      "sha256": "ddd0c6fe94c66ef729274b9425fd0418ec4c92671e5c125e33699297c0b197b0"
+      "personal": false,
+      "bytes": 4546,
+      "sha256": "62eca60d6680653b6e603cda94d8c9290f9e4b94ba115837b4b55ef1856f1d22"
     },
     {
       "path": "food/README.md",
@@ -542,8 +591,9 @@
         "food",
         "survival"
       ],
-      "bytes": 7548,
-      "sha256": "55e71066b3d221592a221c41cd2da5d1a4f4fbdc60a0306959fd37b679b873df"
+      "personal": false,
+      "bytes": 7564,
+      "sha256": "89011e6209faae0cc01ad04395bd59c1dcc97dd8c47df6c7ce930efc1dea9022"
     },
     {
       "path": "food/bird_snaring_techniques.md",
@@ -554,8 +604,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 3620,
-      "sha256": "f472df2548b0f04079d848aec4c16e9f2dbed942846180ffdd93f20a480e3aec"
+      "personal": false,
+      "bytes": 3636,
+      "sha256": "13c459f99499dbbcf391f4fa912c36db691d9e24a15186f53fccbd031fc55997"
     },
     {
       "path": "food/bush-tucker.md",
@@ -566,8 +617,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 4848,
-      "sha256": "2b031f2b6dcd8b3697ecb10c9526b3150e0bbacbea41b9fc56966cd53ef8a559"
+      "personal": false,
+      "bytes": 4864,
+      "sha256": "985aa6ce796562bfc73649f013328ff61bfffabae1cce962e9be874495b3aa52"
     },
     {
       "path": "food/bushcraft-recipes.md",
@@ -578,8 +630,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 2508,
-      "sha256": "f51d055709bf425eac8d24587183d91ac3da68036c8a4a0e6ea70151214ff39e"
+      "personal": false,
+      "bytes": 2524,
+      "sha256": "bbc5cee7ae9002879673dcd209da5b3ce3f041a5789123703b637534617ac14a"
     },
     {
       "path": "food/composting-basics.md",
@@ -590,8 +643,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 12882,
-      "sha256": "264631cc21b383e01af64ada63a211f6c946c69b8233f9ec7eada2199cd2bc40"
+      "personal": false,
+      "bytes": 12898,
+      "sha256": "92a547e2c8ecb89736e4c80d9372dddbfd91d4d1d7e2a81c73b3194389e207a7"
     },
     {
       "path": "food/cooking_methods.md",
@@ -602,8 +656,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 26016,
-      "sha256": "1bc6f4d0331f71490858db1fe5929f4487479e97061afccc0dcab5644427a899"
+      "personal": false,
+      "bytes": 26032,
+      "sha256": "55c3c6111c8c0d96189758c0db275bc9a802aa2614a0b178c2b0eb05e19ad053"
     },
     {
       "path": "food/drying-dehydration.md",
@@ -614,8 +669,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 13690,
-      "sha256": "bc150bec340999c317740810afecb0e98440c6f1c8ddb1c36f0485e15af71e8c"
+      "personal": false,
+      "bytes": 13706,
+      "sha256": "27ebb7dad2017a2dcf1fd283e928cde28a3c37eee216d380475cfdc28ac8acc1"
     },
     {
       "path": "food/drying_foods.md",
@@ -626,8 +682,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 2684,
-      "sha256": "449b2507a51514dc4cb9c2fed8aba8a546fb2b1d4fb40604f882a9d3e570a903"
+      "personal": false,
+      "bytes": 2700,
+      "sha256": "37516669c2c74b626ea8894669f0ceedabc8add889354eb053bb6bf0d235f975"
     },
     {
       "path": "food/edible_plants_identification.md",
@@ -638,8 +695,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 4024,
-      "sha256": "e6e38b7c548ecdd85a6bd6982ee16894dc776ac9e5f5589436de17149062b92c"
+      "personal": false,
+      "bytes": 4040,
+      "sha256": "e782dc0dd8d11f9ee19d0691354b336279b17181dd0c11fde5ecc24643667632"
     },
     {
       "path": "food/emergency_food_rationing.md",
@@ -650,8 +708,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 9359,
-      "sha256": "fbaa4e9cb1a4a7525a580db82b601b08f63299b717bf2d882f767ad009756970"
+      "personal": false,
+      "bytes": 9375,
+      "sha256": "d6cf5f38d515c527693edefaffc6e0d45b0afc44cef7774361676ba1d8e29188"
     },
     {
       "path": "food/fish_trap_construction.md",
@@ -662,8 +721,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 10804,
-      "sha256": "acfb37059755d32bd4eaf1dddc0002370b23dbacf228b7a83cdbe4f02beb3792"
+      "personal": false,
+      "bytes": 10820,
+      "sha256": "5ef58efd688c6aef32def65c86371f8596820f2a20c6fb3ece2d4466c14ee07a"
     },
     {
       "path": "food/fishing_techniques.md",
@@ -674,8 +734,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 21682,
-      "sha256": "fba29d244b89917b687303b850f962b9509f1b786380846e0749c2c84bc1d183"
+      "personal": false,
+      "bytes": 21698,
+      "sha256": "c680fdd90a19ab0dc61234f6a759800b136ee12bde6c2cd40fe73cffefd176bb"
     },
     {
       "path": "food/food_preservation.md",
@@ -686,8 +747,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 5142,
-      "sha256": "2683d993a25e32a532e43e19c9039edccb845c0711cdf6aad6973200809905df"
+      "personal": false,
+      "bytes": 5158,
+      "sha256": "a31659b5b309c30a8f4a26cb88fbb8c89c960e45db5209b2f7d3577be2784507"
     },
     {
       "path": "food/foraging_safety.md",
@@ -698,8 +760,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 5764,
-      "sha256": "003d506564f86f47cec95dd43f961b2aec6e6039615246f2be461192936384a7"
+      "personal": false,
+      "bytes": 5780,
+      "sha256": "cbfd34c90f07452f83bc01c774ec054162774deb05be9ab7ad27951065540f7f"
     },
     {
       "path": "food/insect_protein_sources.md",
@@ -710,8 +773,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 10427,
-      "sha256": "f75972ad824180c38c8c392ef1c7c83382c6c0e1a86854afcfba5d1083977d4d"
+      "personal": false,
+      "bytes": 10443,
+      "sha256": "4868abdc501e87928d5bdf6fab50bcdc9a85a3efe5337c3bd9627783b1092542"
     },
     {
       "path": "food/nutrition_planning.md",
@@ -722,8 +786,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 3371,
-      "sha256": "be9c98d20be26504ca45555f7b316fc4f4db462667cae111ce5c9a3de89e7244"
+      "personal": false,
+      "bytes": 3387,
+      "sha256": "3f871438ed6639437bb63bf0588c1b9a0902e1638f0e06f03c5501e4c18ce298"
     },
     {
       "path": "food/preservation-recipes.md",
@@ -734,8 +799,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 11103,
-      "sha256": "e9cde9851ac84faecea4a6d53bca7add4417a90b13580f7ad7b086a99efa5d3a"
+      "personal": false,
+      "bytes": 11119,
+      "sha256": "42a92ddd44f2ec2cf1bc3333b09ca99805257cb6c3d33dd6249a85b90504ae74"
     },
     {
       "path": "food/smoking_meat.md",
@@ -746,8 +812,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 2687,
-      "sha256": "8b0bac243bff4af7bda01c733baecd5e241ab63500d1689686d03cb429e9ec60"
+      "personal": false,
+      "bytes": 2703,
+      "sha256": "3be3eacc6b5ad62d10c35b46522fe4e72a816f85aa535ecc913d609e2a6d333d"
     },
     {
       "path": "food/traditional-cooking-guide.md",
@@ -758,8 +825,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 38721,
-      "sha256": "86f5a49c665cb515a2d4ce924de46b10f341697fe851112f07a6850f163ed510"
+      "personal": false,
+      "bytes": 38737,
+      "sha256": "6c1cd95bceec56dd91e724aa7290ecadb9a4d826d444952f4f6a69416c769c52"
     },
     {
       "path": "food/trapping_basics.md",
@@ -770,8 +838,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 4163,
-      "sha256": "d6253bc21b605a39c29f4285114148c6790b431333a57be6431fdd495567b42c"
+      "personal": false,
+      "bytes": 4179,
+      "sha256": "3407ca1604807cea56cb2b7c1a7af0826c36f6a3dc9affce6e85f2153fd94b45"
     },
     {
       "path": "food/wild-edible-basics.md",
@@ -782,8 +851,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 12421,
-      "sha256": "896a38fd52be377be81bc61f362295f2443e2a2b13b1ef2eecda9224557f5fbb"
+      "personal": false,
+      "bytes": 12437,
+      "sha256": "486d868927a9246e153c6425f88cb53d4a35f9dc4e4d72856ee144aa64b8568e"
     },
     {
       "path": "food/wild_edible_roots_and_tubers.md",
@@ -794,8 +864,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 10003,
-      "sha256": "a21a43d4efcb9440e55a296ad12533fc5b170df55a12eccb9656b8352f1e768e"
+      "personal": false,
+      "bytes": 10019,
+      "sha256": "9b72341df9ce921f3220d4cfb2695121dc244f57cd0311eb05196382861cba7c"
     },
     {
       "path": "food/wild_game_preparation.md",
@@ -806,8 +877,9 @@
         "knowledge",
         "food"
       ],
-      "bytes": 3872,
-      "sha256": "a01d0cc97b73cb057a8aa936597e7c3c541345eed2f257c7b715e2f4262d7227"
+      "personal": false,
+      "bytes": 3888,
+      "sha256": "711ef56b9cdab71c8b52fe3c6fee894eedfca5301257f8544d65d8022581ffca"
     },
     {
       "path": "learn/revival/01-choose-what-to-revive.md",
@@ -818,8 +890,9 @@
         "revival",
         "devices"
       ],
-      "bytes": 3714,
-      "sha256": "6405117ceb22a7641b6f0d3cb8107186b09697090973de62b4640b1f787f9ac1"
+      "personal": false,
+      "bytes": 3730,
+      "sha256": "54c1ecaf77d26d60b2d03e86cfc744bbe90955b08bd818a9195ce4e944595d25"
     },
     {
       "path": "learn/revival/02-capture-and-identify.md",
@@ -831,8 +904,9 @@
         "devices",
         "capture"
       ],
-      "bytes": 3952,
-      "sha256": "6a47224abf7bee68031b35574cbe4649ef12a674b5cc4657257db8f1c4cb91cb"
+      "personal": false,
+      "bytes": 3968,
+      "sha256": "eada9cdc1e0a842f9bde7d755468f7166e5ca328d00e422447307da8aaeea410"
     },
     {
       "path": "learn/revival/03-build-offline-media.md",
@@ -844,8 +918,9 @@
         "depot",
         "ventoy"
       ],
-      "bytes": 4425,
-      "sha256": "75ee5388da5b3e9f91d08143d541bd6e25904f13991960da7080db5b0661938b"
+      "personal": false,
+      "bytes": 4441,
+      "sha256": "b7f50d760ac410cb2324d418f014d2094e10fd96daef989408aa567a587518c4"
     },
     {
       "path": "learn/revival/04-small-tech-and-routers.md",
@@ -857,8 +932,9 @@
         "esp32",
         "routers"
       ],
-      "bytes": 4390,
-      "sha256": "615b4041eaf40718967f356dfe544a9662181ac493b89552c70139bc3702872b"
+      "personal": false,
+      "bytes": 4406,
+      "sha256": "2967b2453f732ae18ba5f57cb65cd8264f9deb31bd038b03118376a699a2061f"
     },
     {
       "path": "learn/revival/05-what-it-is-for.md",
@@ -869,8 +945,9 @@
         "revival",
         "ucore"
       ],
-      "bytes": 4250,
-      "sha256": "816409be1df8c2247c83b69ac727337ba61f8a7a3d2d4d2ed038f4826d4e7b9e"
+      "personal": false,
+      "bytes": 4266,
+      "sha256": "e1f9dafee91252fb9fa298c792725b7fd4c4d668ab301ab75f5f4e81a98df4a1"
     },
     {
       "path": "learn/revival/README.md",
@@ -882,8 +959,9 @@
         "revival",
         "devices"
       ],
-      "bytes": 2331,
-      "sha256": "ed63742cb2ea4781f510f053c15b9ec0940d9bf80d1fc2a6ccdf8b4cdc448930"
+      "personal": false,
+      "bytes": 2347,
+      "sha256": "e9b44c54aa7a6a213c6916a1465f4b21cb56b84cd3c90239ef4a9747f4189bdb"
     },
     {
       "path": "making/README.md",
@@ -894,8 +972,9 @@
         "knowledge",
         "making"
       ],
-      "bytes": 4531,
-      "sha256": "a03174aa9176146e15f6491f4fdac8201e4b33be37bc8b8bd2ae7fcd19ad2bfc"
+      "personal": false,
+      "bytes": 4547,
+      "sha256": "633b81bb6f24bcd92f23c71481c9721d55b509bf167de3422817b966bb3ef5e6"
     },
     {
       "path": "making/basic-woodworking.md",
@@ -906,8 +985,9 @@
         "knowledge",
         "making"
       ],
-      "bytes": 26809,
-      "sha256": "fb4348909598d7d32a972d879de3fa1fd48c79005d2e41ecaf19ccb97e57c846"
+      "personal": false,
+      "bytes": 26825,
+      "sha256": "eb65fa05e7dbcdeec304097956ed8b2988619364df90997961a598af3a18d095"
     },
     {
       "path": "making/rope-making-cordage.md",
@@ -918,8 +998,9 @@
         "knowledge",
         "making"
       ],
-      "bytes": 16231,
-      "sha256": "79e49468a1ccbe74e464c1a6462f5c3b27edbef78a0a8ff378815b3e442b7ca5"
+      "personal": false,
+      "bytes": 16247,
+      "sha256": "b619d101551c6f48b62fad75a1932b2886ca1cb7fed0327f996ea65bc7cd8823"
     },
     {
       "path": "making/solar-power-basics.md",
@@ -930,8 +1011,9 @@
         "knowledge",
         "making"
       ],
-      "bytes": 14299,
-      "sha256": "75cef5f526ec5006ddc747f58310891d2301c5e64a15d3f3da578c560bc19a41"
+      "personal": false,
+      "bytes": 14315,
+      "sha256": "388cbffc5cbefe0757ef04e3be5803e515f97c2ba85bdcb07baa6a7f4bb213d9"
     },
     {
       "path": "making/water-collection-systems.md",
@@ -942,8 +1024,9 @@
         "knowledge",
         "making"
       ],
-      "bytes": 17274,
-      "sha256": "89e8f5c488a055e85e8d5d7558a81af4e166d6964f24216afc644ba367d4c4b4"
+      "personal": false,
+      "bytes": 17290,
+      "sha256": "771e0347c928d210825594febdcae8b3c52e105148b49205cd4de7f368951a7f"
     },
     {
       "path": "medical/README.md",
@@ -955,8 +1038,9 @@
         "medical",
         "survival"
       ],
-      "bytes": 10010,
-      "sha256": "365e4f5e28c5524924d58aeaacfdf3888ae12a80e2d985ba7c50178e075f2b4b"
+      "personal": false,
+      "bytes": 10026,
+      "sha256": "0e813995e75c445e37663853eab2306bbba45740440709771038c85a2435e321"
     },
     {
       "path": "medical/basic-cpr.md",
@@ -967,8 +1051,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 4343,
-      "sha256": "559966b6a17cd196bab066eccb608ec8abf5ba6b81670ba8dc0c7e00688fad03"
+      "personal": false,
+      "bytes": 4359,
+      "sha256": "c7e8ee85b9fbccd3637d8afd71937565863cfd402d4706f84b75fb7370de3324"
     },
     {
       "path": "medical/burns-treatment.md",
@@ -979,8 +1064,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 20388,
-      "sha256": "ca3e251d05f037a762a733ddec7bd6b63a7adb0dfb59f08d74ec2e6212d4eec3"
+      "personal": false,
+      "bytes": 20404,
+      "sha256": "fa71ba8878d6ddbe01dc9c2f49049f4e4201e0831156e4acb333762024456e4a"
     },
     {
       "path": "medical/burns_treatment.md",
@@ -991,8 +1077,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 17083,
-      "sha256": "9a5e655e102a636a9fef18498a75b34fc71f05fb3a4ca15b3d26c6731441af1b"
+      "personal": false,
+      "bytes": 17099,
+      "sha256": "a2890da5a5977b51b8b2a3ea07534bd637b53fdde8373329b859fd267167d390"
     },
     {
       "path": "medical/choking-heimlich.md",
@@ -1003,8 +1090,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 19167,
-      "sha256": "2180c2f20f8a130c4e0235785d2f9ee3d576b3ac0803a4186d8e80ba61b4efe1"
+      "personal": false,
+      "bytes": 19183,
+      "sha256": "4ed24e508223eff90342ed00b0ca7884a983504cbcee9b2a0957c79cf172fce6"
     },
     {
       "path": "medical/dehydration-treatment.md",
@@ -1015,8 +1103,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 16014,
-      "sha256": "31ce8643eb9e08356bf8f7bc2f5365ea043232fce70abc08a75bab6223986c0c"
+      "personal": false,
+      "bytes": 16030,
+      "sha256": "65e7f72e5bb8f5ca2b8fb9d29e2e069078be38ec851865778fa50ef6e23afd5c"
     },
     {
       "path": "medical/emergency_cpr.md",
@@ -1027,8 +1116,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 5647,
-      "sha256": "3abefffb180e3d654724c9b6bd45d8adb77a693783ccda043d095a54c3e54cee"
+      "personal": false,
+      "bytes": 5663,
+      "sha256": "0cb9c9c8f0352ad362fc9524c410ea7b44264a03afbd355a7816ac4231faf4a5"
     },
     {
       "path": "medical/first-aid-kit.md",
@@ -1039,8 +1129,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 21011,
-      "sha256": "665124546bb5c45caa642a0baf6d7f7ca3af57ce258d6c31460240e49cdc63b4"
+      "personal": false,
+      "bytes": 21027,
+      "sha256": "cda0765ac7dd05fed5c27ca54d9760c9f27da64bc9c36cbda987e20f301cfd7a"
     },
     {
       "path": "medical/first_aid_basics.md",
@@ -1051,8 +1142,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 4414,
-      "sha256": "a49cafdfb1267df2d95be28a51f841d978319c53c4aa86880c76e3b27dbdd09b"
+      "personal": false,
+      "bytes": 4430,
+      "sha256": "df4275d0366ff4ef33e6c2025fe7c4c230df5c5855d59c5d78c5a6aa1a06b02c"
     },
     {
       "path": "medical/fracture_treatment.md",
@@ -1063,8 +1155,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 19229,
-      "sha256": "b65c005537e53732e1b5f12f769617b0595ab24006dd2225a0262bc992086f59"
+      "personal": false,
+      "bytes": 19245,
+      "sha256": "1aa20ebc7ae7e34f600e19e324edac926ebccb09641bdafe595df8aae65482e0"
     },
     {
       "path": "medical/fractures-sprains.md",
@@ -1075,8 +1168,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 19293,
-      "sha256": "03f57a798d00e33cd9bcf7afabdce1e7018925e48f3fac6d0c493046e4652f32"
+      "personal": false,
+      "bytes": 19309,
+      "sha256": "213624129ae4eeae0fcab6ed24824c4dbeedb98f95bd955f859a1e40cb3a825b"
     },
     {
       "path": "medical/heat-illness.md",
@@ -1087,8 +1181,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 14475,
-      "sha256": "a7fe989c3aa5549f39ca6e1037e49d2feb7898210aac96dcf4501af7cdaf69fe"
+      "personal": false,
+      "bytes": 14491,
+      "sha256": "7306bd743d4ea740b93daa523332ada216d16eb66109ee82c1f0fb8ebb4a1f30"
     },
     {
       "path": "medical/heat_exhaustion.md",
@@ -1099,8 +1194,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 4892,
-      "sha256": "3de28f4dd5a3348358abbf5952e5e78a90e1f11d4a7413b41ddaf5c8ae119003"
+      "personal": false,
+      "bytes": 4908,
+      "sha256": "3478a141d6f393a9d2016d5f9af4aae4a8f58c6992c7ad06be611bcad1fdb4e8"
     },
     {
       "path": "medical/hypothermia.md",
@@ -1111,8 +1207,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 22013,
-      "sha256": "c16a330fabc10af85193046d1603b75d246e523c6b792546254d0a782405fa1a"
+      "personal": false,
+      "bytes": 22029,
+      "sha256": "5bd0146f0e3f16199a40cf041c05140e1e465c37523f76f3c33578eb0473c771"
     },
     {
       "path": "medical/hypothermia_prevention.md",
@@ -1123,8 +1220,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 2372,
-      "sha256": "7dc28c463d6b73e6625161ced8cc50e291270d95d116071452ce1c2d9711521d"
+      "personal": false,
+      "bytes": 2388,
+      "sha256": "9ea04d53907a0086fcab7ecbdda43ce48486a4037a3a1f3fd84e68ea18d07507"
     },
     {
       "path": "medical/infection_prevention.md",
@@ -1135,8 +1233,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 12433,
-      "sha256": "6bebeda6eb768eefca19e4b168d00552945fd4a1e0ebaff1cf5bf214c29f8a1d"
+      "personal": false,
+      "bytes": 12449,
+      "sha256": "94834a8aef796f0d9c6971f901afaad88453125a04f02a5ee83eb218bfa0675f"
     },
     {
       "path": "medical/natural_antibiotics.md",
@@ -1147,8 +1246,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 6510,
-      "sha256": "11921ded956b16990e33a30213bd252e372930e3de63ef26ff82e228ec7ae764"
+      "personal": false,
+      "bytes": 6526,
+      "sha256": "4f8d4a84a8ec5557185253bd88ed520d072c50508c35d62b71cbae9742030876"
     },
     {
       "path": "medical/pain_management_without_medication.md",
@@ -1159,8 +1259,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 11067,
-      "sha256": "a080ac3817f4a6b2d87188b5a10e49b743b28148b186694016746fc8f72f78de"
+      "personal": false,
+      "bytes": 11083,
+      "sha256": "ffe154d5518ec98b516091f12f5dd91ddd1736d4ba8fe746dcf256e4ac254aa8"
     },
     {
       "path": "medical/plant_poisons.md",
@@ -1171,8 +1272,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 2540,
-      "sha256": "e7620a902253b125e351c6b448dad5c1bac4894b56fa1041f4cd654fbfc63d47"
+      "personal": false,
+      "bytes": 2556,
+      "sha256": "6063cb902eae2a1ee3ba9823e87f8b15f039149f52414504b17c8c20ac2864ef"
     },
     {
       "path": "medical/shock-treatment.md",
@@ -1183,8 +1285,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 20040,
-      "sha256": "c61d19ef767042dcb654c6410446cb24ccc1f6a96de777088a14a7ac9edf3211"
+      "personal": false,
+      "bytes": 20056,
+      "sha256": "d95ea26cc24f5b7056336dcf124129f1dcac2e08801b8d77b0c590d3afcf058b"
     },
     {
       "path": "medical/shock_management.md",
@@ -1195,8 +1298,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 10282,
-      "sha256": "ef11f3bee4e86a3269c6a91da1f0a796586eaa9101a2def5f534ed5f8d5f66e5"
+      "personal": false,
+      "bytes": 10298,
+      "sha256": "2dbe04b58e2203e54b17ee486ae9b4ac6f62c58d6e7786f21208f5f810ef4e2d"
     },
     {
       "path": "medical/snake_bites.md",
@@ -1207,8 +1311,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 5943,
-      "sha256": "d1d5d199acbd5e61afbb37eda4fa4a10501bbf3b8a3abed6ab5eb555c1ff5b6c"
+      "personal": false,
+      "bytes": 5959,
+      "sha256": "4d76d1189d0d78377aea99618776e2c1b75a9944fd7a2afd38750629dd87ffd0"
     },
     {
       "path": "medical/snakebite-treatment.md",
@@ -1219,8 +1324,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 28838,
-      "sha256": "a0abe463abd6bbfba9b9d6cb3d4c0b8afcf61cd784cf2023b6fc4db2a834b33a"
+      "personal": false,
+      "bytes": 28854,
+      "sha256": "7b169aa3d749040489321a5e0e5c4a4ff0c0e8d9ada3cadb6788c1f2cd882adf"
     },
     {
       "path": "medical/splinting_techniques.md",
@@ -1231,8 +1337,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 11893,
-      "sha256": "db270258ed1bbcd94e47f5643b078cdda9daf573df1b4661cb1795c82a76175b"
+      "personal": false,
+      "bytes": 11909,
+      "sha256": "a033e0806adf406e21ac8ecf38858ed4fa098b59c1a966220247b019470bd1e5"
     },
     {
       "path": "medical/wilderness_medicine.md",
@@ -1243,8 +1350,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 4003,
-      "sha256": "088750208528e7b427b64d3cde3f365a88d0763950f3ed1244828db24bb0990a"
+      "personal": false,
+      "bytes": 4019,
+      "sha256": "b0914996e1ce4c0ae929e1055d60cea8f6ead786c549149e95c4937324b4defa"
     },
     {
       "path": "medical/wound-care-bleeding.md",
@@ -1255,8 +1363,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 13199,
-      "sha256": "3335feb09fe9879743dc44ba8fcad2253af8601320bad949a9109aa62438234b"
+      "personal": false,
+      "bytes": 13215,
+      "sha256": "5ef9332f556644d62e3dbd7d337289f4a0d946c9907ee1a1c2b3dabc3e8c6b1d"
     },
     {
       "path": "medical/wound_care.md",
@@ -1267,8 +1376,9 @@
         "knowledge",
         "medical"
       ],
-      "bytes": 4023,
-      "sha256": "c1c40325a3a338fae2d9287b5ea32f5a044dbf787b949a843c52e090a36d064d"
+      "personal": false,
+      "bytes": 4039,
+      "sha256": "4b19140b3c3ce502cb001fe754a4f2fdb9613a7c347674cbbff2597f14873642"
     },
     {
       "path": "navigation/README.md",
@@ -1280,8 +1390,9 @@
         "navigation",
         "survival"
       ],
-      "bytes": 11437,
-      "sha256": "b467e5de7470c5acb4acd337676d8bb099bb542db379742232f348a8960fd3e9"
+      "personal": false,
+      "bytes": 11453,
+      "sha256": "12e2bdac1a31a3e9d05533fd3c2e73192bb283e01cf4a1362caf1444cb78d1af"
     },
     {
       "path": "navigation/astronomy-navigation-guide.md",
@@ -1293,8 +1404,9 @@
         "navigation",
         "astronomy"
       ],
-      "bytes": 11086,
-      "sha256": "5b57c0092f7d53b1c06fa6d41f688da112bd43c6bf4c1e591066bd926069b71b"
+      "personal": false,
+      "bytes": 11102,
+      "sha256": "97e2d4d87cb348e25fcd62ee972743201725a71df422b0ff4a202944ca88a35d"
     },
     {
       "path": "navigation/compass_use.md",
@@ -1305,8 +1417,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 2025,
-      "sha256": "a21521fd7f9ff1053090566590f57ab86b64c1fa144ce3b40bc73d44ba8fc266"
+      "personal": false,
+      "bytes": 2041,
+      "sha256": "827121506e8698ec94489edc9db3c541ab095c440b227bd4ba015ce609c2f2d6"
     },
     {
       "path": "navigation/dead_reckoning_navigation.md",
@@ -1317,8 +1430,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 11316,
-      "sha256": "3f44af3bc455e7d3dd5289a7734e58c1a7283f2d3f2cd449507fd2a015df732d"
+      "personal": false,
+      "bytes": 11332,
+      "sha256": "cc2e90894f4922e6cfe8c86707e113d7a73b97175e0744bac739c74cb75eb437"
     },
     {
       "path": "navigation/emergency_location_markers.md",
@@ -1329,8 +1443,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 12364,
-      "sha256": "18fef1167ae028ac55699ed1200c6443b1e4655b74389d206520d7266f1792ad"
+      "personal": false,
+      "bytes": 12380,
+      "sha256": "c50246fe5e414c9ef4134bca8b39ce25c7bc73ecae5a8da25361d75903770ad1"
     },
     {
       "path": "navigation/gps_basics_and_backup_methods.md",
@@ -1341,8 +1456,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 11253,
-      "sha256": "a7127cd5b57e5a60e4e48c2798ced194280384e2629805fc5cfee16e6c6d6f29"
+      "personal": false,
+      "bytes": 11269,
+      "sha256": "c502a1f4b7df24e3538ee0901593b9b16d132e7a8063398c91efab47822434ad"
     },
     {
       "path": "navigation/landmark_identification.md",
@@ -1353,8 +1469,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 11075,
-      "sha256": "1d7aa2508954a0ac7d895c0659435eaaf8cad389918da3fbcde2831f525de04a"
+      "personal": false,
+      "bytes": 11091,
+      "sha256": "c8a5c37045894a11f52075aca21e44ab9de7d87272b5aa03e3cecc6fa5c5de04"
     },
     {
       "path": "navigation/map_reading.md",
@@ -1365,8 +1482,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 2317,
-      "sha256": "71ec5551aebfcc0e5b3d2ebb5c3ea96f25b7f21dae48c532039ca96e1aa49485"
+      "personal": false,
+      "bytes": 2333,
+      "sha256": "bbdd150b38d3947111a48262a3efab5b806db07383f7ab448e9f9e941eb5dc3d"
     },
     {
       "path": "navigation/natural_navigation.md",
@@ -1377,8 +1495,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 6060,
-      "sha256": "bfd709c5fa4d901b6447ba6c687c3bb96bd166178563a1d57a83cb4aa3acd9e6"
+      "personal": false,
+      "bytes": 6076,
+      "sha256": "a4d36cf6404ed03236da8a4f79d40a2c37602cd26f7267b4d62e9cb7e17240a8"
     },
     {
       "path": "navigation/ocean_current_navigation.md",
@@ -1389,8 +1508,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 11657,
-      "sha256": "3c9cba07bb515b6620dfb141b49c60cce64d626070923db79b1242d587de27ba"
+      "personal": false,
+      "bytes": 11673,
+      "sha256": "0f84e97b908ca311407364cee4f65c599e3e11550c54858b83892ebbd2126223"
     },
     {
       "path": "navigation/rescue_signals.md",
@@ -1401,8 +1521,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 4538,
-      "sha256": "5e19a32584bcc2e5c556d89794369da47a7cb53aa62e07bf941f22f140719418"
+      "personal": false,
+      "bytes": 4554,
+      "sha256": "cc1c84e2d327ddab9b6a62a2edc3359752333a26dfd8768df913a8aebefc9b74"
     },
     {
       "path": "navigation/route_planning.md",
@@ -1413,8 +1534,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 3902,
-      "sha256": "a41d6ebb28102d9e3483a26d7f5b771b42f01433dfcd272b54a8ef1a48fb859f"
+      "personal": false,
+      "bytes": 3918,
+      "sha256": "0db3aee74cf60940f27038bb3828da1a21847db92660c9c49dd017824b28b9cc"
     },
     {
       "path": "navigation/shadow_stick_method.md",
@@ -1425,8 +1547,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 10202,
-      "sha256": "723afab47d02e55311f80f5345801120908d20a32248beba85e2928f5cf0f2fc"
+      "personal": false,
+      "bytes": 10218,
+      "sha256": "b8945805596bffc2716675972e9e1f378cdbe99e5136f300d52926e0f3f4a8fd"
     },
     {
       "path": "navigation/signaling_techniques.md",
@@ -1437,8 +1560,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 14573,
-      "sha256": "5170cf389b715bfdcf85ffa5be559c0c54d285d09b0f7783eaf7aa6c7a5ed648"
+      "personal": false,
+      "bytes": 14589,
+      "sha256": "aa7e9505c6f66ea0d34ac64737092cdda4754d77267d09fdf7ae70243dc3b9fa"
     },
     {
       "path": "navigation/sos_procedures.md",
@@ -1449,8 +1573,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 2810,
-      "sha256": "d6e58d38788fd4247ea1fab70b5668cea65142b8f71d8c6c00a33e6b30f04acd"
+      "personal": false,
+      "bytes": 2826,
+      "sha256": "95e43e3cbcbbc25d8222f4b2d095097dcb0ed91cfb73ec6d7410aa609a2ff3b8"
     },
     {
       "path": "navigation/star_navigation.md",
@@ -1461,8 +1586,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 5729,
-      "sha256": "645ccbbb5f8825bf62ada40a1476c410cc587ace19ef40d70bc392761885cdc3"
+      "personal": false,
+      "bytes": 5745,
+      "sha256": "c2314360093b236aa0038f0a4b87f840bf4a9bdaf45b562bdf007cc6620c5e60"
     },
     {
       "path": "navigation/sun_navigation.md",
@@ -1473,8 +1599,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 3735,
-      "sha256": "4deafe1f95063a634dd2b6bd8d5ccda3dc691ed1b9b70f562f74cee441ca67e9"
+      "personal": false,
+      "bytes": 3751,
+      "sha256": "308bdfa851f5078a44543f3d7dfe83c52bfcb73423d04004af3d4a94e279b13c"
     },
     {
       "path": "navigation/terrain_features.md",
@@ -1485,8 +1612,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 4549,
-      "sha256": "2cb1cad3f0cdbeda6143a0eb1b9b595ceb7f812f8ffc08c81e7091f34fff70d3"
+      "personal": false,
+      "bytes": 4565,
+      "sha256": "225ae1fc392a662af46ddc73a3a2dea2821b7b9ee0be28001dcdb6de2feb26b0"
     },
     {
       "path": "navigation/topographic_map_interpretation.md",
@@ -1497,8 +1625,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 13026,
-      "sha256": "c8932da1a0be025964ec6d0be3b56cfa5ef97e79ad328e94d1acb8a09259f8e3"
+      "personal": false,
+      "bytes": 13042,
+      "sha256": "d191abaeb27857242ba8be2ea41e73956dd62acc4560ac35c51765c47b5d4738"
     },
     {
       "path": "navigation/trail_marking_systems.md",
@@ -1509,8 +1638,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 11185,
-      "sha256": "bea099faa8eaac4075ed93f79218c1361f0529db0ac14f46721c283bac920835"
+      "personal": false,
+      "bytes": 11201,
+      "sha256": "5177c478e025337a72495257f3ad88be10e404fa6802d0e5da5de19a79a1f77b"
     },
     {
       "path": "navigation/watch_navigation_technique.md",
@@ -1521,8 +1651,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 9993,
-      "sha256": "cd395d78a6d85dcb4d73858f974901e4ceb70416ae9804a5b01c6a26f1a4c254"
+      "personal": false,
+      "bytes": 10009,
+      "sha256": "cc17cfd5506b6a7918e532b7fc3373427f6c228e9648452263722f556c887aba"
     },
     {
       "path": "navigation/weather_pattern_navigation.md",
@@ -1533,16 +1664,9 @@
         "knowledge",
         "navigation"
       ],
-      "bytes": 10730,
-      "sha256": "d3c1fe7e923f78b6cecb4b5085da803d603eb48d97da609f6a8667a19c97e23c"
-    },
-    {
-      "path": "processed/overview.md",
-      "uid": "",
-      "title": "",
-      "tags": [],
-      "bytes": 130,
-      "sha256": "5904b3c2f2b1a7c4eb37b7cd59f58c6dddff2e3eca8fd9f9be3cb6d16e86df43"
+      "personal": false,
+      "bytes": 10746,
+      "sha256": "94d76a1b3f0a16bd81a7ae8a717efc62acdf92315ceb21287e836ec79e2d1d9c"
     },
     {
       "path": "reference/README.md",
@@ -1553,8 +1677,9 @@
         "knowledge",
         "reference"
       ],
-      "bytes": 1178,
-      "sha256": "94e3d064abbfea1f9d889e9223004cf179abdcf5388117ebe6c0d94cc0bc538d"
+      "personal": false,
+      "bytes": 1194,
+      "sha256": "144f11c7f7267f7ef5b0d6dbdc699eac8e88d709397c737f8c92f64ab732a862"
     },
     {
       "path": "reference/astrogeography.md",
@@ -1568,8 +1693,9 @@
         "cartography",
         "geography"
       ],
-      "bytes": 13492,
-      "sha256": "f3ec5728202d5338ff1f76cabcd5efa0c832958d08b8c42fe76aae887bcc5e10"
+      "personal": false,
+      "bytes": 13508,
+      "sha256": "9f38505b934c99f8cace26864809c212029126e40c996f031f088951aa0e9d6f"
     },
     {
       "path": "reference/astronomy-mapping-system-index.md",
@@ -1582,8 +1708,9 @@
         "astronomy",
         "cartography"
       ],
-      "bytes": 14748,
-      "sha256": "8a6ae261d6da5b78996cde81a4e3c343626249011ec3d5313cca1ea2667885d3"
+      "personal": false,
+      "bytes": 14764,
+      "sha256": "95c1eb476f6e371e6b0610101e49632a7554c03de598f128795642de50b58c2e"
     },
     {
       "path": "reference/celestial-coordinate-systems.md",
@@ -1596,8 +1723,9 @@
         "astronomy",
         "cartography"
       ],
-      "bytes": 12383,
-      "sha256": "7fb53c5eca12a924c16443db5b426623f690226d5bbc7dd438c4b2ae23476eb4"
+      "personal": false,
+      "bytes": 12399,
+      "sha256": "f4bda88fde55d0d2f40da2b43b35e48c3fa754173df7a40b4be2b5fea91c915c"
     },
     {
       "path": "reference/celestial-mechanics.md",
@@ -1608,8 +1736,9 @@
         "knowledge",
         "reference"
       ],
-      "bytes": 4156,
-      "sha256": "0fc423507245c3edd9f9e41c33afec6d2737bb731a507db5923a83a4f8bbc4a7"
+      "personal": false,
+      "bytes": 4172,
+      "sha256": "3bd3159d1ecd59eab728c7ef81a2cc9347c95260d5c211d239bad25d96503513"
     },
     {
       "path": "reference/celestial-objects.md",
@@ -1621,8 +1750,9 @@
         "reference",
         "astronomy"
       ],
-      "bytes": 8425,
-      "sha256": "5e269354e1c7c1e218b2dd30a0f45798ed3c1e38038192df14e17fbcba67405f"
+      "personal": false,
+      "bytes": 8441,
+      "sha256": "f1c57e8669c7f3978c5d22e294efc78ac2138feb530222c816de4ad458b2302d"
     },
     {
       "path": "reference/chinese-astrology.md",
@@ -1633,8 +1763,9 @@
         "knowledge",
         "reference"
       ],
-      "bytes": 5679,
-      "sha256": "513d2ee2ee80e42a44b6c448e594f45420596566eb2c01e704d5cc2b087bb76a"
+      "personal": false,
+      "bytes": 5695,
+      "sha256": "478c9c87f0d987ce4a37f7459864fecf185444bd3fcbf2cf6a325a4aa14d7d47"
     },
     {
       "path": "reference/edible-plants-australia.md",
@@ -1645,8 +1776,9 @@
         "knowledge",
         "reference"
       ],
-      "bytes": 11124,
-      "sha256": "ac50f23b97b2a2f420777098d15fd73051ec50605d18add31bf47ba60655f2b7"
+      "personal": false,
+      "bytes": 11140,
+      "sha256": "dffb0f2f714e3ff7159a138934c3c1780c25cac5d50bed8ae3fbbfd578a058df"
     },
     {
       "path": "reference/essential-knots.md",
@@ -1657,8 +1789,9 @@
         "knowledge",
         "reference"
       ],
-      "bytes": 19241,
-      "sha256": "a5cabe597191d07c89db00bdf873eb75a64d0b87b2d0c44e8a05f5fc5ec9b340"
+      "personal": false,
+      "bytes": 19257,
+      "sha256": "b6f9aefb8f36b8826d3fcf6412ef666b824b5409e10aa2f92dfcc6ed7ce5fefb"
     },
     {
       "path": "reference/fire-starting-methods-comparison.md",
@@ -1669,8 +1802,9 @@
         "knowledge",
         "reference"
       ],
-      "bytes": 16944,
-      "sha256": "3e3de23d30d8abc10e3ec6734918e33f563f08ff175bb87256a48c1880306d81"
+      "personal": false,
+      "bytes": 16960,
+      "sha256": "cc1045b995bc8be3d6b1d1196c7fbd940c815b88ee5c831390a6aec2e61107e3"
     },
     {
       "path": "reference/first-aid-quick-reference.md",
@@ -1681,8 +1815,9 @@
         "knowledge",
         "reference"
       ],
-      "bytes": 15285,
-      "sha256": "f027de7076739ee1a01e5c10d37b145b8d51770b601ff3d237079516cfecf636"
+      "personal": false,
+      "bytes": 15301,
+      "sha256": "31c439a4e4089a1c85a73d30aefd9c483e0a8e88a968cae521b7a29ff045912a"
     },
     {
       "path": "reference/form-example.md",
@@ -1693,8 +1828,9 @@
         "knowledge",
         "reference"
       ],
-      "bytes": 2037,
-      "sha256": "0b1aa710ce1ffb0cc81c058d830d94897d8a91b439b5bd4aa74cdd91c9ff6d99"
+      "personal": false,
+      "bytes": 2053,
+      "sha256": "31fb264397893733cdfd4f97cc494f139c2858eadae39c40556dcae7498da12f"
     },
     {
       "path": "reference/knots-quick-reference.md",
@@ -1705,8 +1841,9 @@
         "knowledge",
         "reference"
       ],
-      "bytes": 13984,
-      "sha256": "fa1db0b4110d42fc910dfa85ee00d038e271ca1b47d41229231dc4b9f6819fbf"
+      "personal": false,
+      "bytes": 14000,
+      "sha256": "2a57856462636d43250dc9bf5983f78947622df845a6a54dcf25fd6a7e75231b"
     },
     {
       "path": "reference/navigation-techniques-field-guide.md",
@@ -1717,8 +1854,9 @@
         "knowledge",
         "reference"
       ],
-      "bytes": 12368,
-      "sha256": "fadbadaa7323157ea933da2f931b7716c50c100b954ffdcbe2bd7e3a9095e826"
+      "personal": false,
+      "bytes": 12384,
+      "sha256": "90b50d13069cbdb2f593011a8eb7aed94f6282529bc4322c533f5b577ad2a704"
     },
     {
       "path": "reference/numerology-basics.md",
@@ -1729,8 +1867,9 @@
         "knowledge",
         "reference"
       ],
-      "bytes": 5917,
-      "sha256": "0a9b5730c29d3168d73716053e8f9df495f5f308c729e29c6e2118db6d9db729"
+      "personal": false,
+      "bytes": 5933,
+      "sha256": "c56bace35e737d3ee1ad8704151c26cd449d4888c1f2522e65de4c562f0bc831"
     },
     {
       "path": "reference/planetary-systems-galaxies.md",
@@ -1743,8 +1882,9 @@
         "astronomy",
         "cosmology"
       ],
-      "bytes": 12895,
-      "sha256": "48f062fdcaea057d9dfa4c9fba3ab66494571072eec12ce7c61eff101a634872"
+      "personal": false,
+      "bytes": 12911,
+      "sha256": "c7ac0bb2b0e2aefc3af1acdfd1fb367680c85e57699effe5dc5beafa26e5c385"
     },
     {
       "path": "reference/seasonal-calendar-australia.md",
@@ -1755,8 +1895,9 @@
         "knowledge",
         "reference"
       ],
-      "bytes": 21594,
-      "sha256": "95b23c1bdfb13e9544ffba351ca6920871dd57171a958e893f8c3852afbebeac"
+      "personal": false,
+      "bytes": 21610,
+      "sha256": "ba38d23fe62678c839b35be9fae3b6db418c1c7bdd77c5561b2866d752712313"
     },
     {
       "path": "reference/survival-priorities-chart.md",
@@ -1767,8 +1908,9 @@
         "knowledge",
         "reference"
       ],
-      "bytes": 11335,
-      "sha256": "f496864b7e905a6475515f845486e93ad2d0917b1424a7b5a15363956785e8a8"
+      "personal": false,
+      "bytes": 11351,
+      "sha256": "082a3552af20033355f195bcb11fa925938508135463ad2132321456a0f31591"
     },
     {
       "path": "reference/water-purification-methods-comparison.md",
@@ -1779,8 +1921,9 @@
         "knowledge",
         "reference"
       ],
-      "bytes": 19954,
-      "sha256": "9f45ce228a8d85ff4853f1bd963c146c8fbf44b97880eb0ea681128079f3b57d"
+      "personal": false,
+      "bytes": 19970,
+      "sha256": "9b59416e458bfd83782ca8bae8a95e961f20cc2ea920dc331a195579be43d317"
     },
     {
       "path": "reference/world-map-layers.md",
@@ -1792,8 +1935,9 @@
         "reference",
         "mapping"
       ],
-      "bytes": 7174,
-      "sha256": "88d86d857e6504f58ddb2d84c0c2ce3d42e1d39841b79ecab4a64fb672936e17"
+      "personal": false,
+      "bytes": 7190,
+      "sha256": "7d8c47cfc11d38484f0eb05cf417466fe3a3ae9acbf4845da69a34c6d4611275"
     },
     {
       "path": "research/core-scope.md",
@@ -1804,8 +1948,9 @@
         "research",
         "core-scope"
       ],
-      "bytes": 1145,
-      "sha256": "93d18e0fbca25097e51335115b7ea375266d16fb8ffad31d815698af76b0b728"
+      "personal": false,
+      "bytes": 1161,
+      "sha256": "258185e1fc903f3cd7e36a04ddab3967297ad9516e5c90bb7b8f61eb3b4b8c5a"
     },
     {
       "path": "research/enhancement-plan.md",
@@ -1816,8 +1961,9 @@
         "curation",
         "evidence"
       ],
-      "bytes": 3912,
-      "sha256": "a1ae138061c9fd23109a597ff2ab407237cb4dd9dd48dcabb99307c9acccd785"
+      "personal": false,
+      "bytes": 3928,
+      "sha256": "a2fde4123308342d5027530f5ba9c743060d3f6a58973e16d42d9332da915ac0"
     },
     {
       "path": "research/length-conversions.md",
@@ -1828,8 +1974,9 @@
         "research",
         "length-conversions"
       ],
-      "bytes": 1641,
-      "sha256": "074de13139969af90c0a8785bfb14fc167440deab5d3b59bc712ba5382557380"
+      "personal": false,
+      "bytes": 1657,
+      "sha256": "c230114cea004e9901bdfeced67e623ab1c53da92f69770d1fc9b48b62f3ffe4"
     },
     {
       "path": "research/navigation.md",
@@ -1840,8 +1987,9 @@
         "research",
         "navigation"
       ],
-      "bytes": 2496,
-      "sha256": "328a90d6bec39c0a7ad31b5aa24e0c9d9591247c4ea2e366604fe44e846711c3"
+      "personal": false,
+      "bytes": 2512,
+      "sha256": "68c3e172c1279da10d3bfd41604bd33f57cb2a3f6b6b382d4fa5bb627a2facc5"
     },
     {
       "path": "shelter/README.md",
@@ -1853,8 +2001,9 @@
         "shelter",
         "survival"
       ],
-      "bytes": 8839,
-      "sha256": "a4cfa3e6947e804ace8042741c43e72324cee21359e4a6d36c05af5e6e659716"
+      "personal": false,
+      "bytes": 8855,
+      "sha256": "ae7fb1a18c6ad65fed2d5cf97e8f2b333b5a1c19c0dffc5d2b29fbb6c2fc4375"
     },
     {
       "path": "shelter/a-frame_shelters.md",
@@ -1865,8 +2014,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 4932,
-      "sha256": "01b6cb2206529a8598dc05ed6c339d49520da3a560acc2b716d754f4e419884e"
+      "personal": false,
+      "bytes": 4948,
+      "sha256": "719f4930e460f8ba38ee197c067b108a7d513c48ff83b8ce96433d6831de4290"
     },
     {
       "path": "shelter/camouflage_techniques.md",
@@ -1877,8 +2027,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 2650,
-      "sha256": "4bb6fd5c693ae49b46c004d63cfb7f95cc9c7eab08e38a27ecfc156333312711"
+      "personal": false,
+      "bytes": 2666,
+      "sha256": "ec4f6c24397003d24ef8dd26bdedb7b14e044be42868ee4927a16a771bfcd988"
     },
     {
       "path": "shelter/debris_huts.md",
@@ -1889,8 +2040,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 5564,
-      "sha256": "1182359d92fe05b9dc4aad1e28eda9b938f21828c48b448954d8bb9c8b00c1d9"
+      "personal": false,
+      "bytes": 5580,
+      "sha256": "fb92a66fffb8f55e86f6dd6cde9e3bd963a2fd28e891e47dc3af8b8a6ef4836c"
     },
     {
       "path": "shelter/desert_shade_structures.md",
@@ -1901,8 +2053,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 3243,
-      "sha256": "b88c0b2412da57b1bba0b5c5a440b5c325f56a2b097a34802d9e930e3e43b413"
+      "personal": false,
+      "bytes": 3259,
+      "sha256": "a896cd4aa30b313805f8b683d553fc149e19d76fa81419f5a89b5d709c8c5739"
     },
     {
       "path": "shelter/elevated_platform_shelters.md",
@@ -1913,8 +2066,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 2603,
-      "sha256": "77e0fd2568f8bde236cb49b8c12d991faacc638bf6aaf82ef7261c559295b4eb"
+      "personal": false,
+      "bytes": 2619,
+      "sha256": "d4c8b723c0c5e092f413cbc124aff9acdffb7cf2b741ea0fe416cf291d6c2176"
     },
     {
       "path": "shelter/emergency_shelters.md",
@@ -1925,8 +2079,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 5442,
-      "sha256": "eeb95715e86796d23084fde9631ab90d9efba038c899a69bbeab5e498601a609"
+      "personal": false,
+      "bytes": 5458,
+      "sha256": "38f22ee453c3f3c5f14b3c39054dbcd0e85e94f4efb82b2ff15ad88a224f9b93"
     },
     {
       "path": "shelter/group_shelter_construction.md",
@@ -1937,8 +2092,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 12690,
-      "sha256": "31040391c36ce91924833b53425a0bb80502a3bd0bfa49d0987f85d826366db3"
+      "personal": false,
+      "bytes": 12706,
+      "sha256": "af9ef0592ab7dca64cf5fc66f0960a527794f89256eb75349615e2e9a1cf8c8b"
     },
     {
       "path": "shelter/insulation_techniques.md",
@@ -1949,8 +2105,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 9554,
-      "sha256": "e1484d2d1b0d1c9398120d9a3939639dfb34484f16a6591b9260cf1170c7cfd4"
+      "personal": false,
+      "bytes": 9570,
+      "sha256": "423c0cff31f7f37e6740c68c18b9e4b6eaf5ebca052ae7a2b80e9d6e4600765a"
     },
     {
       "path": "shelter/knot_tying.md",
@@ -1961,8 +2118,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 5736,
-      "sha256": "b851658bb2ca861f3f33d55220cdcf67e6bcbc7258668b1afb2ccf2d729ce395"
+      "personal": false,
+      "bytes": 5752,
+      "sha256": "e2731710aaab6b3313dfddeaae495837646e957dde1776dcec5dbbec4bea46c9"
     },
     {
       "path": "shelter/lashing_techniques.md",
@@ -1973,8 +2131,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 10147,
-      "sha256": "8e11d21fa593778921b1feba79851498c2aafdb54eb1073d41758f5ff11d3810"
+      "personal": false,
+      "bytes": 10163,
+      "sha256": "adffe0dbafaa7d7a7216ddaf6c7ab38e6e5f35743518002abc8d651c966c1a83"
     },
     {
       "path": "shelter/lean-to_construction.md",
@@ -1985,8 +2144,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 11801,
-      "sha256": "37decb25664d7aa51cc48721b95b833aa385d2e696729aa0469a991f516acfa6"
+      "personal": false,
+      "bytes": 11817,
+      "sha256": "e7d930e8c47e2b1811523f7bc7e12be2de1e54aac38284a2ae5dd35ae56b8731"
     },
     {
       "path": "shelter/natural_shelter_modifications.md",
@@ -1997,8 +2157,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 10744,
-      "sha256": "b12a5ede59ccba4073284bd01ba3d2f5bca661f05e0b061b023f09b291856870"
+      "personal": false,
+      "bytes": 10760,
+      "sha256": "1a35de1cb84f1a5df731461b36a8c8b1bc37653ec847a93bed2812b32d3cf4e1"
     },
     {
       "path": "shelter/shelter_drainage_systems.md",
@@ -2009,8 +2170,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 11847,
-      "sha256": "f8781cb7ca9643db2cbf3b3e9a243058b98af4df2c9500dbb7ed99aec0c052d5"
+      "personal": false,
+      "bytes": 11863,
+      "sha256": "5fa212a6c684ef0499d8c9b04061dcd1fb97b7992422b4ba017d9c0ef568d9cb"
     },
     {
       "path": "shelter/shelter_site_selection.md",
@@ -2021,8 +2183,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 6836,
-      "sha256": "6e1d74b82a3166ec62e57d61ae8f927db42cce0c1df36a69273255010b12c3ce"
+      "personal": false,
+      "bytes": 6852,
+      "sha256": "c4f65af76f79261786ef119b2947eb348e81e0adce85bfd45346bbe630ec5d3a"
     },
     {
       "path": "shelter/shelter_ventilation.md",
@@ -2033,8 +2196,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 4080,
-      "sha256": "97f40e6fea98205ef0c5a19d584fa320e340712ff08bac9325c997c6c576d222"
+      "personal": false,
+      "bytes": 4096,
+      "sha256": "f1eb180431e82f8950da4bdd8a0bef027280fd85b9d02348cfd94b8607f8a64d"
     },
     {
       "path": "shelter/snow_cave_construction.md",
@@ -2045,8 +2209,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 10728,
-      "sha256": "187a5d518cf615cb10cdc95420563ef980b9cad93734ad22ea378ac27757dd8c"
+      "personal": false,
+      "bytes": 10744,
+      "sha256": "4fec2c1d5ff7b57baf34544f6a698429e989a26bb546ec0f7b7e42cd15f39763"
     },
     {
       "path": "shelter/tarp_shelter_configurations.md",
@@ -2057,8 +2222,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 11273,
-      "sha256": "9f20fd053aa9ec8f084261913f4b9d7a64bfb75bee31d4d281f182ab9479f977"
+      "personal": false,
+      "bytes": 11289,
+      "sha256": "cd0d81912de515958e0fe6ec2a62189f21db538bb831610c5d1ed764b96b93eb"
     },
     {
       "path": "shelter/tropical_shelter_building.md",
@@ -2069,8 +2235,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 11163,
-      "sha256": "d6a65042206906d6e5e6817c4ea726570802935c821c74e5b6231549f564063b"
+      "personal": false,
+      "bytes": 11179,
+      "sha256": "e8b3230e162fb8435372f61357098611ea789b29f24f0cfb9fceda6365a6e7b5"
     },
     {
       "path": "shelter/underground_shelters.md",
@@ -2081,8 +2248,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 11225,
-      "sha256": "1d1ec6c39bf4fd6d609fb1b87d342d947b266bce789c86bd36bfa56f5a014954"
+      "personal": false,
+      "bytes": 11241,
+      "sha256": "0d4512e04abbb0c03eb89275380ed3a2dcde5b76f5f5beb548a8dc839a38bb87"
     },
     {
       "path": "shelter/weatherproofing.md",
@@ -2093,8 +2261,9 @@
         "knowledge",
         "shelter"
       ],
-      "bytes": 5081,
-      "sha256": "5083488692e5dc23475e3623f8929e2cb8d8afc0a04accc29acd083b0154b3d3"
+      "personal": false,
+      "bytes": 5097,
+      "sha256": "6144538446a8c8d86863c31238a512f83814bf0478eddd4771ebbd091ca33c74"
     },
     {
       "path": "skills/campfire-activities.md",
@@ -2105,8 +2274,9 @@
         "knowledge",
         "skills"
       ],
-      "bytes": 2418,
-      "sha256": "ffacd72c63e70227c84ec5dd17c15e0799c865d6b5371e9a4998e9cfe711fcb2"
+      "personal": false,
+      "bytes": 2434,
+      "sha256": "e892f13ade53bc6f82c7550f3d67a86620b7ce916d6c7ca4828121e781d757f3"
     },
     {
       "path": "skills/dice-games.md",
@@ -2117,8 +2287,9 @@
         "knowledge",
         "skills"
       ],
-      "bytes": 2799,
-      "sha256": "ef664de9a5a385e9c355af00b4146278c7eb515506fb4d2bdc5fdb6dae39ef17"
+      "personal": false,
+      "bytes": 2815,
+      "sha256": "e8e9d7e19f95923ea6c1453cedb48c4ea3713e351e81f571c927202cd7253f6d"
     },
     {
       "path": "skills/map-reading-basics.md",
@@ -2129,8 +2300,9 @@
         "knowledge",
         "skills"
       ],
-      "bytes": 1912,
-      "sha256": "c35883a531a47f3050e186835f051e0411d9494518832e59ed3c4e79c9307aa6"
+      "personal": false,
+      "bytes": 1928,
+      "sha256": "275d66995f4412de66730719685f010b53a38725aeb343430259b7f9c29bdbfd"
     },
     {
       "path": "skills/sewing-mending-basics.md",
@@ -2141,8 +2313,9 @@
         "knowledge",
         "skills"
       ],
-      "bytes": 14258,
-      "sha256": "efad5b7155eab693a8eb21dae51850041202240151ac6ddd23add93ee1947133"
+      "personal": false,
+      "bytes": 14274,
+      "sha256": "888bc21774b542aee1623c77ab93f54c65c6cfbd30b9d016a22e193718a439fd"
     },
     {
       "path": "skills/tool-skills-maintenance.md",
@@ -2153,8 +2326,9 @@
         "knowledge",
         "skills"
       ],
-      "bytes": 16826,
-      "sha256": "eba9ebe5b25e937b660f044407e50ea14fa541eecba99574e4fad2e5a1840b8b"
+      "personal": false,
+      "bytes": 16842,
+      "sha256": "20ff587478521cea33c93e20d87d70237d4e458e75d71b63ab52a03f6e7f4bce"
     },
     {
       "path": "standards/COMMUNICATIONS-LOOP-SPEC.md",
@@ -2165,8 +2339,9 @@
         "standard",
         "communications-loop-spec"
       ],
-      "bytes": 3567,
-      "sha256": "09997afd99664c54d50e3f3765d625edd807bfd66d2ace7a8892da5668ea1e80"
+      "personal": false,
+      "bytes": 3583,
+      "sha256": "15551b2aa27c99135df5800c10eb907b15e4da3e66c666223764cb8a013465f8"
     },
     {
       "path": "standards/CONTAINER-STANDARDS.md",
@@ -2177,8 +2352,9 @@
         "standard",
         "container-standards"
       ],
-      "bytes": 2511,
-      "sha256": "e79204a81642d340c033dd7f711887cd1a6f46e385017295b3f8c2ec250e02c8"
+      "personal": false,
+      "bytes": 2527,
+      "sha256": "caf49b21b4de7e5ac56733f71b1e8c27f91ccf5e0461909a80417a6e1841477f"
     },
     {
       "path": "standards/DEVICE-DISPLAY-STANDARDS.md",
@@ -2193,8 +2369,9 @@
         "prose",
         "sonic-screwdriver"
       ],
-      "bytes": 4771,
-      "sha256": "a69dc372262dcaff29f86100be214d324d8d475203d46c37c6ac32db7ecc4a03"
+      "personal": false,
+      "bytes": 4787,
+      "sha256": "a8e03b9973ec64ce0066b3f2e2df8fac2094483010a6f4b9f489011f48257831"
     },
     {
       "path": "standards/GRIDCORE-LATTICE-SPEC.md",
@@ -2205,8 +2382,9 @@
         "standard",
         "gridcore-lattice-spec"
       ],
-      "bytes": 6084,
-      "sha256": "a0ddb2a7728159cd19d802c9c5a9e83a84304b90e8177d4a6de04e5aaf9db419"
+      "personal": false,
+      "bytes": 6100,
+      "sha256": "54a66cdf5b1b210ced32bb9df5d2c309f018f91d4a7d710daa9e361511390e6c"
     },
     {
       "path": "standards/PROSE-STANDARDS.md",
@@ -2218,8 +2396,9 @@
         "typography",
         "usx"
       ],
-      "bytes": 2681,
-      "sha256": "028404cb19a445b2d8d2240322034abcebeb658656f8d24e6b8a29a442968cc5"
+      "personal": false,
+      "bytes": 2697,
+      "sha256": "0e19751212fa4e23c8b1e4a6ba9424954dbd2bd228fe8f669d63d526357bc76e"
     },
     {
       "path": "standards/USX-STYLE-SPEC.md",
@@ -2230,8 +2409,9 @@
         "standard",
         "usx-style-spec"
       ],
-      "bytes": 3436,
-      "sha256": "d68be9760cce7a9eaf4fe777ac63a43e0198a73d24c5742b64f91355a76d46da"
+      "personal": false,
+      "bytes": 3452,
+      "sha256": "fed25a8e4c4ea21cdee5b92a881f9081bf6cf20ef074bd109c25f8406cfff262"
     },
     {
       "path": "survival/INDEX.md",
@@ -2242,8 +2422,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 7698,
-      "sha256": "de9561d638b01900ea8c7cd3fc59aa11315fdbdba1913d09cac70ef767ae29b6"
+      "personal": false,
+      "bytes": 7714,
+      "sha256": "820bcc4ef21b7ef283470c799e08b8cc49f68a331cbe5fcf26318df71e096f93"
     },
     {
       "path": "survival/README.md",
@@ -2254,8 +2435,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 3302,
-      "sha256": "d3c8fc853f885e2014cc823e681c6756e68bd28a7ef6e78eb50b3a2c4537e6bf"
+      "personal": false,
+      "bytes": 3318,
+      "sha256": "7535e04a849bca8474943ee6787a0691cdf228a6638f4008cd926343e5dc2cf1"
     },
     {
       "path": "survival/boiling-purification.md",
@@ -2266,8 +2448,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 7122,
-      "sha256": "625656298cd2ff60dd6ea68d24ce384958878b04cb83b981af6907310c96e8ef"
+      "personal": false,
+      "bytes": 7138,
+      "sha256": "302924af46a57fc37f3661f815900d3229aec678b9312185d07b1e4514ea60ce"
     },
     {
       "path": "survival/bush-navigation.md",
@@ -2278,8 +2461,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 21611,
-      "sha256": "115cda11089b524de15986bf725c8208abdaa1f9f55dd2edbc8f39bb50e94e42"
+      "personal": false,
+      "bytes": 21627,
+      "sha256": "d67ae0af2605beb1d0e588cc12c9472eb0d4b07c5a83a62c52cc357cfef7eb20"
     },
     {
       "path": "survival/bush-tucker-foraging.md",
@@ -2290,8 +2474,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 21828,
-      "sha256": "f8f9a4c3a30698bbc95df718d5ecd184fd7bb1cbf304785c697be89861ee98a4"
+      "personal": false,
+      "bytes": 21844,
+      "sha256": "753d2d0df8ba8e2854b23e641814647e1ac299875a8c67af60f92903538efc45"
     },
     {
       "path": "survival/bushfire-survival.md",
@@ -2302,8 +2487,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 25320,
-      "sha256": "cef7a25ad679f03cf66b3c87e4822e30a4fe3024d8009b409397748b0d6482d7"
+      "personal": false,
+      "bytes": 25336,
+      "sha256": "814bf43ae462a8dc635275dfbaee7518fb4b123a82e46e714420a6df66c61cff"
     },
     {
       "path": "survival/chemical-purification.md",
@@ -2314,8 +2500,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 9159,
-      "sha256": "b04df518f8c4cb2594592ceb27926899b571b845d587599fe627a95b7e4984f4"
+      "personal": false,
+      "bytes": 9175,
+      "sha256": "e4bdc0b6dec15cfa73134295613e92ef5a4a7e25a0bff09597490d7e43c172c0"
     },
     {
       "path": "survival/composting-basics.md",
@@ -2326,8 +2513,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 12604,
-      "sha256": "cf19337565180fcfdd43d604f848f5464178b1b116b2385c47d175a60fb3af63"
+      "personal": false,
+      "bytes": 12620,
+      "sha256": "69faa1bdbdf99f2a9843af877fc3a93c5bbc7013050b655c611dc34b49f3e14b"
     },
     {
       "path": "survival/drying-dehydration.md",
@@ -2338,8 +2526,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 13458,
-      "sha256": "7efbbca4c34d78cbc1505807e1d68e61b1cdb4f915031c9d1a7544624036002d"
+      "personal": false,
+      "bytes": 13474,
+      "sha256": "63ef54bc1d865de24223d24fb6c0414aa5cfa81d946af8ee4711aea45d61982a"
     },
     {
       "path": "survival/emergency-debris-hut.md",
@@ -2350,8 +2539,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 4968,
-      "sha256": "b09431ba704e0bc24359478287fe6f047353f831ecade4ab085602b5d3217795"
+      "personal": false,
+      "bytes": 4984,
+      "sha256": "1dbf54686e81a53a1fbac139247f26133c7575674d9630eecdf7573743434125"
     },
     {
       "path": "survival/essential-knots.md",
@@ -2362,8 +2552,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 11157,
-      "sha256": "68684a8cb6ad7406df7537f62e51313abebca587d4b67bdbb86f30d482146e2c"
+      "personal": false,
+      "bytes": 11173,
+      "sha256": "ea0ba0b2adee47581bc044cc1e2068b6d65df7b6f0a0706bf1857dd4233d7157"
     },
     {
       "path": "survival/fire-building-basics.md",
@@ -2374,8 +2565,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 11154,
-      "sha256": "9b592d356af1cce88f4db81de97881572593ea1025b8b567737cd8c234fd1d89"
+      "personal": false,
+      "bytes": 11170,
+      "sha256": "bdf19ea92d8d5773b0e13f38f9e3618fb382ed73fdb894d86bf9c1ab55f2f9e0"
     },
     {
       "path": "survival/knife-sharpening.md",
@@ -2386,8 +2578,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 11523,
-      "sha256": "7e1fa4f8b1b340b51cdd83b387c26d29705584cf2cc0edd5ac5aa1927ac3565a"
+      "personal": false,
+      "bytes": 11539,
+      "sha256": "940bf788537e1770f2d74027d503610ad936b52667e75dda425f44908cf79fa0"
     },
     {
       "path": "survival/knot-tying.md",
@@ -2398,8 +2591,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 18182,
-      "sha256": "8ed09e54f6c959e47f1a791614b0bc9f55726af9a34ba065873e399fc5e878c6"
+      "personal": false,
+      "bytes": 18198,
+      "sha256": "a60b3ac5d630693ecf3954acab9b5366b5c8dd469fc6a7ee255526c6129866ac"
     },
     {
       "path": "survival/lean-to-shelter.md",
@@ -2410,8 +2604,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 6271,
-      "sha256": "968342e4954d5024d15462b9802b4e402a62cdb6123c5465ff035a0a89809154"
+      "personal": false,
+      "bytes": 6287,
+      "sha256": "e33a835a4e285c27313c0e9b477a57f3d87cc4afb4609f941c8060f80dab08fa"
     },
     {
       "path": "survival/map-compass-basics.md",
@@ -2422,8 +2617,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 12674,
-      "sha256": "009aa1a804cebaf9dc870c7155a8a254360864fdfe5e8a1cfb1c980a6f9074df"
+      "personal": false,
+      "bytes": 12690,
+      "sha256": "9459129a9c124e4bc02420b78b912ee5ed2fcf1fcecaa84916ff6cd1e66a07cf"
     },
     {
       "path": "survival/rainwater-harvesting.md",
@@ -2434,8 +2630,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 12776,
-      "sha256": "8a8393cf6b2605f5bd321654afa81afb137c46987f8999f1537540c8e197ae31"
+      "personal": false,
+      "bytes": 12792,
+      "sha256": "614f1b46ec6d228262e93454208d0bb5f801a223a5a01f4e5513c7e312f2f26c"
     },
     {
       "path": "survival/shelter-construction.md",
@@ -2446,8 +2643,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 19445,
-      "sha256": "fd589869ea3d454e735cd94b96207ada04dc4a5f170d554205616732b4b718ed"
+      "personal": false,
+      "bytes": 19461,
+      "sha256": "abf20ed7a624718ea7699b458368f289216aca3c351dfd038c96c38e6e6d5969"
     },
     {
       "path": "survival/situational-awareness.md",
@@ -2458,8 +2656,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 14298,
-      "sha256": "35f524d8e102cf8f41bf7fa731aff02e8fee33c6b5aaf36f683c118f4a4ed721"
+      "personal": false,
+      "bytes": 14314,
+      "sha256": "f6cce973f125a321506eb30f7c66c431f887f7c73dc7799abeb74825759ed3d6"
     },
     {
       "path": "survival/snakebite-treatment.md",
@@ -2470,8 +2669,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 27044,
-      "sha256": "f14bf0b9151d620a382c0edc406da0ac4a20aa6399470f247d69c3fa894aa062"
+      "personal": false,
+      "bytes": 27060,
+      "sha256": "7fb98da7a93170a4e9e3c0da3e57ecc047b2910ca4d3c06f47974a264ac9ddf5"
     },
     {
       "path": "survival/snow-shelters.md",
@@ -2482,8 +2682,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 12108,
-      "sha256": "e9c59b590cdae35b2fff6a5a3c51609a49ce5244723e35e4ab40a0ae3a29ab17"
+      "personal": false,
+      "bytes": 12124,
+      "sha256": "7d7a8cd1ebf1439c50b741519d5eb3ea0fabc0edde23778be14af2e007c75ab8"
     },
     {
       "path": "survival/solar-power-basics.md",
@@ -2494,8 +2695,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 14303,
-      "sha256": "a2b93fe840c75761af967a57a12d329e844781e652313149d7c70942be609a64"
+      "personal": false,
+      "bytes": 14319,
+      "sha256": "4d15c6e426ab05758c0bb22c62ec3b5a40916d6ee94fdd77a9ab4e108ca5f14e"
     },
     {
       "path": "survival/tarp-shelter-configurations.md",
@@ -2506,8 +2708,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 11394,
-      "sha256": "fb8d4b4b3d2454abc85598f474bd42437081207c35005771f381cf9a83ac1503"
+      "personal": false,
+      "bytes": 11410,
+      "sha256": "d5d6069c523a09516cf0d53f334286c1e27500ecb24f2545a4bd3b013cb1af8b"
     },
     {
       "path": "survival/water-purification-methods.md",
@@ -2518,8 +2721,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 27019,
-      "sha256": "2c3a9513c3458201553ac0af5bf3cb35c66c7e33622b2732fb1cfe40ce74c392"
+      "personal": false,
+      "bytes": 27035,
+      "sha256": "d3222fdaa58bbab58d2ac3acf085134f3547c16a9c59a77392745b5640b6bad6"
     },
     {
       "path": "survival/water-sources-wilderness.md",
@@ -2530,8 +2734,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 28005,
-      "sha256": "d02de3576be88d58901abcefa2d22b0ecdde85b9cebec7d1e3dac39c2fe41879"
+      "personal": false,
+      "bytes": 28021,
+      "sha256": "76786d315431b7727d17655678bf3061502e0c4b3363359dfcd90c7cb08a1e6f"
     },
     {
       "path": "survival/wild-edible-basics.md",
@@ -2542,8 +2747,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 12169,
-      "sha256": "090c440eee88f708f56040da72fd0ace2975f2ee6f6cf9d5861e3630a01fd92c"
+      "personal": false,
+      "bytes": 12185,
+      "sha256": "675936cda7350f2799d7f6f383a47b146355c6ae2a50aa81e5165cd89b1bdffe"
     },
     {
       "path": "survival/wound-care-bleeding.md",
@@ -2554,8 +2760,9 @@
         "knowledge",
         "survival"
       ],
-      "bytes": 11566,
-      "sha256": "8d1658f212787167c71efb85e50281da500b3cd39a12f7e246adbaddc3144d4c"
+      "personal": false,
+      "bytes": 11582,
+      "sha256": "164ccf2491de380ddbf8c8a3b3c7906d943c13f7650120e6887c170480aeaf72"
     },
     {
       "path": "tech/README.md",
@@ -2566,8 +2773,9 @@
         "knowledge",
         "tech"
       ],
-      "bytes": 8103,
-      "sha256": "15f60a8e8fd17142179954eba4c394f13ddb4caa25eabec6a170255705ba8d53"
+      "personal": false,
+      "bytes": 8119,
+      "sha256": "9cc6459d5302cbde545e6f2a8cf0b72d5c6331a8f7d55531de7e5d105b7c8a47"
     },
     {
       "path": "tech/control-flow.md",
@@ -2578,8 +2786,9 @@
         "knowledge",
         "tech"
       ],
-      "bytes": 15329,
-      "sha256": "fa3613a51a782920e8c2fd093ca359a24479c420cf5d31e40a48e611f9ea12ef"
+      "personal": false,
+      "bytes": 15345,
+      "sha256": "35ab3e9848466d838749660cf2a2ea4e20d96e7ff180d6e71a03e8cfadd98ef2"
     },
     {
       "path": "tech/daily-automation.md",
@@ -2590,8 +2799,9 @@
         "knowledge",
         "tech"
       ],
-      "bytes": 10798,
-      "sha256": "67a9247ac65bb6b7e2fb6fa8705e90a25ca756164cee2b9565f526d18979073c"
+      "personal": false,
+      "bytes": 10814,
+      "sha256": "d6abdd0330bd81bc26bcf09c4c35c4b52a41ae8dfe5b86800dc01e4afe1d39b0"
     },
     {
       "path": "tech/devices/README.md",
@@ -2602,8 +2812,9 @@
         "knowledge",
         "tech"
       ],
-      "bytes": 5720,
-      "sha256": "e39e630ee484109393670a25024e9560b406497ea24cbf1927bffb9153e1b504"
+      "personal": false,
+      "bytes": 5736,
+      "sha256": "fdae6a6187f9b2181030da3e7bd210eb7441b6007a89b3082ba0f6b504f29acc"
     },
     {
       "path": "tech/devices/android-tablet.md",
@@ -2614,8 +2825,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 1772,
-      "sha256": "03be571c9e3cfdf40ed7eb94512090564a26eeb225dc70c3711875a2488cd59d"
+      "personal": false,
+      "bytes": 1788,
+      "sha256": "6413744798dc9dc4e6b4ec599fff5777e70cbfb407de142c819db30b83f148e8"
     },
     {
       "path": "tech/devices/dell-2020-pc.md",
@@ -2626,8 +2838,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 2100,
-      "sha256": "369bc0fbdee5af273c00d6ea3d681692dee6fb80d5e0a6c74661eff6c6c67a51"
+      "personal": false,
+      "bytes": 2116,
+      "sha256": "40c71beae1dcb85e69b2bf8dbebc94687693f2e29cd8b351c876b0e0a67ae853"
     },
     {
       "path": "tech/devices/device-capabilities.md",
@@ -2638,8 +2851,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 5099,
-      "sha256": "a9e78fd834b18a227073a588b33f8a67a8a2dc9a7aba0560185a223e2c0861b0"
+      "personal": false,
+      "bytes": 5115,
+      "sha256": "394365f3465f136433d83fde130882a2d2d6911dad603bfb2d5c17554218844f"
     },
     {
       "path": "tech/devices/esp32-c3-devkitm-1.md",
@@ -2650,8 +2864,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 2019,
-      "sha256": "e5913f5fe725ce4926f6ed7637c51ae558379fd30c5d303d0940bc0ff72adf5d"
+      "personal": false,
+      "bytes": 2035,
+      "sha256": "503848fe4721f0b39a573bc8852ce1ff0684716495df74fcc73c133a9a1c9170"
     },
     {
       "path": "tech/devices/esp32-devkitc-v4.md",
@@ -2662,8 +2877,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 2013,
-      "sha256": "11bf38f276c7773331d082fddc58260cf174dc43243c0c666035dec1671efce4"
+      "personal": false,
+      "bytes": 2029,
+      "sha256": "c63c8fb34ac961a78d5a301a1a3e82eb4043ccc8cffa7dded7426c57d7d1a646"
     },
     {
       "path": "tech/devices/esp32-s3-devkitc-1.md",
@@ -2674,8 +2890,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 2019,
-      "sha256": "7bdf2cdb994018c3aa43fd2aaf01c4ed94d9a22551748fa3296b5f1b97c4c633"
+      "personal": false,
+      "bytes": 2035,
+      "sha256": "3822427aff96518124c33e52f22ae521d7a0703cb98c01d9ca8bb02836019a5f"
     },
     {
       "path": "tech/devices/firmware.md",
@@ -2686,8 +2903,9 @@
         "knowledge",
         "tech"
       ],
-      "bytes": 7183,
-      "sha256": "805d6dc8712ed37241b79bd31937b4d08c52a2a09143831d68c3faf38cd659ed"
+      "personal": false,
+      "bytes": 7199,
+      "sha256": "ab253eba16cba504c277a47f495ca563bc023557bfbcf5a346dac2968b08b435"
     },
     {
       "path": "tech/devices/gl-inet-mt300n-v2.md",
@@ -2698,8 +2916,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 2023,
-      "sha256": "7aef390f98289dbebc63e03a34a29732318700005ff8a2d87e6f58d4fd792721"
+      "personal": false,
+      "bytes": 2039,
+      "sha256": "d9803f5f71b3ab782dcb5f9563f23c8448368c4c806afa8493e77cca28ed564b"
     },
     {
       "path": "tech/devices/heltec-wifi-lora-32-v2.md",
@@ -2710,8 +2929,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 2014,
-      "sha256": "2436fa1032216e7614a71b7c74fc287751582d1c1c3aa749cd5323f2097d5855"
+      "personal": false,
+      "bytes": 2030,
+      "sha256": "05d53718ca4c9d137b80f229a7d0f7cdf31d4c47d3dcd2fcc27397ae1c119555"
     },
     {
       "path": "tech/devices/imac-m2.md",
@@ -2722,8 +2942,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 2071,
-      "sha256": "c1865753f46d2431677bd884d47bde8bb9f9c3fef05eedc25fe9b96b4e598a18"
+      "personal": false,
+      "bytes": 2087,
+      "sha256": "4159eef9cb923a51bed1e87a65905c76550c34efb4fa7cda28a3c52aab1f511f"
     },
     {
       "path": "tech/devices/ipad-pro.md",
@@ -2734,8 +2955,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 1753,
-      "sha256": "47848ddfc8d242b5f27ca7fae14bd5049b65d73f14f76e456d629264663f36d1"
+      "personal": false,
+      "bytes": 1769,
+      "sha256": "64666692d46ea669fc06dcda69e5b3ef8aa1c70e340164bf4d1dc9a48821a7d5"
     },
     {
       "path": "tech/devices/ipad.md",
@@ -2746,8 +2968,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 1741,
-      "sha256": "8f2365b4e7c933ae43ab608e09ebdd7b188e367716a0d7346a340c3ded30bba7"
+      "personal": false,
+      "bytes": 1757,
+      "sha256": "4d08be8510bd770910c6afe17174e821182d481b849ee2d9ac2244c5d8cf759a"
     },
     {
       "path": "tech/devices/lilygo-ttgo-t-display.md",
@@ -2758,8 +2981,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 2011,
-      "sha256": "71ec47a46630846dfed42b5fcea23f7edd826ee1f7e940c4113adef3c3d4ba41"
+      "personal": false,
+      "bytes": 2027,
+      "sha256": "e9223a8adea973df3208ba0ffeb27da4b222e4f89a1e5735344211b2c3d1f081"
     },
     {
       "path": "tech/devices/linksys-wrt3200acm.md",
@@ -2770,8 +2994,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 2004,
-      "sha256": "79adb9341878406fb360de648dd24053f33254a5f986b334c95a3e3b50957cac"
+      "personal": false,
+      "bytes": 2020,
+      "sha256": "70b2893ed115168e1255409f7032b1f2f0194e22b76b84d2f476a2751aaa3a4b"
     },
     {
       "path": "tech/devices/m5stack-stick-c-plus.md",
@@ -2782,8 +3007,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 2007,
-      "sha256": "ae633378d687adaa227cba288c923921e0b16362bdb0600240e98662ca86d5f2"
+      "personal": false,
+      "bytes": 2023,
+      "sha256": "d1fa3f30083c9559acdf4d0a48a4a4ef732d48571b5b5e95d32073b16798a231"
     },
     {
       "path": "tech/devices/macbook-air.md",
@@ -2794,8 +3020,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 2240,
-      "sha256": "f907c25060952aa8027fad1001d30b07e962adf421fa813ba07ffb414c39919f"
+      "personal": false,
+      "bytes": 2256,
+      "sha256": "e1c9aefb2f3e1299ca1459d035d4afe8321e7f556cb42d5754bb991c8aabd7b3"
     },
     {
       "path": "tech/devices/meshcore.md",
@@ -2806,8 +3033,9 @@
         "knowledge",
         "tech"
       ],
-      "bytes": 7710,
-      "sha256": "9d3c118d1d86616c38e5e05209f5e38767f0c3b4b965e2fd9ae465c947b01891"
+      "personal": false,
+      "bytes": 7726,
+      "sha256": "5f17d9ca23843473dd08f548ca2caeaf757c12dffec8cb773f8cdd5cf10a5aac"
     },
     {
       "path": "tech/devices/netgear-r7800.md",
@@ -2818,8 +3046,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 2017,
-      "sha256": "9f607535a31c1b5c82ec03bf69e585200355b40435d83b7774d7f1d0399783ea"
+      "personal": false,
+      "bytes": 2033,
+      "sha256": "c5d1bd132bd3850ab1a845b89307c757b19838799c2f685dfeb16fdd1bed93da"
     },
     {
       "path": "tech/devices/screwdriver.md",
@@ -2830,8 +3059,9 @@
         "knowledge",
         "tech"
       ],
-      "bytes": 7380,
-      "sha256": "089f8d85d92f44c45f105a2f11ff68c5148afcab6db892c230dc3c065cea7cdf"
+      "personal": false,
+      "bytes": 7396,
+      "sha256": "fbe262845d37365b708cb6d0a655206549bd30a495f7eee6c9c5a37e5d88024f"
     },
     {
       "path": "tech/devices/sonic-platform.md",
@@ -2842,8 +3072,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 2053,
-      "sha256": "a770bb8ed2cae1af3518abbd0ea8f5ceb392c85105a97ff8b497e6455a40e2a1"
+      "personal": false,
+      "bytes": 2069,
+      "sha256": "0916e3bd0ce42395e86bfc8a5e42da31c995f513233562b64c116f604efb2747"
     },
     {
       "path": "tech/devices/tp-link-archer-c7.md",
@@ -2854,8 +3085,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 2015,
-      "sha256": "2678e0e7709baa06938411e342ec77529c3c6ac423092e7c62ab4f7ed1f5f94a"
+      "personal": false,
+      "bytes": 2031,
+      "sha256": "c7e27f5b4fe6a13f7ef44be7e5366bb253be2f5917dae95d7cedac256ff6c248"
     },
     {
       "path": "tech/devices/ubiquiti-edgerouter-x.md",
@@ -2866,8 +3098,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 2012,
-      "sha256": "ba0982c7a32beeffdaf898b17c35201a76455d0b1e31dd31499a9ab3de16ef72"
+      "personal": false,
+      "bytes": 2028,
+      "sha256": "91fee6012dc7adb1a5d8f26274186b631d0cfca5b84f95d256c4354f2e51d5b6"
     },
     {
       "path": "tech/devices/ucode-platform.md",
@@ -2878,8 +3111,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 2019,
-      "sha256": "c2e63c38d45e250dda59c8d42c9a0a5d3a6eeb497abb35c04e5728722dd796f9"
+      "personal": false,
+      "bytes": 2035,
+      "sha256": "8e2cf55aa57440d70b836f11738c05885b42efce2be8f044febb84d10414e56a"
     },
     {
       "path": "tech/devices/ucore-platform.md",
@@ -2890,8 +3124,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 1980,
-      "sha256": "3715a73a008ce11e96209ba3e4e2480c1ca0c295742f57aed239136bef926492"
+      "personal": false,
+      "bytes": 1996,
+      "sha256": "87a738525aba0adc2fdc4aabc2293e31cc7c3d24df2d57a97dd4c2aa7e8479aa"
     },
     {
       "path": "tech/devices/udos-platform.md",
@@ -2902,8 +3137,9 @@
         "devices",
         "generated"
       ],
-      "bytes": 1987,
-      "sha256": "3983c0d7f1e15eb970f18436b88702c790156ee4710df84c1d74170d5fe88799"
+      "personal": false,
+      "bytes": 2003,
+      "sha256": "9e3f0f79e39e1dad82a088d12ca3803f99e546cc522a7c33624c1e55a272ddfc"
     },
     {
       "path": "tech/pomodoro-guide.md",
@@ -2914,8 +3150,9 @@
         "knowledge",
         "tech"
       ],
-      "bytes": 10975,
-      "sha256": "161d4111fa041ab8c3675f558d5586a3800aa577c054307ebf613b392a578643"
+      "personal": false,
+      "bytes": 10991,
+      "sha256": "7823d57241907533ef2f74011f8f4880db4091196ab52fe3b2336645036412ac"
     },
     {
       "path": "tech/software-library.md",
@@ -2927,8 +3164,9 @@
         "library",
         "generated"
       ],
-      "bytes": 9089,
-      "sha256": "717b356c8099050c1c8db3acad35510faeb516ed4baf3b2e2a471ed85de80d9e"
+      "personal": false,
+      "bytes": 9105,
+      "sha256": "75ddf11ea865b210402bcd217d21168bd0520d8cf4c2b72460550f3184108e70"
     },
     {
       "path": "tech/ucode-mini-game.md",
@@ -2939,8 +3177,9 @@
         "knowledge",
         "tech"
       ],
-      "bytes": 2079,
-      "sha256": "ba4024ff4963b095a7526fc1b1827c9a1d212477b850886863106b17ab572515"
+      "personal": false,
+      "bytes": 2095,
+      "sha256": "2329b8e19d0afba6302975300391838756ff5df87ff38e019904e41ef5b7fec4"
     },
     {
       "path": "tech/variables.md",
@@ -2951,8 +3190,9 @@
         "knowledge",
         "tech"
       ],
-      "bytes": 7697,
-      "sha256": "ed06d45adfb8f1f6f7101376381b2f9e60c0635522a324aaf7247282aec34ad4"
+      "personal": false,
+      "bytes": 7713,
+      "sha256": "b1da09854931904960fc90e1dde60fe9d5315f7bdfa7c6a9d66d2cc3ed4530c8"
     },
     {
       "path": "water/README.md",
@@ -2964,8 +3204,9 @@
         "water",
         "survival"
       ],
-      "bytes": 5143,
-      "sha256": "29f86ab6a958ae217f5b7fefae51dc30110a93417902ffe9396c7a03d29ac932"
+      "personal": false,
+      "bytes": 5159,
+      "sha256": "a558a9d96762a84320d317186c5a5516581ec8da7e4476e86e98e4a4050d57f9"
     },
     {
       "path": "water/boiling-purification.md",
@@ -2976,8 +3217,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 8293,
-      "sha256": "3e6de65e5688120d5cc932e5c4ba11a41a3ae42b7c7dc292b0b99c7cabb7ee56"
+      "personal": false,
+      "bytes": 8309,
+      "sha256": "0c5f0bb4e4a314060b503a0b5b0b2be6fc0321f431aae3c0fec34c55819f38a1"
     },
     {
       "path": "water/chemical-purification.md",
@@ -2988,8 +3230,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 9265,
-      "sha256": "75014c02a9bc5f0e2d8e2286138aa33606fe9d9dc1825528be5507cd05adcd3e"
+      "personal": false,
+      "bytes": 9281,
+      "sha256": "5c2f612d275ba4035e53ca641690763757bb1dfae2acc795e3f9d3775f1cf200"
     },
     {
       "path": "water/coastal_water_desalination.md",
@@ -3000,8 +3243,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 10694,
-      "sha256": "b5fee3122491466bfebba1db7134dcdfe7fd5fefd8437fa30644fc5fe6080446"
+      "personal": false,
+      "bytes": 10710,
+      "sha256": "17afe51d434c00cb03a44d9d7cd5f828093717893ccf3ad5d22117adedec093b"
     },
     {
       "path": "water/desert_water_procurement.md",
@@ -3012,8 +3256,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 10282,
-      "sha256": "76cfe39206451966232cbdd4e68c17387399a956f64adf4a5192c103f3a068ec"
+      "personal": false,
+      "bytes": 10298,
+      "sha256": "dcbe3556939b2065ebbfeb215756ffafc35cc1e669077d690c2fda05b7725f28"
     },
     {
       "path": "water/emergency_water_sources.md",
@@ -3024,8 +3269,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 2379,
-      "sha256": "2653d49ccebf814738a4692cd560ba50eab09abfbdfa7af6088d7ff19e54c7d2"
+      "personal": false,
+      "bytes": 2395,
+      "sha256": "a4342ccdb95e314f0e7f19741d423fe0a9fb4556cc9062181875919e975e97b6"
     },
     {
       "path": "water/finding_water_sources.md",
@@ -3036,8 +3282,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 12296,
-      "sha256": "002338b77e68f149528dfb45d766874cfaa9d04d064d793d8941ac044787b87c"
+      "personal": false,
+      "bytes": 12312,
+      "sha256": "54e8e25e8f9eaf76a5434814e6d40cac5f97c21e37c1c803aa391783c233b523"
     },
     {
       "path": "water/ice_and_snow_water_extraction.md",
@@ -3048,8 +3295,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 10585,
-      "sha256": "e421a86e8a98a17101395b85f0946ff7d57c5d50915c9646a81da94b35a07d0b"
+      "personal": false,
+      "bytes": 10601,
+      "sha256": "a64e103e7cd63a1cfb5466068cf94c8a049e66c99f3f0894123016fcf08fa535"
     },
     {
       "path": "water/long-term_water_storage.md",
@@ -3060,8 +3308,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 13936,
-      "sha256": "0276eb96c28fc5344bcbb59b7a890200cf7a8b31ea0376578875462d5e1087d7"
+      "personal": false,
+      "bytes": 13952,
+      "sha256": "68838626f03be39903be0ac4ba2c31e7e4d36fa882be3d54ae0768a4b1399512"
     },
     {
       "path": "water/plant_water_sources.md",
@@ -3072,8 +3321,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 9711,
-      "sha256": "3c58965a9bb2b5f9797d28ecc1a68ff5ae75b4a32fd0540bd651bea820729b41"
+      "personal": false,
+      "bytes": 9727,
+      "sha256": "003bb29469c56cbdf7c9e817398027055ae3129d4baa4ef131979c0c29dd2ebf"
     },
     {
       "path": "water/rainwater-harvesting.md",
@@ -3084,8 +3334,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 14103,
-      "sha256": "633965265efe8dd7c43753e5dd0e60dbddb10393fc44b363b41f51cfdd079249"
+      "personal": false,
+      "bytes": 14119,
+      "sha256": "2da5ff08a2aeaba1487264787f86d164d6058cf5b89bb5277b5200aee7e42f8b"
     },
     {
       "path": "water/rainwater_collection.md",
@@ -3096,8 +3347,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 3531,
-      "sha256": "a32c2a6166d844c2548d00fd9fb9a8660d8cacdcd739cddbd5adeec87b4eee6f"
+      "personal": false,
+      "bytes": 3547,
+      "sha256": "fa5fb61d32f761e175d510f48731865061b55293e64009f45ebe7cac41092c05"
     },
     {
       "path": "water/solar_still_construction.md",
@@ -3108,8 +3360,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 5523,
-      "sha256": "d493bc2e05b4931d17ebdf80daf7310a8a6c837ed62f62dfdb19bff496719fbb"
+      "personal": false,
+      "bytes": 5539,
+      "sha256": "c479946cde926659784df0298a869361a87654e51b5426cea9ccfac584fa2e6f"
     },
     {
       "path": "water/spring_water_identification.md",
@@ -3120,8 +3373,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 11326,
-      "sha256": "d9cf5300d17b613d4279684a427f46532bb6717e1bfae0727af09b1bc9ee11c1"
+      "personal": false,
+      "bytes": 11342,
+      "sha256": "a912702ffadc93ab62173d48c92e3c61227cca1d155fa1bb13f154c1339c3f82"
     },
     {
       "path": "water/transpiration_bag_technique.md",
@@ -3132,8 +3386,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 11613,
-      "sha256": "073563ff0dc1792888c6f509ebc9a760f8dc662f144a5c063a92506feb652f9f"
+      "personal": false,
+      "bytes": 11629,
+      "sha256": "a1e124fa553517b8b5646c542e690495fb70169594ee8191913b738f7f99fb3b"
     },
     {
       "path": "water/underground_water_detection.md",
@@ -3144,8 +3399,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 12291,
-      "sha256": "c0af27756e672a4a5985c67ab85af9f6b7106eaf05f1192d7aa298ef8cfab21e"
+      "personal": false,
+      "bytes": 12307,
+      "sha256": "251f306a8c8848f0c77f08f55b849224037439a9dd568e123878b0d83310219d"
     },
     {
       "path": "water/water-purification-methods.md",
@@ -3156,8 +3412,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 27984,
-      "sha256": "3ea7c7536a978acdef784003249c87ebad771b0f99f73fbdf2db911deea2c210"
+      "personal": false,
+      "bytes": 28000,
+      "sha256": "67af8688bd1ba02549ed3d1eb06fd4a7f173a41b71e10e9bf1a6a675ec044740"
     },
     {
       "path": "water/water-sources.md",
@@ -3168,8 +3425,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 28776,
-      "sha256": "1bcce8d80139866c520b474c3a41022713ac55c0b79c637da2203dd1238f4cb9"
+      "personal": false,
+      "bytes": 28792,
+      "sha256": "e93a83c9bd84a875f98688d7f6f9e9d979daa3849b9499f3df8a3b3f6dc10e71"
     },
     {
       "path": "water/water_conservation.md",
@@ -3180,8 +3438,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 6580,
-      "sha256": "8d89cafa3df7dc61ef58a41cab30b195948e1df7d81847eb29440cefb4196124"
+      "personal": false,
+      "bytes": 6596,
+      "sha256": "829d134709a188e08f20e95faecc9926dda2cae10e5501190c8c61a82b3bb6b1"
     },
     {
       "path": "water/water_contamination_signs.md",
@@ -3192,8 +3451,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 10799,
-      "sha256": "ffa57e00c33cc0a4fb549b917c356bbf4f12b9adc49d9a9d770e0e12b53a8dea"
+      "personal": false,
+      "bytes": 10815,
+      "sha256": "f6e299e2f31683f0fb611bc051b29ebe2971332f377b6afab4b3adc10a4d1239"
     },
     {
       "path": "water/water_filtration_systems.md",
@@ -3204,8 +3464,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 5505,
-      "sha256": "4085121e0c7549f0cbc2343d4a53d70d1468ae038fac5ffed8083e765c10a02d"
+      "personal": false,
+      "bytes": 5521,
+      "sha256": "8dbcd2b9582b20fd18cf6cdc0c6f8b42a9271255701e132af6d4858e5c48bfbf"
     },
     {
       "path": "water/water_purification_methods.md",
@@ -3216,8 +3477,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 7635,
-      "sha256": "7e6dd4fa0e01294c1ff1e5753eb6f053aba4333c72100af62f5d3ca2259a40f5"
+      "personal": false,
+      "bytes": 7651,
+      "sha256": "7210e863cd6ba05ce171601841173f74d0f8b1c6dac7e4a8fb954e7a0c95bfa7"
     },
     {
       "path": "water/water_quality_testing.md",
@@ -3228,8 +3490,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 5025,
-      "sha256": "4fa4e127235b643c6a94721ed43b8e4a7f67f03445ae737293bcb44f34f74848"
+      "personal": false,
+      "bytes": 5041,
+      "sha256": "20d2738edabf4b979cb727ee4a7f59e39c59cc5684ec0abfba526a5559adcb53"
     },
     {
       "path": "water/water_rationing_strategies.md",
@@ -3240,8 +3503,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 12592,
-      "sha256": "3c7372a532a3028ce3c70dc6237f495c57d97b7a591dd755b23b6544e160d90b"
+      "personal": false,
+      "bytes": 12608,
+      "sha256": "cfe200e13a95c92b5c50fb321bab61f6ddaf352d29077dae486011e0a45c780a"
     },
     {
       "path": "water/water_storage_techniques.md",
@@ -3252,8 +3516,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 9732,
-      "sha256": "aa20708b8420ab3cc3a31b57ba865ed0c15b5e9b4796b12179583b88b45459a2"
+      "personal": false,
+      "bytes": 9748,
+      "sha256": "4800671438d386736355e386f6f8d9f21b9890e4b1ea7289e4b5073d3d876a8e"
     },
     {
       "path": "water/well_digging_basics.md",
@@ -3264,8 +3529,9 @@
         "knowledge",
         "water"
       ],
-      "bytes": 2846,
-      "sha256": "8e9eb1cd2f6fe14b6ba3ab1d8711f165cdbddcf309f04048265ab90a1cb646eb"
+      "personal": false,
+      "bytes": 2862,
+      "sha256": "4e3aaad2e7c88d8021c140c57125d60369c60d77be0e76771eb0fa3850304808"
     },
     {
       "path": "wellbeing/README.md",
@@ -3276,8 +3542,9 @@
         "knowledge",
         "wellbeing"
       ],
-      "bytes": 4312,
-      "sha256": "310c5203a092b59692587e41a92afdd1102cbc9737e7ddcb7af77069fb3343bb"
+      "personal": false,
+      "bytes": 4328,
+      "sha256": "47eb1ad85ed614e05488f9e8cfeddf1776df166064f1bf31fdb7123c0877689e"
     },
     {
       "path": "wellbeing/circadian-rhythms.md",
@@ -3288,8 +3555,9 @@
         "knowledge",
         "wellbeing"
       ],
-      "bytes": 5816,
-      "sha256": "29c18735be1b86ecf840f25b16fa45e7eb7ea384294a7809b43103d3c8e4b534"
+      "personal": false,
+      "bytes": 5832,
+      "sha256": "a498ab3e552d38e7a347c41303b33935fa9bd7a553cdbe96dceaeb98de604d60"
     },
     {
       "path": "wellbeing/mood-factors.md",
@@ -3300,8 +3568,9 @@
         "knowledge",
         "wellbeing"
       ],
-      "bytes": 5752,
-      "sha256": "e2bdfed97ad4cfcc357b75f20eb1a03b6a3aa7db3868f28c67629fc8ee19cbd7"
+      "personal": false,
+      "bytes": 5768,
+      "sha256": "aab94a8cb7ace3c3442de01f6c9363d5e1b2a56d943ae9f4b20a66cfe1d14d84"
     },
     {
       "path": "wellbeing/sleep-hygiene-optimization.md",
@@ -3312,8 +3581,9 @@
         "knowledge",
         "wellbeing"
       ],
-      "bytes": 22633,
-      "sha256": "3f7da48ad355d1db22479465ceb1afe21379c45268ee6ce289853e98513d1cfb"
+      "personal": false,
+      "bytes": 22649,
+      "sha256": "b18b57b5b2dc696f102bf6c8b3db1508086c3dc743048e1237684da9befc2c85"
     },
     {
       "path": "wellbeing/stress-management-resilience.md",
@@ -3324,8 +3594,9 @@
         "knowledge",
         "wellbeing"
       ],
-      "bytes": 22898,
-      "sha256": "805b86bbb0eb8e3cb9308687dcc46bd8ff8d1df21b2abf49a25e3b87bb23fc13"
+      "personal": false,
+      "bytes": 22914,
+      "sha256": "be745330dabad0bdda9011969bf02aa6df9c1f6ea2470c51a5a6bebe0924f1ff"
     }
   ]
 }

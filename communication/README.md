@@ -9,6 +9,7 @@ authoring-rules:
   - Knowledge guides use 'guide' tag
   - Communication methods organized by medium
   - File-based, offline-first
+personal: false
 ---
 
 # Communication & Signaling
