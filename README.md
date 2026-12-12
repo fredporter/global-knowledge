@@ -1,6 +1,7 @@
 ---
 title: Global Knowledge
 tags: [knowledge, readme]
+personal: false
 ---
 # Global Knowledge
 
@@ -18,4 +19,4 @@ This branch is a selective reconciliation proposal based on upstream, not a comp
 - [Seed research pilot](research/length-conversions.md)
 - [Navigation curation proposal](research/navigation.md)
 
-Retained VERSION is upstream prerelease metadata, not proof of a verified edition. Standards and datasets beyond this proposal require selective review before import. Runtime code, environments and services remain with product owners.
+Published documents must pass the privacy and feed gate in the [layering and contribution contract](KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md): every document declares `personal: false`, enforced by `python3 bin/check_privacy.py`. Retained VERSION is upstream prerelease metadata, not proof of a verified edition. Standards and datasets beyond this proposal require selective review before import. Runtime code, environments and services remain with product owners.
