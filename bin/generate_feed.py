@@ -83,9 +83,10 @@ def render() -> str:
         tags = [str(tag) for tag in meta.get("tags", [])]
         entries.append((relative.as_posix(), title, tags))
 
-    digest = hashlib.sha256(
-        "\n".join(path for path, _, _ in entries).encode()
-    ).hexdigest()
+    # The banner digest is the SHA-256 of the declared source file, matching
+    # the other generators (knowledge_lint verifies exactly this pairing).
+    source = ROOT / "_index.json"
+    digest = hashlib.sha256(source.read_bytes()).hexdigest() if source.is_file() else ""
     lines = [
         "---",
         "title: uCore Public Knowledge Feed",
