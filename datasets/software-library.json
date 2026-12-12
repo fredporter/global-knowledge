@@ -353,7 +353,7 @@
       "id": "omnimux-0.1.0-wheelhouse-py312-macos-arm64",
       "kind": "artifact",
       "title": "OmniMux 0.1.0",
-      "summary": "Local LLM routing gateway for uEngineering qualification. Licence NOASSERTION: the 0.1.0 wheel on PyPI carries no License field or classifiers and ships no LICENSE file, so no licence is asserted here (its README badge claims MIT, which is not a licence text); recorded as-is until the upstream publishes one.",
+      "summary": "Local LLM routing gateway for uEngineering qualification. Reason licence is NOASSERTION: the 0.1.0 wheel on PyPI carries no License field or classifiers and ships no LICENSE file, so no licence is asserted here (its README badge claims MIT, which is not a licence text); recorded as-is until the upstream publishes one.",
       "status": "in-depot",
       "version": "0.1.0",
       "licence": "NOASSERTION",

@@ -2566,8 +2566,8 @@
         "knowledge",
         "tech"
       ],
-      "bytes": 5632,
-      "sha256": "4837e53173ddd8bbdf502782748f2e69f535791f0b4e082979733e0c568f0b46"
+      "bytes": 8103,
+      "sha256": "15f60a8e8fd17142179954eba4c394f13ddb4caa25eabec6a170255705ba8d53"
     },
     {
       "path": "tech/control-flow.md",
@@ -2928,7 +2928,7 @@
         "generated"
       ],
       "bytes": 9089,
-      "sha256": "556babe49aac8b1aa5f7a7fe087ff26595e2be2fbca99167a37f1ff6ea75c8cd"
+      "sha256": "717b356c8099050c1c8db3acad35510faeb516ed4baf3b2e2a471ed85de80d9e"
     },
     {
       "path": "tech/ucode-mini-game.md",

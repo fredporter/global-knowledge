@@ -58,6 +58,43 @@ uCode equivalent.
 | [devices/](devices/) | Device library and generated procedures | `datasets/device-capabilities.json` |
 | [software-library.md](software-library.md) | Generated software catalogue | `datasets/software-library.json` |
 
+The generated library tables are the catalogue of record (`datasets/software-library.json` →
+[software-library.md](software-library.md)). The entries below are the curated, non-generated
+references that document the rest; managed-lane models/containers/toolchains and the four
+platforms are intentionally table-only (named, never bound — see
+`bin/check_software_library.py`).
+
+| Entry | What it is |
+| --- | --- |
+| `bbcbasic-sdl-linux` | BBC BASIC for SDL 2.0 `1.44a` (from the `bbcsdl` binary string in `bbclinux.zip`); offline-restorable artifact |
+| `bbcbasic-console-darwin-arm64-6c302988` | BBC BASIC Console Mode for darwin-arm64, pinned by git SHA |
+| `bedstead-3.261` | Bedstead teletext font 3.261 |
+| `cline-3.0.76` | Cline CLI 3.0.76 |
+| `cogsend-1.32.3` | CogSend 1.32.3 pack |
+| `cogsend-1.32.3-manifest` | CogSend 1.32.3 manifest |
+| `cogsend-1.32.3-manifest-sig` | CogSend 1.32.3 manifest signature |
+| `deepagents-0.7.44-wheelhouse-py312-macos-arm64` | LangChain Deep Agents 0.7.44 wheelhouse (py312, macos-arm64) |
+| `kanban-0.1.70` | Cline Kanban 0.1.70 |
+| `kanban-cline-npm-cache-macos-arm64` | Frozen Kanban + Cline npm cache (offline install) |
+| `knowledge-edition-1.1.0` | Knowledge Edition 1.1.0 |
+| `nanocoder` | NanoCoder 1.30.0 installer |
+| `nanocoder-npm-cache` | NanoCoder 1.30.0 npm cache |
+| `omnimux-0.1.0-wheelhouse-py312-macos-arm64` | OmniMux 0.1.0 wheelhouse (py312, macos-arm64); licence NOASSERTION with reason in the catalogue |
+| `pnpm-10.33.0` | pnpm 10.33.0 artifact (the `toolchains` lane rebuilds from this pin) |
+| `retro-fonts` | Retro font set (teletext, C64, ZX, VGA, emoji) |
+| `sonic-font-collection` | Sonic font collection (curated, with manifest) |
+| `ucode-dev-requirements` | uCode development requirements wheelhouse (py312, macos-arm64) |
+| `ucode-apple-panic` | Apple Panic (uCode library program) |
+| `ucode-basic-lab` | BBC BASIC Lab (uCode library program) |
+| `ucode-eamon` | Eamon (uCode library program) |
+| `ucode-elite` | Elite research capsule (uCode library program) |
+| `ucode-elite-basic-prototype` | Elite prototype in BBC BASIC (uCode library program) |
+| `ucode-knight-orc` | Knight Orc (uCode library program) |
+| `ucode-nethack-basic-prototype` | NetHack prototype in BBC BASIC (uCode library program) |
+| `ucode-nethack-upstream` | NetHack upstream (uCode library program) |
+| `ucode-repton` | Repton (uCode library program) |
+| `ucode-uconstruct` | uConstruct (uCode library program) |
+
 ## Rules for writing here
 
 - A device page is **generated** from the capability dataset. Edit the dataset, not the page.
