@@ -12,8 +12,8 @@ lessons) had never been published at all.
 
 Two rules make the split safe:
 
-* **Refuse rather than publish a half-state.** Dirty tree, lint errors, a stale index or a
-  stale generated document all stop the publish.
+* **Refuse rather than publish a half-state.** Dirty tree, lint errors, a stale index, a
+  stale generated document, or a privacy/feed gate failure all stop the publish.
 * **Ship the proof.** ``MANIFEST.sha256`` covers every file and ``PUBLISH.json`` names the
   source commit, so "which canon is the product serving?" has an answer, and ``--verify``
   can prove the tree on disk still matches what was published.
@@ -76,6 +76,8 @@ def preconditions(skip_checks: bool) -> list[str]:
         ("device docs", [sys.executable, str(ROOT / "bin" / "generate_device_docs.py"), "--check"]),
         ("software library", [sys.executable, str(ROOT / "bin" / "build_software_library.py"), "--check"]),
         ("library doc", [sys.executable, str(ROOT / "bin" / "generate_library_docs.py"), "--check"]),
+        ("privacy gate", [sys.executable, str(ROOT / "bin" / "check_privacy.py")]),
+        ("feed", [sys.executable, str(ROOT / "bin" / "generate_feed.py"), "--check"]),
     ]
     lint = Path("~/Code/uCore/scripts/knowledge_lint.py").expanduser()
     if lint.is_file():
