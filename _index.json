@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 275,
+  "total_entries": 274,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -293,19 +293,6 @@
       "personal": false,
       "bytes": 1331,
       "sha256": "f9253980a1c09963ed49412d9a85cdb209cd35c09a9b1c41196384e24f39ce19"
-    },
-    {
-      "path": "feed.md",
-      "uid": "",
-      "title": "uCore Public Knowledge Feed",
-      "tags": [
-        "knowledge",
-        "feed",
-        "generated"
-      ],
-      "personal": false,
-      "bytes": 25709,
-      "sha256": "f9dcdbe40ad2cbf42ed15b36e44b67c9a080386e61d7453c87b29496bf355cc8"
     },
     {
       "path": "fire/README.md",

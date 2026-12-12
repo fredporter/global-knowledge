@@ -75,6 +75,11 @@ def build() -> dict[str, object]:
         relative = path.relative_to(ROOT)
         if relative.parts[0] in SKIP_TOP:
             continue
+        # feed.md is generated from this index (its banner digests this file), so
+        # listing it here would make the index its own input and never converge.
+        # The publish gate's feed check covers its freshness instead.
+        if relative.as_posix() == "feed.md":
+            continue
         raw = path.read_bytes()
         meta = front_matter(raw.decode("utf-8", errors="replace"))
         documents.append(
