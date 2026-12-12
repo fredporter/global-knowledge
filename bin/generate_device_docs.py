@@ -43,6 +43,7 @@ def banner(digest: str, title: str, extra: list[str] | None = None) -> list[str]
         "status: generated",
         "spec: wiki_spec_obsidian.md",
         "generated: true",
+        "personal: false",
         "source_dataset: datasets/device-capabilities.json",
         f"source_digest: sha256:{digest}",
     ]
@@ -222,6 +223,7 @@ def render_index(dataset: dict) -> str:
         "status: generated",
         "spec: wiki_spec_obsidian.md",
         "generated: true",
+        "personal: false",
         f"source_dataset: datasets/device-capabilities.json",
         f"source_digest: sha256:{digest}",
         "authoring-rules:",

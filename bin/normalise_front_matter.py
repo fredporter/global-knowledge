@@ -8,8 +8,10 @@ search shows a filename, and the reader has no heading to trust.
 
 The rule this script follows is narrow and repeatable: **fill only what is missing**,
 never rewrite what an author wrote. A title comes from the document's own first heading;
-tags come from where the document lives plus its filename. Run ``--check`` to see what
-would change.
+tags come from where the document lives plus its filename. The fill set also includes the
+privacy flag ``personal: false`` (deny-by-default — see the layering spec). Documents a
+generator owns (``generated: true``) and ``feed.md`` are never touched here: their
+generators emit the flag. Run ``--check`` to see what would change.
 
     python3 bin/normalise_front_matter.py --check
     python3 bin/normalise_front_matter.py
@@ -24,6 +26,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SKIP_TOP = {"bin", ".git", "_site"}
 FRONT_MATTER = re.compile(r"^---\n(.*?)\n---\n", re.DOTALL)
+
+#: Owned by bin/generate_feed.py; its banner carries the privacy flag (see S5).
+SKIP_PATHS = {"feed.md"}
 
 #: Directory to tag, so a document inherits the vocabulary of where it lives.
 AREA_TAGS = {
@@ -81,9 +86,10 @@ def normalise(path: Path) -> tuple[str, list[str]]:
             "---\n"
             f"title: {derived_title(path, text)}\n"
             f"tags: [{', '.join(derived_tags(path))}]\n"
+            "personal: false\n"
             "---\n"
         )
-        return block + text, ["title", "tags"]
+        return block + text, ["title", "tags", "personal"]
 
     body = match.group(1)
     lines = body.splitlines()
@@ -102,6 +108,16 @@ def normalise(path: Path) -> tuple[str, list[str]]:
     if "tags" not in present:
         lines.append(f"tags: [{', '.join(derived_tags(path))}]")
         added.append("tags")
+    if "personal" not in present:
+        # An existing empty ``personal:`` is a missing flag, not a declaration:
+        # reuse that line rather than appending a duplicate key.
+        for index, line in enumerate(lines):
+            if line.partition(":")[0].strip() == "personal":
+                lines[index] = "personal: false"
+                break
+        else:
+            lines.append("personal: false")
+        added.append("personal")
     if not added:
         return text, []
 
@@ -112,7 +128,18 @@ def normalise(path: Path) -> tuple[str, list[str]]:
 def documents() -> list[Path]:
     found = []
     for path in sorted(ROOT.rglob("*.md")):
-        if path.relative_to(ROOT).parts[0] in SKIP_TOP:
+        relative = path.relative_to(ROOT)
+        if relative.parts[0] in SKIP_TOP or relative.as_posix() in SKIP_PATHS:
+            continue
+        # Generator-owned: the banner is the source of truth, never hand-fill it.
+        text = path.read_text(encoding="utf-8", errors="replace")
+        match = FRONT_MATTER.match(text)
+        if match and any(
+            line.partition(":")[0].strip() == "generated"
+            and line.partition(":")[2].strip().lower() == "true"
+            for line in match.group(1).splitlines()
+            if ":" in line and not line.startswith((" ", "\t"))
+        ):
             continue
         found.append(path)
     return found

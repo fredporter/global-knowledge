@@ -56,6 +56,7 @@ def render(dataset: dict) -> str:
         "status: generated",
         "spec: wiki_spec_obsidian.md",
         "generated: true",
+        "personal: false",
         "source_dataset: datasets/software-library.json",
         f"source_digest: sha256:{digest}",
         "authoring-rules:",

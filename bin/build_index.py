@@ -12,9 +12,11 @@ that, the only mark of freshness was a file mtime, which an edit, a restore or a
 can all preserve — so "the index matches the corpus" was an assumption rather than a
 fact. With it, staleness is arithmetic.
 
-Schema 2 adds those two fields. Nothing reads schema 1 programmatically today: uCore
-indexes the corpus into its own store, so the file is an artefact for humans and for
-the publish gate.
+Schema 2 adds those two fields. Schema 3 adds ``personal`` per document (``true`` /
+``false`` / ``null`` when the flag is missing — ``null`` means denied), so the publish
+gate can enforce the privacy contract from the index alone. Nothing reads schema 1
+programmatically today: uCore indexes the corpus into its own store, so the file is an
+artefact for humans and for the publish gate.
 """
 from __future__ import annotations
 
@@ -29,7 +31,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SKIP_TOP = {"bin", ".git", "_site"}
 FRONT_MATTER = re.compile(r"^---\n(.*?)\n---\n", re.DOTALL)
 INLINE_LIST = re.compile(r"^\[(.*)\]$")
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 
 
 
@@ -61,6 +63,9 @@ def front_matter(text: str) -> dict[str, object]:
             meta["tags"] = _tags(value)
         elif key in {"uid", "title"}:
             meta[key] = _unquote(value)
+        elif key == "personal":
+            lowered = _unquote(value).lower()
+            meta["personal"] = lowered == "true" if lowered in {"true", "false"} else None
     return meta
 
 
@@ -78,6 +83,7 @@ def build() -> dict[str, object]:
                 "uid": str(meta.get("uid", "")),
                 "title": str(meta.get("title", "")),
                 "tags": list(meta.get("tags", [])),
+                "personal": meta.get("personal"),
                 "bytes": len(raw),
                 "sha256": hashlib.sha256(raw).hexdigest(),
             }
