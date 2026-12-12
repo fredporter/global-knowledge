@@ -35,7 +35,15 @@ PLATFORMS = [
         "kind": "platform",
         "status": "in-repo",
         "title": "uDos",
-        "summary": "The universal layer that preserves the host and puts the ecosystem on top of it",
+        "summary": (
+            "The universal layer that preserves the host and puts the ecosystem on top of it. "
+            "Reason version/licence are not pinned here: uDos is doctrine declared in this "
+            "knowledge base, not a released artifact, so there is no version or licence to record."
+        ),
+        "version": "",
+        "licence": "",
+        "digest": "",
+        "bytes": 0,
         "source": {"kind": "doctrine", "ref": "KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md"},
         "doc": "tech/README.md",
     },
@@ -44,7 +52,15 @@ PLATFORMS = [
         "kind": "platform",
         "status": "in-repo",
         "title": "uCore",
-        "summary": "The UI and service host: surfaces, skills, tasks and the Developer workbench",
+        "summary": (
+            "The UI and service host: surfaces, skills, tasks and the Developer workbench. "
+            "Reason version/licence are not pinned here: uCore is a live repo "
+            "(~/Code/uCore) whose version and licence live there, not in a catalogue pin."
+        ),
+        "version": "",
+        "licence": "",
+        "digest": "",
+        "bytes": 0,
         "source": {"kind": "repo", "ref": "~/Code/uCore"},
         "doc": "tech/README.md",
     },
@@ -53,7 +69,15 @@ PLATFORMS = [
         "kind": "platform",
         "status": "in-repo",
         "title": "uCode",
-        "summary": "The tech stack for global-knowledge: BBC BASIC programs, not other systems' tools",
+        "summary": (
+            "The tech stack for global-knowledge: BBC BASIC programs, not other systems' tools. "
+            "Reason version/licence are not pinned here: uCode is a live repo "
+            "(~/Code/uCode) whose version lives in its library catalogue, not in a catalogue pin."
+        ),
+        "version": "",
+        "licence": "",
+        "digest": "",
+        "bytes": 0,
         "source": {"kind": "repo", "ref": "~/Code/uCode"},
         "doc": "~/Code/uCode/docs/uCode-User-Manual.md",
     },
@@ -62,7 +86,15 @@ PLATFORMS = [
         "kind": "platform",
         "status": "in-repo",
         "title": "Sonic Screwdriver",
-        "summary": "Hardware discovery, profiles and revival media: the device library's tool",
+        "summary": (
+            "Hardware discovery, profiles and revival media: the device library's tool. "
+            "Reason version/licence are not pinned here: Sonic is a live repo "
+            "(~/Code/SonicScrewdriver) whose version and licence live there, not in a catalogue pin."
+        ),
+        "version": "",
+        "licence": "",
+        "digest": "",
+        "bytes": 0,
         "source": {"kind": "repo", "ref": "~/Code/SonicScrewdriver"},
         "doc": "tech/devices/screwdriver.md",
     },
@@ -84,11 +116,42 @@ def from_catalogue() -> list[dict]:
                     "version": capsule.get("version", ""),
                     "licence": title.get("license", ""),
                     "digest": capsule.get("sha256", ""),
-                    "bytes": capsule.get("bytes", 0),
+                    "bytes": capsule.get("bytes", capsule.get("size_bytes", 0)),
                     "source": {"kind": "depot-capsule", "ref": capsule["id"]},
                     "doc": "tech/software-library.md",
                 })
     return entries
+
+
+def _lane_metadata(lane: dict, name: str) -> dict:
+    """Per-entry version/licence recorded under a lane's `metadata` block.
+
+    The recorded value wins; otherwise the tag after the last ':' is the
+    version (a `:latest` tag records an empty version with a reason). A
+    missing licence records NOASSERTION with a reason rather than `""`
+    silently. Sources are kept out of the library: the catalogue records
+    where each fact came from.
+    """
+    meta = (lane.get("metadata") or {}).get(name) or {}
+    tag = name.rsplit(":", 1)[-1] if ":" in name else ""
+    version = meta.get("version")
+    if version is None:
+        version = "" if tag in ("", "latest") else tag
+    licence = meta.get("licence") or "NOASSERTION"
+
+    summary = ""
+    if not version:
+        reason = meta.get("version_reason") or "mutable tag; the recorded digest/manifest id pins the installed instance"
+        summary += f" Reason version is not recorded: {reason}."
+        if licence == "NOASSERTION":
+            summary += " "
+    if licence == "NOASSERTION":
+        reason = meta.get("licence_reason") or "no licence metadata recorded for this entry in the catalogue"
+        summary += f"Reason licence is NOASSERTION: {reason}."
+    source = meta.get("licence_source")
+    if source and licence != "NOASSERTION":
+        summary += f" Licence source: {source}."
+    return {"version": version, "licence": licence, "summary_suffix": summary}
 
 
 def from_lanes() -> list[dict]:
@@ -97,30 +160,39 @@ def from_lanes() -> list[dict]:
     kinds = {"ollama-models": "model", "oci-images": "container", "toolchains": "toolchain"}
     for lane in data.get("managed_lanes", []):
         kind = kinds.get(lane["id"], "lane")
+        known_ids = {e["id"] for e in from_catalogue()}
         for name, reference in (lane.get("models") or {}).items():
+            meta = _lane_metadata(lane, name)
             entries.append({
                 "id": name.replace(":", "-").replace("/", "-"),
                 "kind": kind,
                 "title": name,
-                "summary": f"Ollama model in the owner-managed store at {lane.get('root', '')}",
+                "summary": f"Ollama model in the owner-managed store at {lane.get('root', '')}.{meta['summary_suffix']}",
                 "status": "managed-lane",
-                "version": "",
-                "licence": "",
+                "version": meta["version"],
+                "licence": meta["licence"],
                 "digest": reference,
                 "bytes": 0,
                 "source": {"kind": "managed-lane", "ref": lane["id"]},
                 "doc": "tech/software-library.md",
             })
         for name, digest in (lane.get("digests") or {}).items():
+            meta = _lane_metadata(lane, name)
+            entry_id = name.replace(":", "-").replace("/", "-").replace(".tar.gz", "") \
+                        .replace(".tgz", "")
+            dup = (
+                " Same digest as the like-named artifact capsule; both rows are kept "
+                "(renaming either would break consumers) — see the catalogue."
+                if entry_id in known_ids else ""
+            )
             entries.append({
-                "id": name.replace(":", "-").replace("/", "-").replace(".tar.gz", "")
-                        .replace(".tgz", ""),
+                "id": entry_id,
                 "kind": kind,
                 "title": name,
-                "summary": f"{kind} in the owner-managed store at {lane.get('root', '')}",
+                "summary": f"{kind} in the owner-managed store at {lane.get('root', '')}.{meta['summary_suffix']}{dup}",
                 "status": "managed-lane",
-                "version": "",
-                "licence": "",
+                "version": meta["version"],
+                "licence": meta["licence"],
                 "digest": digest,
                 "bytes": 0,
                 "source": {"kind": "managed-lane", "ref": lane["id"]},

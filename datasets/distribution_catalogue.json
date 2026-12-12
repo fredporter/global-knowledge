@@ -16,7 +16,7 @@
     {
       "id": "omnimux",
       "title": "OmniMux",
-      "summary": "Local LLM routing gateway for uEngineering qualification",
+      "summary": "Local LLM routing gateway for uEngineering qualification. Licence NOASSERTION: the 0.1.0 wheel on PyPI carries no License field or classifiers and ships no LICENSE file, so no licence is asserted here (its README badge claims MIT, which is not a licence text); recorded as-is until the upstream publishes one.",
       "provenance": "upstream",
       "license": "NOASSERTION",
       "upstream_url": "https://pypi.org/project/omnimux/0.1.0/",
@@ -70,7 +70,7 @@
     {
       "id": "bbcbasic-console",
       "title": "BBC BASIC Console Mode",
-      "summary": "Native offline BBC BASIC interpreter for uCode",
+      "summary": "Native offline BBC BASIC interpreter for uCode. Version is the pinned git SHA (6c302988ee2a08c5f9a65fa3eb8e76bcacc6079f), not a release number: the darwin console binary strings to 'BBC BASIC for MacOS Console v0.50', but this capsule is pinned by SHA, so the SHA stays the recorded version.",
       "provenance": "local-build",
       "license": "zlib",
       "upstream_url": "https://github.com/rtrussell/BBCSDL",
@@ -97,7 +97,7 @@
     {
       "id": "bbcbasic-sdl",
       "title": "BBC BASIC for SDL 2.0",
-      "summary": "BBC BASIC for SDL 2.0, adopted into the Depot as an offline-restorable artifact",
+      "summary": "BBC BASIC for SDL 2.0, adopted into the Depot as an offline-restorable artifact. Version 1.44a is from the 'BBC BASIC for Linux version 1.44a' string in the bbcsdl binary inside bbclinux.zip; the archive ships no VERSION, README or LICENSE file.",
       "provenance": "local-asset",
       "license": "BBC BASIC licence (R. T. Russell)",
       "upstream_url": "https://www.bbcbasic.co.uk/bbcsdl/index.html",
@@ -107,12 +107,12 @@
           "treatment": "authentic",
           "status": "release",
           "media_policy": "bundled",
-          "resolved_ref": "unknown",
+          "resolved_ref": "1.44a",
           "capsules": [
             {
               "id": "bbcbasic-sdl-linux",
               "kind": "package",
-              "version": "unknown",
+              "version": "1.44a",
               "file_name": "bbclinux.zip",
               "size_bytes": 22632505,
               "sha256": "8673856a9b9ba96e153a0d22836aa0182b0fe8f834c974a2483fa5a849721e60"
@@ -707,6 +707,60 @@
       "defaults": {
         "writing": "mistral:7b"
       },
+      "metadata": {
+        "llama3.2:3b": {
+          "version": "3b",
+          "licence": "Llama 3.2 Community License",
+          "licence_source": "ollama show llama3.2:3b (License block)"
+        },
+        "format-smith:latest": {
+          "version": "",
+          "licence": "Apache-2.0",
+          "licence_source": "ollama show format-smith:latest (License block); base-model terms, local fine-tune with no upstream licence published",
+          "version_reason": "mutable :latest tag; the manifest id pins the installed instance"
+        },
+        "mistral:7b": {
+          "version": "7b",
+          "licence": "Apache-2.0",
+          "licence_source": "ollama show mistral:7b (License block)"
+        },
+        "codellama:7b": {
+          "version": "7b",
+          "licence": "Llama 2 Community License",
+          "licence_source": "ollama show codellama:7b (License block)"
+        },
+        "qwen2.5-coder:0.5b": {
+          "version": "0.5b",
+          "licence": "Apache-2.0",
+          "licence_source": "ollama show qwen2.5-coder:0.5b (License block)"
+        },
+        "codegemma:2b": {
+          "version": "2b",
+          "licence": "Gemma Terms of Use",
+          "licence_source": "ollama show codegemma:2b (License block); use terms, not an SPDX id"
+        },
+        "qwen2.5-coder:3b": {
+          "version": "3b",
+          "licence": "Qwen Research License",
+          "licence_source": "ollama show qwen2.5-coder:3b (License block); use terms, not an SPDX id"
+        },
+        "qwen2.5-coder:1.5b": {
+          "version": "1.5b",
+          "licence": "Apache-2.0",
+          "licence_source": "ollama show qwen2.5-coder:1.5b (License block)"
+        },
+        "qwen2.5-coder:7b-instruct-q4_K_M": {
+          "version": "7b-instruct-q4_K_M",
+          "licence": "Apache-2.0",
+          "licence_source": "ollama show qwen2.5-coder:7b-instruct-q4_K_M (License block)"
+        },
+        "nomic-embed-text:latest": {
+          "version": "",
+          "licence": "Apache-2.0",
+          "licence_source": "ollama show nomic-embed-text:latest (License block)",
+          "version_reason": "mutable :latest tag; the manifest id pins the installed instance"
+        }
+      },
       "rejected": {
         "qwen3:4b": "Removed 2026-12-01 (receipt ollama-remove-qwen3-4b-20261201T115842Z.json): returned no text for every rewrite, a reasoning model spending its budget in `thinking`. Replaced by llama3.2:3b, which answered in 1.6-2.0s."
       }
@@ -725,6 +779,45 @@
         "python:3.12-alpine": "sha256:dbb1970cc04ce7d381c65efe8309c0c03d463e5b35c88f14d721796ad24cfbfd",
         "traefik:v3.0": "sha256:a208c74fd80a566d4ea376053bff73d31616d7af3f1465a7747b8b89ee34d97e",
         "ubuntu:24.04": "sha256:786a8b558f7be160c6c8c4a54f9a57274f3b4fb1491cf65146521ae77ff1dc54"
+      },
+      "metadata": {
+        "wordpress:cli-php8.3": {
+          "version": "cli-php8.3",
+          "licence": "GPL-2.0-or-later",
+          "licence_source": "WordPress core GPL-2.0-or-later (wordpress.org); image carries no OCI licence label"
+        },
+        "wordpress:php8.3-apache": {
+          "version": "php8.3-apache",
+          "licence": "GPL-2.0-or-later",
+          "licence_source": "WordPress core GPL-2.0-or-later (wordpress.org); image carries no OCI licence label"
+        },
+        "mariadb:11": {
+          "version": "11.8.9 (tag: 11)",
+          "licence": "GPL-2.0",
+          "licence_source": "docker inspect org.opencontainers.image.licenses label"
+        },
+        "ghcr.io/okagentdigital/secret-server:latest": {
+          "version": "",
+          "licence": "NOASSERTION",
+          "licence_source": "no OCI licence label in the image; no published upstream licence",
+          "licence_reason": "private/own image with no published licence; recorded as NOASSERTION rather than inventing one",
+          "version_reason": "mutable :latest tag; the digest pins the installed instance"
+        },
+        "python:3.12-alpine": {
+          "version": "3.12.13 (tag: 3.12-alpine)",
+          "licence": "PSF-2.0",
+          "licence_source": "Python Software Foundation License 2.0 (docs.python.org); image carries no OCI licence label"
+        },
+        "traefik:v3.0": {
+          "version": "v3.0.4 (tag: v3.0)",
+          "licence": "MIT",
+          "licence_source": "traefik/traefik LICENSE.md at v3.0 (MIT); image carries no OCI licence label"
+        },
+        "ubuntu:24.04": {
+          "version": "24.04",
+          "licence": "Various (distribution media)",
+          "licence_source": "Ubuntu base image; component licences vary (canonical ubuntu-docker-images)"
+        }
       }
     },
     {
@@ -737,6 +830,18 @@
       "digests": {
         "node-22.23.1-darwin-arm64.tar.gz": "ef28d8fab2c0e4314522d4bb1b7173270aa3937e93b92cb7de79c112ac1fa953",
         "pnpm-10.33.0.tgz": "bfcc1bcbad279b13a516c446a75b3c58b6904b45d57a1951411015e50b751a80"
+      },
+      "metadata": {
+        "node-22.23.1-darwin-arm64.tar.gz": {
+          "version": "22.23.1",
+          "licence": "MIT",
+          "licence_source": "Node.js MIT licence (nodejs/node LICENSE); same digest as the node artifact capsule"
+        },
+        "pnpm-10.33.0.tgz": {
+          "version": "10.33.0",
+          "licence": "MIT",
+          "licence_source": "pnpm MIT licence (pnpm/pnpm LICENSE); same digest as the pnpm artifact capsule"
+        }
       },
       "installed": [
         {
