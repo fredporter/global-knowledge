@@ -6,7 +6,7 @@ spec: wiki_spec_obsidian.md
 generated: true
 personal: false
 source_dataset: datasets/device-capabilities.json
-source_digest: sha256:4535b20e38d23ccbfac5bd983a61689d613fc079ad8aced9f8025cc886647288
+source_digest: sha256:d8d2936d4e33d5badfaa59904e0fc2465514582dffc9c67d7382d1304559c2de
 record: dell-2020-pc
 doctrine: udos-procedure
 authoring-rules:
@@ -56,4 +56,8 @@ exact model unrecorded: capture on the machine will produce a precise record
 
 ::: note
 the precise record will not match this declaration by model string, so archive this one after capture
+:::
+
+::: note
+deferred to 2026-12-15 by the Wizard: not reachable from the capturing host; capture needs physical access (deferred 2026-12-13)
 :::

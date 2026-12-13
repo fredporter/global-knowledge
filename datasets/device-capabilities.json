@@ -131,7 +131,8 @@
       },
       "caveats": [
         "exact model unrecorded: capture on the machine will produce a precise record",
-        "the precise record will not match this declaration by model string, so archive this one after capture"
+        "the precise record will not match this declaration by model string, so archive this one after capture",
+        "deferred to 2026-12-15 by the Wizard: not reachable from the capturing host; capture needs physical access (deferred 2026-12-13)"
       ]
     },
     {
@@ -465,7 +466,8 @@
       },
       "caveats": [
         "not yet captured: model identifier and support facts need a device_capture run on the machine",
-        "Apple Silicon: uDos runs natively, no Linux install is wanted or needed"
+        "Apple Silicon: uDos runs natively, no Linux install is wanted or needed",
+        "deferred to 2026-12-15 by the Wizard: not reachable from the capturing host; capture needs physical access (deferred 2026-12-13)"
       ]
     },
     {

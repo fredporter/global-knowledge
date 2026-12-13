@@ -6,7 +6,7 @@ spec: wiki_spec_obsidian.md
 generated: true
 personal: false
 source_dataset: datasets/device-capabilities.json
-source_digest: sha256:4535b20e38d23ccbfac5bd983a61689d613fc079ad8aced9f8025cc886647288
+source_digest: sha256:d8d2936d4e33d5badfaa59904e0fc2465514582dffc9c67d7382d1304559c2de
 record: ipad-pro
 doctrine: udos-procedure
 authoring-rules:
