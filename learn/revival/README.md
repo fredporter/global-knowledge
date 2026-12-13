@@ -24,10 +24,10 @@ hopefully.
 | # | Lesson | You end up with | Exercise (pass in ≤8 words) |
 | --- | --- | --- | --- |
 | 1 | [Choose what to revive](01-choose-what-to-revive.md) | a shortlist with reasons, not a pile of junk | two picks, jobs and rungs verbatim |
-| 2 | [Capture and identify](02-capture-and-identify.md) | a record at the `observed` rung | guard stops at `unverified`/`declared` |
-| 3 | [Build offline media](03-build-offline-media.md) | a USB that installs with no network | right ISO, or stop gate respected |
-| 4 | [Small tech and routers](04-small-tech-and-routers.md) | a board or router doing one useful job | capture read, one-job draft, never flashed |
-| 5 | [What it is for](05-what-it-is-for.md) | a machine with a named purpose | three dated uses logged, loopback stated |
+| 2 | [Capture and identify](02-capture-and-identify.md) | the four gaps named, rung unchanged | guard stops at `unverified`/`declared` |
+| 3 | [Build offline media](03-build-offline-media.md) | artifacts found in-depot, boot still gated | stop gate respected, artifacts in-depot |
+| 4 | [Small tech and routers](04-small-tech-and-routers.md) | a one-job draft, or a stock-firmware job | capture read, one-job draft, never flashed |
+| 5 | [What it is for](05-what-it-is-for.md) | three dated uses in your personal log | three dated uses logged, loopback stated |
 
 ## What this pathway refuses to do
 
@@ -41,6 +41,8 @@ hopefully.
 ## The devices this pathway starts from
 
 Whatever is in the device library: see
-[device capabilities](../../tech/devices/device-capabilities.md). The records currently in
-scope are three working machines, three arriving tablets, six small-tech boards and five
-routers chosen for chipset spread. Anything else needs a record before it needs a lesson.
+[device capabilities](../../tech/devices/device-capabilities.md). The dataset currently records
+21 devices — 1 laptop, 2 desktops, 6 ESP32 boards, 5 routers, 3 tablets and 4 platform
+records. One of them (`macbook-air`) carries rung `verified`; the other 20 are
+`unverified`, none is at `observed` or `qualified`, and none is `flash_eligible`.
+Anything else needs a record before it needs a lesson.

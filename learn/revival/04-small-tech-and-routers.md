@@ -30,9 +30,11 @@ there is: a router that becomes a mesh node costs nothing and saves a machine.
 
 ## Routers
 
-1. Confirm the chipset before promising anything — see the record:
-   MediaTek MT7621/MT7628, Qualcomm Atheros, Qualcomm IPQ, Marvell Armada all behave
-   differently, and only some accept open firmware without a fight.
+1. Confirm the chipset before promising anything — see the record. The router records'
+   `spec` (legacy seed) claims name MediaTek MT7621/MT7628, Qualcomm Atheros QCA9558,
+   Qualcomm IPQ8065 and Marvell Armada 385 parts; those are seed assertions, not captured
+   facts. All five router records are `unverified` with evidence kind `spec` and
+   `flash_eligible: false`, so no chipset here has earned a firmware promise.
 2. A router with no qualified profile is **not** a flashing target. Lesson 4 stops at:
    re-purpose it as a **wired access point or mesh node on its stock firmware**, which
    needs no flashing at all.
@@ -54,7 +56,8 @@ Do the host-side half of this lesson honestly, in three parts. The board in the 
 2. **One-job program, drafted on the host.** Follow the physical-computing chapter this
    lesson cites, `~/Code/uCode/docs/manual/07-physical-computing-robotics.md` (uCode manual
    ch. 07: BBC BASIC serial verbs and a MODE 7 telemetry screen). Write — on paper, or in
-   the `bbcbasic-…` program the software library pins `in-depot` — a first program with
+   the `bbcbasic-console-darwin-arm64-6c302988` interpreter the software library pins
+   `in-depot` — a first program with
    exactly one job (Boards step 4: a sensor that reports a number, an LED that shows
    state, a button that logs an event), structured like the chapter's examples: open the
    channel, read or send one value, print it, close. Do not use a vendor toolchain, and do
@@ -64,9 +67,9 @@ Do the host-side half of this lesson honestly, in three parts. The board in the 
    stating the stock-firmware job: wired access point or mesh node on its stock firmware
    (Routers step 2), because every router record likewise carries `flash_eligible: false`.
 
-**Pass if** you can read the capture result correctly — current rung `unverified`, evidence
-`spec`, the four "Not yet known" gaps named — and you have attempted a one-job program
-(drafted, not claimed as run on the board). The router branch passes only with the
+**Pass if** you can read the record correctly — current rung `unverified`, evidence
+`spec`, the four "Not yet known" gaps named — and you have drafted a one-job program
+(not claimed as run on the board). The router branch passes only with the
 stock-firmware AP/mesh statement and no flash instruction.
 
 **Record:** [tech/devices/esp32-devkitc-v4.md](../../tech/devices/esp32-devkitc-v4.md)
@@ -76,7 +79,8 @@ stock-firmware AP/mesh statement and no flash instruction.
 calls "the seed author's assertions, not verified attributes". No vendor toolchain, no
 flash, and no rung above `unverified` may be claimed from this exercise.
 
-One device doing one job, and a record that says what it is being used for.
+A drafted one-job program — or a stock-firmware router job stated without flashing —
+read off a record that honestly stays at `unverified`. Nothing run, nothing flashed.
 
 ## What for
 

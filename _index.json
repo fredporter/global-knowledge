@@ -878,8 +878,8 @@
         "devices"
       ],
       "personal": false,
-      "bytes": 3730,
-      "sha256": "54c1ecaf77d26d60b2d03e86cfc744bbe90955b08bd818a9195ce4e944595d25"
+      "bytes": 3941,
+      "sha256": "a81e688f6c46b5a603036937d6e6ca767783e881463fddba38933d0c2dc8b912"
     },
     {
       "path": "learn/revival/02-capture-and-identify.md",
@@ -892,8 +892,8 @@
         "capture"
       ],
       "personal": false,
-      "bytes": 3968,
-      "sha256": "eada9cdc1e0a842f9bde7d755468f7166e5ca328d00e422447307da8aaeea410"
+      "bytes": 4515,
+      "sha256": "691d1cf7f0bbd64fd6f4fa26a0a79cd7c9c42525d44c0ae634319a7673d5c784"
     },
     {
       "path": "learn/revival/03-build-offline-media.md",
@@ -906,8 +906,8 @@
         "ventoy"
       ],
       "personal": false,
-      "bytes": 4441,
-      "sha256": "b7f50d760ac410cb2324d418f014d2094e10fd96daef989408aa567a587518c4"
+      "bytes": 4965,
+      "sha256": "d05d1162aedb8e55d8fd956063af520749cbd36cb47c9a6b59cc3595d2a96ca7"
     },
     {
       "path": "learn/revival/04-small-tech-and-routers.md",
@@ -920,8 +920,8 @@
         "routers"
       ],
       "personal": false,
-      "bytes": 4406,
-      "sha256": "2967b2453f732ae18ba5f57cb65cd8264f9deb31bd038b03118376a699a2061f"
+      "bytes": 4720,
+      "sha256": "ada3f33f73fe014cc4934905dea0b8aa0326813fa300051d0017d55dfa2dce09"
     },
     {
       "path": "learn/revival/05-what-it-is-for.md",
@@ -933,8 +933,8 @@
         "ucore"
       ],
       "personal": false,
-      "bytes": 4266,
-      "sha256": "e1f9dafee91252fb9fa298c792725b7fd4c4d668ab301ab75f5f4e81a98df4a1"
+      "bytes": 4496,
+      "sha256": "7286e2f3a24a3333db5f2301ec71dce377ed0571f3521419a96c13e7ff404bd6"
     },
     {
       "path": "learn/revival/README.md",
@@ -947,8 +947,8 @@
         "devices"
       ],
       "personal": false,
-      "bytes": 2347,
-      "sha256": "e9b44c54aa7a6a213c6916a1465f4b21cb56b84cd3c90239ef4a9747f4189bdb"
+      "bytes": 2504,
+      "sha256": "d6a0505f41206dfa3c806df7df3c8dd660cb37a5abf640c0f4cc4b3852f7a960"
     },
     {
       "path": "making/README.md",

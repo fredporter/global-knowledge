@@ -10,7 +10,8 @@ personal: false
 
 # Lesson 5 — What it is for
 
-**Time:** 45 minutes. **You need:** a machine that now boots.
+**Time:** 45 minutes. **You need:** a machine or client device with a named job — the
+exercise below uses the client-only `ipad` record, because no boot is earned yet.
 
 ## Objective
 
@@ -51,7 +52,7 @@ SET uses = 0
 
 WHILE $uses < 3
     SET uses = $uses + 1
-    PRINT "Use $uses of 3: date, job done, in the ~/Vault log"
+    PRINT "Use $uses of 3: date, job done, in the ~/Documents/Vault log"
     IF $uses < 3 THEN
         [ASSISTANT|ASK*Too low — log another use]
     ELSE
@@ -64,9 +65,9 @@ END
    [tech/devices/ipad.md](../../tech/devices/ipad.md): its record is rung `unverified`,
    evidence `declared`, profile fit `browser-client`, client-only — it hosts uCore surfaces
    in a browser and does not run uDos.
-2. Log three real uses (date + job done) in the **personal lane**, `~/Vault` — not in
-   canon, and not written into the dataset record's caveats (that is a Wizard-owned dataset
-   edit, not part of this exercise).
+2. Log three real uses (date + job done) in the **personal lane**, `~/Documents/Vault` —
+   not in canon, and not written into the dataset record's caveats (that is a Wizard-owned
+   dataset edit, not part of this exercise).
 3. State the loopback boundary correctly, in the record's own wording: the uCore API binds
    to `127.0.0.1` and refuses non-loopback requests unless `UCORE_ALLOW_REMOTE=1` is set on
    the host; a tablet browser reaches it at `http://<host>:8484` only because the host set
@@ -76,8 +77,8 @@ Optional, as in Step 4 above: sketch the MODE 7 heartbeat (clock or status board
 machine would show — modelled on the mini-game's print-and-ask shape — but the log, not
 the sketch, is what passes this exercise.
 
-**Pass if** three dated uses are logged in `~/Vault` (the personal lane, not canon), and
-the `UCORE_ALLOW_REMOTE=1` / loopback boundary is stated correctly.
+**Pass if** three dated uses are logged in `~/Documents/Vault` (the personal lane, not
+canon), and the `UCORE_ALLOW_REMOTE=1` / loopback boundary is stated correctly.
 
 **Record:** [tech/devices/ipad.md](../../tech/devices/ipad.md) (dataset
 `datasets/device-capabilities.json`).
@@ -86,7 +87,8 @@ the `UCORE_ALLOW_REMOTE=1` / loopback boundary is stated correctly.
 client-only means nothing is installed on it, and using it three times earns a purpose —
 not a rung.
 
-The machine has been used for its job three times, and the record says what the job is.
+Three dated uses in your personal log, and the loopback boundary stated. The log — not
+the dataset record — carries the job: the `ipad` record stays `unverified` / `declared`.
 
 ## What for
 

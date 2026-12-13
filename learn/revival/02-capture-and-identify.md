@@ -14,9 +14,11 @@ personal: false
 
 ## Objective
 
-Turn a machine from something you *think* you know into something the record says is
-`observed`. This is the lesson that teaches the whole ecosystem's habit: evidence before
-claims.
+Turn a machine from something you *think* you know into something the record can
+honestly say about it. This is the lesson that teaches the whole ecosystem's habit:
+evidence before claims. Today no record in the library is at `observed` yet, so the
+honest exercise is naming that gap — claiming a rung nobody has earned is the failure
+this lesson exists to prevent.
 
 ## Steps
 
@@ -33,13 +35,16 @@ claims.
 
 ## What to notice
 
-- The serial and hardware UUID went to `~/Vault`, not to canon. Canon describes models;
-  a serial describes one machine. That is why the capture redacts before it writes.
+- The serial and hardware UUID went to `~/Documents/Vault`, not to canon. Canon
+  describes models; a serial describes one machine. That is why the capture redacts
+  before it writes.
 - A `spec`-sourced record can never rise above `unverified`. Only a capture moves it, and
   the evidence field names the capture bundle that did it.
-- `observed` is not `verified`. Observed means *seen once on real hardware*. Verified
-  means *reproduced offline on a qualified profile*. The lessons stop at observed until
-  Lesson 3 proves the restore.
+- `observed` is not `verified`. Observed means *seen once on real hardware*; verified
+  means *reproduced offline on a qualified profile*. No record in the library is at
+  `observed` yet (0 of 21), and the one record carrying level `verified`, `macbook-air`,
+  still carries the caveat "observed once; verified needs a reproduced profile on this
+  class". The lessons stop at naming the gap until a capture moves a record.
 
 ## Exercise
 
@@ -78,8 +83,10 @@ stop is a pass.
 are `null` on this record, so nothing in Lesson 3 is earned until a capture moves the
 record — and even then only as far as the new evidence kind actually says.
 
-A record at rung `observed`, with `evidence.kind: observed` naming a capture bundle, and
-a support matrix containing facts you did not type yourself.
+A successful capture — not this exercise — would write a record at rung `observed` whose
+evidence names the capture bundle, with a support matrix containing facts you did not type
+yourself. Until a capture does that, this lesson ends at the honest stop in the Pass line
+above.
 
 ## What for
 

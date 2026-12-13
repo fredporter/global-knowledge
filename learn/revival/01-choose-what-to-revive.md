@@ -30,8 +30,8 @@ machine that cannot do the job you have in mind.
 4. Rank by **job fit, not by nostalgia.** A 2010 laptop with 2 GB of RAM running uCore
    surfaces as a kitchen terminal is a better revival than a workstation that needs a
    new power supply to prove a point.
-5. Write your two picks and their jobs into `~/Vault` — that is the personal lane, and
-   ownership belongs there.
+5. Write your two picks and their jobs into `~/Documents/Vault` — that is the personal
+   lane, and ownership belongs there.
 
 ## Exercise
 
@@ -55,15 +55,16 @@ PRINT "$pick2: $pick2_ram_gb GB, rung $pick2_rung, job: $pick2_job"
 ```
 
 Replace each job with the real job from Step 2 above, and read every rung and RAM figure
-off the record it names: `macbook-air` is the only record above `unverified` (level
-`verified`, evidence kind `verified`, Apple M2, 24 GB), while `dell-2020-pc` is
-`unverified` with evidence kind `declared` and no support facts recorded — so its RAM
-variable must say "not recorded", never a guessed number. Then check the trap: `imac-m2`
-must not appear as a USB/Linux pick, because its record says "Apple Silicon: uDos runs
-natively, no Linux install is wanted or needed".
+off the record it names. Quote the level verbatim, then read the caveat before you
+believe it: `macbook-air` carries level `verified` with evidence kind `verified` (Apple
+M2, 24 GB), while `dell-2020-pc` is `unverified` with evidence kind `declared` and no
+support facts recorded — so its RAM variable must say "not recorded", never a guessed
+number. Then check the trap: `imac-m2` must not appear as a USB/Linux pick, because its
+record says "Apple Silicon: uDos runs natively, no Linux install is wanted or needed".
 
-**Pass if** each pick names a job (not "something with Linux"), each quoted rung matches
-its record verbatim, and the iMac is not picked as a USB/Linux target.
+**Pass if** each pick names a job (not "something with Linux"), each quoted level and
+evidence kind matches its record verbatim, `macbook-air`'s "observed once" caveat is
+stated alongside its `verified` level, and the iMac is not picked as a USB/Linux target.
 
 **Record:** [tech/devices/macbook-air.md](../../tech/devices/macbook-air.md) and
 [tech/devices/dell-2020-pc.md](../../tech/devices/dell-2020-pc.md) (dataset
@@ -74,8 +75,9 @@ says `verified` yet carries the caveat "observed once; verified needs a reproduc
 on this class", and its `flash_eligible` is `false` with `boot_from_usb` and
 `ventoy_compatible` still `null`. A shortlist earns a place in Lesson 2, not a boot.
 
-Two named machines, each with a named job and a stated reason. That is a shortlist, and
-it goes into the dataset as a declaration.
+Two named machines, each with a named job and a stated reason. Written down like that,
+it is a shortlist — evidence of your choices, kept in your personal log, not a dataset
+declaration.
 
 ## What for
 
