@@ -206,6 +206,38 @@
       "doc": "tech/software-library.md"
     },
     {
+      "id": "jekyll-flaneur",
+      "kind": "artifact",
+      "title": "Fl\u00e2neur da19e63f58ea1516ebabd0960d8319cdf461edd7",
+      "summary": "uCorePub theme source for udo.place. MIT covers theme code. Exclude demo content and review asset licences.",
+      "status": "in-depot",
+      "version": "da19e63f58ea1516ebabd0960d8319cdf461edd7",
+      "licence": "MIT",
+      "digest": "e7961f3637b7b4ae33795b530ac2f57760c80250d473b0fced9a6fc52b889532",
+      "bytes": 2925498,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "jekyll-flaneur"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "jekyll-moonwalk",
+      "kind": "artifact",
+      "title": "Moonwalk 1f82b0deecdb901a6a967b6eeb8ad7b8dfcbbc8e",
+      "summary": "uCorePub theme source for udo.guide. MIT covers theme code. Exclude demo content and review asset licences.",
+      "status": "in-depot",
+      "version": "1f82b0deecdb901a6a967b6eeb8ad7b8dfcbbc8e",
+      "licence": "MIT",
+      "digest": "b54286e3e23e59d05293ec8c04a122645bd3914860688d7407883150c11af3ae",
+      "bytes": 1067343,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "jekyll-moonwalk"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
       "id": "kanban-0.1.70",
       "kind": "artifact",
       "title": "Cline Kanban 0.1.70",
@@ -798,6 +830,22 @@
       "doc": "tech/README.md"
     },
     {
+      "id": "ucode-amiga",
+      "kind": "program",
+      "title": "Amiga (spike)",
+      "summary": "Sprint 9 Amiga emulator/core research spike; no core is pinned and no media is distributed. Kickstart and disk media are user-supplied only.",
+      "status": "uCode-library",
+      "version": "1985",
+      "licence": "user-supplied",
+      "digest": "",
+      "bytes": 0,
+      "source": {
+        "kind": "ucode-library",
+        "ref": ""
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
       "id": "ucode-apple-panic",
       "kind": "program",
       "title": "Apple Panic",
@@ -938,6 +986,22 @@
       "source": {
         "kind": "ucode-library",
         "ref": "programs/repton/src/repton.bbc"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "ucode-tile-fixture",
+      "kind": "program",
+      "title": "Tile Fixture",
+      "summary": "The Sprint 8 enhanced legacy vertical slice: a lawful CC0 tile level running behind the pinned tile-emulator capsule adapter, with fingerprinted media/LENS and original/corrected/enhanced SKINs.",
+      "status": "uCode-library",
+      "version": "2026",
+      "licence": "catalogue-owned",
+      "digest": "",
+      "bytes": 0,
+      "source": {
+        "kind": "ucode-library",
+        "ref": "programs/tile-fixture/src/level1.tiles"
       },
       "doc": "tech/software-library.md"
     },
