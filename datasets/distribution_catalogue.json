@@ -14,6 +14,33 @@
   "generated_at": "2026-11-24T00:00:00Z",
   "titles": [
     {
+      "id": "muse-code",
+      "title": "Muse Code CLI",
+      "summary": "Interactive Meta coding agent for uEngineering on Apple Silicon. Local retention only.",
+      "provenance": "upstream",
+      "license": "Proprietary",
+      "upstream_url": "https://api.meta.ai/muse-code/channels/muse-stable",
+      "editions": [
+        {
+          "id": "muse-code-1.4.28-R10562.1-darwin-arm64",
+          "treatment": "authentic",
+          "status": "verified",
+          "media_policy": "local-only",
+          "resolved_ref": "1.4.28-R10562.1",
+          "capsules": [
+            {
+              "id": "muse-code-1.4.28-R10562.1-darwin-arm64",
+              "kind": "tool",
+              "version": "1.4.28-R10562.1",
+              "file_name": "muse-code-1.4.28-R10562.1-darwin-arm64",
+              "sha256": "b1d3a4032de4adceb19e247e1a423d1c4b0edaf425b1627333413382411a956e",
+              "bytes": 463431776
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "jekyll-moonwalk",
       "title": "Moonwalk",
       "summary": "uCorePub theme source for udo.guide. MIT covers theme code. Exclude demo content and review asset licences.",
