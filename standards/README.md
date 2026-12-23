@@ -20,6 +20,8 @@ Standards — the contracts other shelves and products build against: containers
 
 - [Universal wiki link and tag standard](WIKI-LINK-TAG-STANDARD.md)
 
+- [uPlace geography standard](UPLACE-GEOGRAPHY-STANDARD.md)
+
 ## Related
 
 - [Global Knowledge](../README.md)

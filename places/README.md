@@ -1,0 +1,39 @@
+---
+title: Places
+tags: [knowledge, places, index]
+personal: false
+---
+# Places
+
+Mapped geography: continents, countries, regions, cities and named places, seeded for uPlace. Every place carries WGS84 coordinates, a stable UID and wiki links, so the same entry resolves in Obsidian, on a tailnet host and in published editions.
+
+## World and country
+
+- [World](world.md)
+- [Australia](australia.md)
+
+## Seed cities
+
+- [Brisbane](cities/brisbane.md) — Australia
+- [Sydney](cities/sydney.md) — Australia
+- [Melbourne](cities/melbourne.md) — Australia
+- [Perth](cities/perth.md) — Australia
+- [Adelaide](cities/adelaide.md) — Australia
+- [Hobart](cities/hobart.md) — Australia
+- [Darwin](cities/darwin.md) — Australia
+- [Canberra](cities/canberra.md) — Australia
+- [Cairns](cities/cairns.md) — Australia
+- [Geraldton](cities/geraldton.md) — Australia
+- [Auckland](cities/auckland.md) — New Zealand
+- [Singapore](cities/singapore.md) — Singapore
+- [Tokyo](cities/tokyo.md) — Japan
+- [London](cities/london.md) — United Kingdom
+- [Paris](cities/paris.md) — France
+- [New York](cities/new-york.md) — United States
+
+## Related
+
+- [Global Knowledge](../README.md)
+- [uPlace geography standard](../standards/UPLACE-GEOGRAPHY-STANDARD.md)
+- [Navigation](../navigation/README.md)
+- [General Knowledge](../general/README.md)

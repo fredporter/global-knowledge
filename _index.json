@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 282,
+  "total_entries": 311,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -84,8 +84,8 @@
         "readme"
       ],
       "personal": false,
-      "bytes": 2488,
-      "sha256": "cc8c2feb203bed6c9d6d71fce2bd6272cb2ddfe6e25f0c69c06fb4ad2c7df7e2"
+      "bytes": 2548,
+      "sha256": "3e4e8c8043c89a6f4a389cb8b1870cdf26a3f6667b83f70ba5187f9e792cc262"
     },
     {
       "path": "communication/README.md",
@@ -894,6 +894,123 @@
       "sha256": "711ef56b9cdab71c8b52fe3c6fee894eedfca5301257f8544d65d8022581ffca"
     },
     {
+      "path": "general/README.md",
+      "uid": "",
+      "title": "General Knowledge",
+      "tags": [
+        "knowledge",
+        "general",
+        "index"
+      ],
+      "personal": false,
+      "bytes": 824,
+      "sha256": "7f84c3b7cb2ce5c3c9fe3629d55481351dc36d888b32a02f83f37840c34c968f"
+    },
+    {
+      "path": "general/arts-and-culture.md",
+      "uid": "",
+      "title": "Arts And Culture",
+      "tags": [
+        "knowledge",
+        "general",
+        "arts-and-culture"
+      ],
+      "personal": false,
+      "bytes": 567,
+      "sha256": "bbd2d707806de4c985dc9e83667f02f29cd4bcb5ccc0b7ff85e3d3cccee9f603"
+    },
+    {
+      "path": "general/earth-and-space.md",
+      "uid": "",
+      "title": "Earth And Space",
+      "tags": [
+        "knowledge",
+        "general",
+        "earth-and-space"
+      ],
+      "personal": false,
+      "bytes": 546,
+      "sha256": "38e5e1bb7bf1f37fbca8f09a40962cce467ed09d69f4de2bc24c8e0f3ddd3bd2"
+    },
+    {
+      "path": "general/history.md",
+      "uid": "",
+      "title": "History",
+      "tags": [
+        "knowledge",
+        "general",
+        "history"
+      ],
+      "personal": false,
+      "bytes": 521,
+      "sha256": "eeb6af2559037bb5123b9238818456c054bd3c0f898c86764ed62b69edd107a9"
+    },
+    {
+      "path": "general/human-body.md",
+      "uid": "",
+      "title": "Human Body",
+      "tags": [
+        "knowledge",
+        "general",
+        "human-body"
+      ],
+      "personal": false,
+      "bytes": 486,
+      "sha256": "4bcf98104d836d19b6895f3f62cf7ca7a422cbb5be6f7eab7f203f91ccd2d8dd"
+    },
+    {
+      "path": "general/inventions-and-technology.md",
+      "uid": "",
+      "title": "Inventions And Technology",
+      "tags": [
+        "knowledge",
+        "general",
+        "inventions-and-technology"
+      ],
+      "personal": false,
+      "bytes": 541,
+      "sha256": "71a97e1312f11f33ae36571a88df301c23b4a56c4a9f41c0d4ac77711af63bff"
+    },
+    {
+      "path": "general/language-and-literature.md",
+      "uid": "",
+      "title": "Language And Literature",
+      "tags": [
+        "knowledge",
+        "general",
+        "language-and-literature"
+      ],
+      "personal": false,
+      "bytes": 550,
+      "sha256": "81465481d99a02878b5343ceeae706f50f34e3847e32296403c849e993a6de77"
+    },
+    {
+      "path": "general/mathematics.md",
+      "uid": "",
+      "title": "Mathematics",
+      "tags": [
+        "knowledge",
+        "general",
+        "mathematics"
+      ],
+      "personal": false,
+      "bytes": 487,
+      "sha256": "7f205179d5d0d426b1643d857669f625428512ed78ebf34e3e1a57a6a1410572"
+    },
+    {
+      "path": "general/science.md",
+      "uid": "",
+      "title": "Science",
+      "tags": [
+        "knowledge",
+        "general",
+        "science"
+      ],
+      "personal": false,
+      "bytes": 591,
+      "sha256": "440bd52b15ab9fd3dbd6b9968669c53dc59b7d02d6891830b4d2a53e0d01ed13"
+    },
+    {
       "path": "learn/README.md",
       "uid": "",
       "title": "Learn",
@@ -1694,6 +1811,270 @@
       "sha256": "94d76a1b3f0a16bd81a7ae8a717efc62acdf92315ceb21287e836ec79e2d1d9c"
     },
     {
+      "path": "places/README.md",
+      "uid": "",
+      "title": "Places",
+      "tags": [
+        "knowledge",
+        "places",
+        "index"
+      ],
+      "personal": false,
+      "bytes": 1345,
+      "sha256": "8c3b438f4dee8e7443a0a9d010da89efc6cf9dab55101df4c19e896ce67ebf57"
+    },
+    {
+      "path": "places/australia.md",
+      "uid": "",
+      "title": "Australia",
+      "tags": [
+        "knowledge",
+        "places",
+        "country",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 635,
+      "sha256": "d5e3624945f6e2583e4ad156054a91b259a76e093262e1171bf529f68e6abb56"
+    },
+    {
+      "path": "places/cities/adelaide.md",
+      "uid": "",
+      "title": "Adelaide",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 453,
+      "sha256": "c303e45de98c58741ebd03dc97a7dedfee7e13375c954406655de7737ee267d8"
+    },
+    {
+      "path": "places/cities/auckland.md",
+      "uid": "",
+      "title": "Auckland",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "new-zealand"
+      ],
+      "personal": false,
+      "bytes": 455,
+      "sha256": "c1b957912df3456cc5b4818557bea22a9973e84a0fb6f3d34e8a702a55b03650"
+    },
+    {
+      "path": "places/cities/brisbane.md",
+      "uid": "",
+      "title": "Brisbane",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 448,
+      "sha256": "4dae0eae2f65118391c3939554d089e2f04707208a54e04140f3916172ef6620"
+    },
+    {
+      "path": "places/cities/cairns.md",
+      "uid": "",
+      "title": "Cairns",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 441,
+      "sha256": "8f84dfb0dcc2cad2277df6dab199b3532d287ee0e16486cd86cc824b54a31942"
+    },
+    {
+      "path": "places/cities/canberra.md",
+      "uid": "",
+      "title": "Canberra",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 462,
+      "sha256": "92d9390cc478e29f727100e1ece7925fa4e334bc702441e386b5f2b39f8fce45"
+    },
+    {
+      "path": "places/cities/darwin.md",
+      "uid": "",
+      "title": "Darwin",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 448,
+      "sha256": "cc880139d5658af2a5eda4cc5941378a72e21df1e4c8926983dd9ee27272b6b2"
+    },
+    {
+      "path": "places/cities/geraldton.md",
+      "uid": "",
+      "title": "Geraldton",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 455,
+      "sha256": "948956ce90e952097bba5ec3c4a70b236ef7dbcd95f8fb9739b2b9dbef84a87a"
+    },
+    {
+      "path": "places/cities/hobart.md",
+      "uid": "",
+      "title": "Hobart",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 438,
+      "sha256": "314a5099843f7599f393a9ed95d60cd20725f97c0095df557e283d271a2d31f3"
+    },
+    {
+      "path": "places/cities/london.md",
+      "uid": "",
+      "title": "London",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "united-kingdom"
+      ],
+      "personal": false,
+      "bytes": 442,
+      "sha256": "3105f0bfaa98d49f81247eceb6676896fe60a15bb164d740ca4262be6e5d4e64"
+    },
+    {
+      "path": "places/cities/melbourne.md",
+      "uid": "",
+      "title": "Melbourne",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 450,
+      "sha256": "8c7bd174f1949c7c8a53c2ccab6bba02fd1589165439a87087191de4ddc77859"
+    },
+    {
+      "path": "places/cities/new-york.md",
+      "uid": "",
+      "title": "New York",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "united-states"
+      ],
+      "personal": false,
+      "bytes": 450,
+      "sha256": "04d18bb26874370547fa2c25cdb1385281c75a54b3f7e27c650b8d4f26bb5d59"
+    },
+    {
+      "path": "places/cities/paris.md",
+      "uid": "",
+      "title": "Paris",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "france"
+      ],
+      "personal": false,
+      "bytes": 427,
+      "sha256": "4cd2ac525ea2c445923a9eec82c35b2a057899b773fec3058a8db79825a5a2f4"
+    },
+    {
+      "path": "places/cities/perth.md",
+      "uid": "",
+      "title": "Perth",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 443,
+      "sha256": "d2da3b98a4fdebdc84ae216cb13082a45c1e49786fdbecc62ec12711f0e4e8b3"
+    },
+    {
+      "path": "places/cities/singapore.md",
+      "uid": "",
+      "title": "Singapore",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "singapore"
+      ],
+      "personal": false,
+      "bytes": 438,
+      "sha256": "af67b307fe05ee4ba3c061b1a85bd3ca71cbee862dac2ab72c7d3dfe8974af14"
+    },
+    {
+      "path": "places/cities/sydney.md",
+      "uid": "",
+      "title": "Sydney",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 445,
+      "sha256": "65378065d86fcaa40471bcdfc1a59f997d96065a4ca6b997976e4cca763b18e9"
+    },
+    {
+      "path": "places/cities/tokyo.md",
+      "uid": "",
+      "title": "Tokyo",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "japan"
+      ],
+      "personal": false,
+      "bytes": 417,
+      "sha256": "d8aabdab2ce0d61afdf3d201ac7a44f58c67c170ff521c0b00c76b98af2a1fd3"
+    },
+    {
+      "path": "places/world.md",
+      "uid": "",
+      "title": "World",
+      "tags": [
+        "knowledge",
+        "places",
+        "world"
+      ],
+      "personal": false,
+      "bytes": 418,
+      "sha256": "f80fec1684eb320221c7b6c7c3726a2984aaeca41ce2d7c50dc32059f9472af4"
+    },
+    {
       "path": "reference/README.md",
       "uid": "udos-guide-reference-20260129220000-UTC-L300AB23",
       "title": "Reference & Data",
@@ -2475,8 +2856,22 @@
         "index"
       ],
       "personal": false,
-      "bytes": 1015,
-      "sha256": "19e4103923e2179f244fb2ce4bd37a38384d63accce19f307712e3be7620f448"
+      "bytes": 1076,
+      "sha256": "5e555e689196835394603943ef9d50c8ffb4adf90f51a5bc8eef3db6242a5f2f"
+    },
+    {
+      "path": "standards/UPLACE-GEOGRAPHY-STANDARD.md",
+      "uid": "",
+      "title": "uPlace geography standard",
+      "tags": [
+        "knowledge",
+        "standards",
+        "places",
+        "uplace"
+      ],
+      "personal": false,
+      "bytes": 1317,
+      "sha256": "5b0d3fd719213105d12e3d25b2a4819973771401368c45a11ac1e26b1ca972a5"
     },
     {
       "path": "standards/USX-STYLE-SPEC.md",

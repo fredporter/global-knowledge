@@ -1,0 +1,168 @@
+{
+  "schema": "uplace-seed/1",
+  "coordinate_system": "WGS84",
+  "order": "lat,lon in prose; lon,lat in GeoJSON",
+  "note": "Seed data: coordinates are city-centre approximations for mapping and linking; verify before navigation use.",
+  "places": [
+    {
+      "uid": "place-brisbane",
+      "name": "Brisbane",
+      "type": "city",
+      "country": "Australia",
+      "region": "Queensland",
+      "lat": -27.4698,
+      "lon": 153.0251,
+      "timezone": "Australia/Brisbane"
+    },
+    {
+      "uid": "place-sydney",
+      "name": "Sydney",
+      "type": "city",
+      "country": "Australia",
+      "region": "New South Wales",
+      "lat": -33.8688,
+      "lon": 151.2093,
+      "timezone": "Australia/Sydney"
+    },
+    {
+      "uid": "place-melbourne",
+      "name": "Melbourne",
+      "type": "city",
+      "country": "Australia",
+      "region": "Victoria",
+      "lat": -37.8136,
+      "lon": 144.9631,
+      "timezone": "Australia/Melbourne"
+    },
+    {
+      "uid": "place-perth",
+      "name": "Perth",
+      "type": "city",
+      "country": "Australia",
+      "region": "Western Australia",
+      "lat": -31.9505,
+      "lon": 115.8605,
+      "timezone": "Australia/Perth"
+    },
+    {
+      "uid": "place-adelaide",
+      "name": "Adelaide",
+      "type": "city",
+      "country": "Australia",
+      "region": "South Australia",
+      "lat": -34.9285,
+      "lon": 138.6007,
+      "timezone": "Australia/Adelaide"
+    },
+    {
+      "uid": "place-hobart",
+      "name": "Hobart",
+      "type": "city",
+      "country": "Australia",
+      "region": "Tasmania",
+      "lat": -42.8821,
+      "lon": 147.3272,
+      "timezone": "Australia/Hobart"
+    },
+    {
+      "uid": "place-darwin",
+      "name": "Darwin",
+      "type": "city",
+      "country": "Australia",
+      "region": "Northern Territory",
+      "lat": -12.4634,
+      "lon": 130.8456,
+      "timezone": "Australia/Darwin"
+    },
+    {
+      "uid": "place-canberra",
+      "name": "Canberra",
+      "type": "city",
+      "country": "Australia",
+      "region": "Australian Capital Territory",
+      "lat": -35.2809,
+      "lon": 149.13,
+      "timezone": "Australia/Sydney"
+    },
+    {
+      "uid": "place-cairns",
+      "name": "Cairns",
+      "type": "city",
+      "country": "Australia",
+      "region": "Queensland",
+      "lat": -16.9203,
+      "lon": 145.771,
+      "timezone": "Australia/Brisbane"
+    },
+    {
+      "uid": "place-geraldton",
+      "name": "Geraldton",
+      "type": "city",
+      "country": "Australia",
+      "region": "Western Australia",
+      "lat": -28.7774,
+      "lon": 114.6149,
+      "timezone": "Australia/Perth"
+    },
+    {
+      "uid": "place-auckland",
+      "name": "Auckland",
+      "type": "city",
+      "country": "New Zealand",
+      "region": "Auckland Region",
+      "lat": -36.8485,
+      "lon": 174.7633,
+      "timezone": "Pacific/Auckland"
+    },
+    {
+      "uid": "place-singapore",
+      "name": "Singapore",
+      "type": "city",
+      "country": "Singapore",
+      "region": "",
+      "lat": 1.3521,
+      "lon": 103.8198,
+      "timezone": "Asia/Singapore"
+    },
+    {
+      "uid": "place-tokyo",
+      "name": "Tokyo",
+      "type": "city",
+      "country": "Japan",
+      "region": "Kanto",
+      "lat": 35.6762,
+      "lon": 139.6503,
+      "timezone": "Asia/Tokyo"
+    },
+    {
+      "uid": "place-london",
+      "name": "London",
+      "type": "city",
+      "country": "United Kingdom",
+      "region": "England",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "timezone": "Europe/London"
+    },
+    {
+      "uid": "place-paris",
+      "name": "Paris",
+      "type": "city",
+      "country": "France",
+      "region": "Ile-de-France",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "timezone": "Europe/Paris"
+    },
+    {
+      "uid": "place-new-york",
+      "name": "New York",
+      "type": "city",
+      "country": "United States",
+      "region": "New York",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "timezone": "America/New_York"
+    }
+  ]
+}

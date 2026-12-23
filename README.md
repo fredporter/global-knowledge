@@ -23,6 +23,8 @@ Published documents must pass the privacy and feed gate in the [layering and con
 
 ## Shelves
 
+- [General](general/README.md)
+- [Places](places/README.md)
 - [Communication](communication/README.md)
 - [Datasets](datasets/README.md)
 - [Fire](fire/README.md)
