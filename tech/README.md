@@ -201,3 +201,5 @@ DEVICE LIST              # All devices
 ---
 
 *Part of uDOS Knowledge Bank v1.0.2.0*
+
+- [uCode manual](ucode-manual.md)

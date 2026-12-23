@@ -11,6 +11,12 @@ Mapped geography: continents, countries, regions, cities and named places, seede
 
 - [World](world.md)
 - [Australia](australia.md)
+- [New Zealand](new-zealand.md)
+- [Japan](japan.md)
+- [Singapore](singapore.md)
+- [United Kingdom](united-kingdom.md)
+- [France](france.md)
+- [United States](united-states.md)
 
 ## Seed cities
 

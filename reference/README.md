@@ -47,3 +47,5 @@ Tool making, maintenance, and usage.
 ## Tier: Public (Tier 4)
 
 Tool knowledge empowers self-sufficiency - shared freely.
+
+- [Device library](device-library.md)

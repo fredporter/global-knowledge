@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 311,
+  "total_entries": 323,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -84,8 +84,8 @@
         "readme"
       ],
       "personal": false,
-      "bytes": 2548,
-      "sha256": "3e4e8c8043c89a6f4a389cb8b1870cdf26a3f6667b83f70ba5187f9e792cc262"
+      "bytes": 2581,
+      "sha256": "c458ad595cae4bb9457a0b575fb15543d5742234ddc64d7193bfc618c0269706"
     },
     {
       "path": "communication/README.md",
@@ -318,6 +318,19 @@
       "personal": false,
       "bytes": 1331,
       "sha256": "f9253980a1c09963ed49412d9a85cdb209cd35c09a9b1c41196384e24f39ce19"
+    },
+    {
+      "path": "elements/README.md",
+      "uid": "",
+      "title": "Elements",
+      "tags": [
+        "knowledge",
+        "elements",
+        "index"
+      ],
+      "personal": false,
+      "bytes": 395,
+      "sha256": "d6472098734f4f68ce26eb8b2da349238e4fbd06cd346efd0be3dddec5e3bf2f"
     },
     {
       "path": "fire/README.md",
@@ -929,8 +942,8 @@
         "earth-and-space"
       ],
       "personal": false,
-      "bytes": 546,
-      "sha256": "38e5e1bb7bf1f37fbca8f09a40962cce467ed09d69f4de2bc24c8e0f3ddd3bd2"
+      "bytes": 925,
+      "sha256": "b7d66688e66530012a83777ed279e91816ee1e31aab25642a4521d0639f3957e"
     },
     {
       "path": "general/history.md",
@@ -1007,8 +1020,8 @@
         "science"
       ],
       "personal": false,
-      "bytes": 591,
-      "sha256": "440bd52b15ab9fd3dbd6b9968669c53dc59b7d02d6891830b4d2a53e0d01ed13"
+      "bytes": 993,
+      "sha256": "8dc572a003a44b3fb3893b27e94bc0b6eae991eba3f4f177dc170e47955adf05"
     },
     {
       "path": "learn/README.md",
@@ -1820,8 +1833,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 1345,
-      "sha256": "8c3b438f4dee8e7443a0a9d010da89efc6cf9dab55101df4c19e896ce67ebf57"
+      "bytes": 1521,
+      "sha256": "876c332241d9ba1e882e840dc243e87d5c8d2cf83dc7ca81a2709fcc64ac4344"
     },
     {
       "path": "places/australia.md",
@@ -2062,6 +2075,90 @@
       "sha256": "d8aabdab2ce0d61afdf3d201ac7a44f58c67c170ff521c0b00c76b98af2a1fd3"
     },
     {
+      "path": "places/france.md",
+      "uid": "",
+      "title": "France",
+      "tags": [
+        "knowledge",
+        "places",
+        "country",
+        "france"
+      ],
+      "personal": false,
+      "bytes": 345,
+      "sha256": "9f8559be7d7d1b8bc9c2ca6e343c06e5155c91a09c58a1d1953eb262d27f7a10"
+    },
+    {
+      "path": "places/japan.md",
+      "uid": "",
+      "title": "Japan",
+      "tags": [
+        "knowledge",
+        "places",
+        "country",
+        "japan"
+      ],
+      "personal": false,
+      "bytes": 340,
+      "sha256": "ee64c9f9cd71c4608fb6572578ab27370d615717683e87c814fc3934ed93bb0b"
+    },
+    {
+      "path": "places/new-zealand.md",
+      "uid": "",
+      "title": "New Zealand",
+      "tags": [
+        "knowledge",
+        "places",
+        "country",
+        "new-zealand"
+      ],
+      "personal": false,
+      "bytes": 372,
+      "sha256": "f751170c417a0be72b8fdc10b9cf35c7fb1027270b6c83718bbfd4e5de8d97c8"
+    },
+    {
+      "path": "places/singapore.md",
+      "uid": "",
+      "title": "Singapore",
+      "tags": [
+        "knowledge",
+        "places",
+        "country",
+        "singapore"
+      ],
+      "personal": false,
+      "bytes": 364,
+      "sha256": "4d54d05e19501dfa19bdae549a7971df8268db95de8a190e6345fde77cecc77f"
+    },
+    {
+      "path": "places/united-kingdom.md",
+      "uid": "",
+      "title": "United Kingdom",
+      "tags": [
+        "knowledge",
+        "places",
+        "country",
+        "united-kingdom"
+      ],
+      "personal": false,
+      "bytes": 372,
+      "sha256": "6613ede27edf733fc84d35274d0a2066731796e95375757be69a43474cb225c6"
+    },
+    {
+      "path": "places/united-states.md",
+      "uid": "",
+      "title": "United States",
+      "tags": [
+        "knowledge",
+        "places",
+        "country",
+        "united-states"
+      ],
+      "personal": false,
+      "bytes": 390,
+      "sha256": "fb201cbc0f8486452775c1c7381838aa17d78e8c1d4dd89efcc1b2670464e7a8"
+    },
+    {
       "path": "places/world.md",
       "uid": "",
       "title": "World",
@@ -2084,8 +2181,8 @@
         "reference"
       ],
       "personal": false,
-      "bytes": 1194,
-      "sha256": "144f11c7f7267f7ef5b0d6dbdc699eac8e88d709397c737f8c92f64ab732a862"
+      "bytes": 1233,
+      "sha256": "4f9a9f28d87d303061a7bfe0da70df7f82daaed47b669efdc472ce726cce42e2"
     },
     {
       "path": "reference/astrogeography.md",
@@ -2172,6 +2269,19 @@
       "personal": false,
       "bytes": 5695,
       "sha256": "478c9c87f0d987ce4a37f7459864fecf185444bd3fcbf2cf6a325a4aa14d7d47"
+    },
+    {
+      "path": "reference/device-library.md",
+      "uid": "",
+      "title": "Device library",
+      "tags": [
+        "knowledge",
+        "reference",
+        "devices"
+      ],
+      "personal": false,
+      "bytes": 653,
+      "sha256": "658c7db47a95b47d920317fc8a5a87f89da7f8693373eb45a0f76caf0a598423"
     },
     {
       "path": "reference/edible-plants-australia.md",
@@ -3262,8 +3372,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 8119,
-      "sha256": "9cc6459d5302cbde545e6f2a8cf0b72d5c6331a8f7d55531de7e5d105b7c8a47"
+      "bytes": 8154,
+      "sha256": "8b20a871cb145041c93a43db20e7224bfd8785c8069d5741f5cbf6bd388ee973"
     },
     {
       "path": "tech/control-flow.md",
@@ -3657,6 +3767,20 @@
       "sha256": "f4aa5af2ed1706a70bf7e7af5cb7749d65e5778fbb4b45a8e4346ac69424107e"
     },
     {
+      "path": "tech/ucode-manual.md",
+      "uid": "",
+      "title": "uCode manual",
+      "tags": [
+        "knowledge",
+        "tech",
+        "ucode",
+        "manual"
+      ],
+      "personal": false,
+      "bytes": 558,
+      "sha256": "506bb6f7ee86c729eca3fc1960d6955fad078c950fe21f24b9bc27da06a7f3fb"
+    },
+    {
       "path": "tech/ucode-mini-game.md",
       "uid": "udos-guide-tech-20260130173000-UTC-L300AB22",
       "title": "uCODE Mini-Game: Guess the Number",
@@ -3681,6 +3805,45 @@
       "personal": false,
       "bytes": 7677,
       "sha256": "86bedab2e196c198273de33670ba0d6a76d372e518ed822cd3f07c13b513a126"
+    },
+    {
+      "path": "teletext/README.md",
+      "uid": "",
+      "title": "Teletext",
+      "tags": [
+        "knowledge",
+        "teletext",
+        "index"
+      ],
+      "personal": false,
+      "bytes": 360,
+      "sha256": "3203da4032d07b583615dad192631d626431f577cc4e03f0e34462b36799a337"
+    },
+    {
+      "path": "teletext/page-craft.md",
+      "uid": "",
+      "title": "Teletext page craft",
+      "tags": [
+        "knowledge",
+        "teletext",
+        "craft"
+      ],
+      "personal": false,
+      "bytes": 318,
+      "sha256": "1f14f5402e044cbf4dcfdf599fb192ae1db31b974429c60c09e03e37dbf262a8"
+    },
+    {
+      "path": "teletext/patterns.md",
+      "uid": "",
+      "title": "Teletext patterns",
+      "tags": [
+        "knowledge",
+        "teletext",
+        "patterns"
+      ],
+      "personal": false,
+      "bytes": 482,
+      "sha256": "23cb2ce64547dc6b4854d37ae54e769ca7ba79db3379a4b33641c8b15d23997c"
     },
     {
       "path": "water/README.md",
