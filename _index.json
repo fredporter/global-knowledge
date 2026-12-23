@@ -3406,15 +3406,16 @@
     {
       "path": "tech/control-flow.md",
       "uid": "udos-guide-tech-20260129131100-UTC-L300AB75",
-      "title": "Control Flow Patterns in uCODE",
+      "title": "Control Flow in uCode",
       "tags": [
-        "guide",
         "knowledge",
-        "tech"
+        "tech",
+        "ucode",
+        "programming"
       ],
       "personal": false,
-      "bytes": 15362,
-      "sha256": "98eb562dd10f031a389ed4cb1341f7656154066d632e1fccc21d9035f4243a23"
+      "bytes": 7701,
+      "sha256": "76f22e06f12792e2a61827f8587ee0788e87f89ed9f2e601dae9509fdb13cdc2"
     },
     {
       "path": "tech/daily-automation.md",

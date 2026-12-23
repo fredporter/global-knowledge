@@ -1,615 +1,229 @@
 ---
 uid: udos-guide-tech-20260129131100-UTC-L300AB75
-title: Control Flow Patterns in uCODE
-tags: [guide, knowledge, tech]
+title: Control Flow in uCode
+tags: [knowledge, tech, ucode, programming]
 status: living
-updated: 2026-01-30
-spec: wiki_spec_obsidian.md
-authoring-rules:
-- Knowledge guides use 'guide' tag
-- Content organized by technique/category
-- File-based, offline-first
+updated: 2026-12-24
 personal: false
 ---
-
-> **Canonical source:** `~/Code/uCode/docs/uCode-User-Manual.md` §4 (BASIC Fundamentals)
-> and `~/Code/uCode/docs/manual/02-control-flow.md`.
-> uCode is the tech stack for this knowledge base — see [README.md](README.md).
-
-
-
-# Control Flow Patterns in uCODE
-
-**Category:** Programming Fundamentals
-**Difficulty:** Beginner
-**Time:** 15 minutes
-**Tier:** Medium (60×40)
-
----
-
-## Overview
-
-Control flow determines the order in which code executes. Master these patterns to build logic into your uCODE programs.
-
-**Progress:** ████████░░ **80% Essential**
-
----
-
-## If-Else Statement
-
-### Syntax
-
-```
-IF <condition> THEN
-    <action>
-ELSE
-    <action>
-END
-```
-
-### Flow Diagram
-
-```
-         START
-           │
-           ▼
-    ┌──────────────┐
-    │  CONDITION?  │
-    └──────┬───────┘
-           │
-      ┌────┴────┐
-      │         │
-     YES       NO
-      │         │
-      ▼         ▼
-  ┌──────┐  ┌──────┐
-  │ THEN │  │ ELSE │
-  │ CODE │  │ CODE │
-  └───┬──┘  └───┬──┘
-      │         │
-      └────┬────┘
-           ▼
-          END
-```
-
-### Example: Temperature Check
-
-```
-# Check temperature and advise action
-IF temp > 30 THEN
-    [ASSISTANT|ASK*It's hot! Stay hydrated]
-ELSE IF temp > 20 THEN
-    [ASSISTANT|ASK*Pleasant weather]
-ELSE IF temp > 10 THEN
-    [ASSISTANT|ASK*Cool. Bring a jacket]
-ELSE
-    [ASSISTANT|ASK*It's cold! Bundle up]
-END
-```
-
-### Truth Table
-
-```
-╔═══════════╦═══════╦═══════╦═══════╦═══════╗
-║ Temp      ║  >30  ║ 20-30 ║ 10-20 ║  <10  ║
-╠═══════════╬═══════╬═══════╬═══════╬═══════╣
-║ Output    ║  Hot  ║ Pleas ║  Cool ║ Cold  ║
-║ Action    ║ ████  ║ ███   ║ ██    ║ █     ║
-╚═══════════╩═══════╩═══════╩═══════╩═══════╝
-
-Action intensity: ████ Critical, ███ Moderate, ██ Minor, █ Minimal
-```
-
-### Decision Path Flowchart
-
-```diagram flowchart
-START: Need to choose between multiple conditions?
-STEP: Use IF-ELSE for 2-3 branches (simple decisions)
-STEP: Use SWITCH for 4+ branches (menu-style selection)
-STEP: Nest IF statements for complex multi-factor logic
-END: Execute appropriate code path
-```
-
----
-
-## While Loop
-
-### Syntax
-
-```
-WHILE <condition>
-    <action>
-    <update>
-END
-```
-
-### Flow Diagram
-
-```
-      START
-        │
-        ▼
-    ┌───────────┐
-┌───│ CONDITION?│
-│   └─────┬─────┘
-│         │
-│        YES
-│         │
-│         ▼
-│    ┌─────────┐
-│    │  LOOP   │
-│    │  BODY   │
-│    └────┬────┘
-│         │
-│         ▼
-│    ┌─────────┐
-│    │ UPDATE  │
-│    └────┬────┘
-│         │
-└─────────┘
-         │
-        NO
-         ▼
-        END
-```
-
-### Example: Countdown Timer
-
-```
-# Countdown from 10
-counter = 10
-
-WHILE counter > 0
-    [MEMORY|WRITE*countdown*Counter: {counter}]
-    counter = counter - 1
-END
-
-[MEMORY|WRITE*countdown*Blast off!]
-```
-
-### Loop Iterations Visual
-
-```
-Iteration:  1    2    3    4    5    6    7    8    9   10
-Counter:   10    9    8    7    6    5    4    3    2    1
-Progress:  █    ██   ███  ████ █████████████████████████████
-
-Loop continues while counter > 0
-```
-
----
-
-## For Loop
-
-### Syntax
-
-```
-FOR variable FROM start TO end
-    <action>
-END
-```
-
-### Flow Diagram
-
-```
-         START
-           │
-           ▼
-    ┌──────────────┐
-    │ INIT COUNTER │
-    │  i = start   │
-    └──────┬───────┘
-           │
-           ▼
-    ┌──────────────┐
-┌───│ i <= end?    │
-│   └──────┬───────┘
-│          │
-│         YES
-│          │
-│          ▼
-│   ┌──────────────┐
-│   │  LOOP BODY   │
-│   └──────┬───────┘
-│          │
-│          ▼
-│   ┌──────────────┐
-│   │  i = i + 1   │
-│   └──────┬───────┘
-│          │
-└──────────┘
-          │
-         NO
-          ▼
-         END
-```
-
-### Example: Generate List
-
-```
-# Create numbered list of tasks
-FOR i FROM 1 TO 5
-    [MEMORY|WRITE*tasks*Task {i}: Complete step {i}]
-END
-```
-
-### Iteration Tracker
-
-```
-╔══════╦═══════════════════════════════════╗
-║  i   ║ Action                            ║
-╠══════╬═══════════════════════════════════╣
-║  1   ║ █ Write "Task 1"                  ║
-║  2   ║ ██ Write "Task 2"                 ║
-║  3   ║ ███ Write "Task 3"                ║
-║  4   ║ ████ Write "Task 4"               ║
-║  5   ║ █████ Write "Task 5"              ║
-╚══════╩═══════════════════════════════════╝
-
-Completion: █████ 100%
-```
-
-### Loop Selection Flowchart
-
-```diagram flowchart
-START: Need to repeat code?
-STEP: Know exact number of iterations? → Use FOR loop
-STEP: Repeat while condition true? → Use WHILE loop
-STEP: Need to check condition after first run? → Use DO-WHILE loop
-STEP: Iterating over collection? → Use FOR-EACH loop
-END: Choose appropriate loop structure
-```
-
----
-
-## Switch/Case Statement
-
-### Syntax
-
-```
-SWITCH <variable>
-    CASE value1:
-        <action>
-    CASE value2:
-        <action>
-    DEFAULT:
-        <action>
-END
-```
-
-### Flow Diagram
-
-```
-         START
-           │
-           ▼
-    ┌──────────────┐
-    │   EVALUATE   │
-    │   VARIABLE   │
-    └──────┬───────┘
-           │
-    ┌──────┴──────────────┬──────────┐
-    │                     │          │
-    ▼                     ▼          ▼
-┌────────┐           ┌────────┐  ┌────────┐
-│ CASE 1 │           │ CASE 2 │  │DEFAULT │
-└───┬────┘           └───┬────┘  └───┬────┘
-    │                    │           │
-    └────────┬───────────┴───────────┘
-             ▼
-            END
-```
-
-### Example: TZONE Greeting
-
-```
-# Greet based on timezone
-SWITCH tzone
-    CASE "EST":
-        [ASSISTANT|ASK*Good morning, East Coast!]
-    CASE "PST":
-        [ASSISTANT|ASK*Hello, West Coast!]
-    CASE "GMT":
-        [ASSISTANT|ASK*Greetings from London!]
-    CASE "JST":
-        [ASSISTANT|ASK*こんにちは Tokyo!]
-    DEFAULT:
-        [ASSISTANT|ASK*Hello, world!]
-END
-```
-
-### Case Distribution
-
-```
-╔════════╦══════════════════════════════════════╗
-║ TZONE  ║ Frequency ████████░░ 80%             ║
-╠════════╬══════════════════════════════════════╣
-║ EST    ║ ████████████████████ 40%             ║
-║ PST    ║ ████████████ 24%                     ║
-║ GMT    ║ ████████ 16%                         ║
-║ JST    ║ ████ 8%                              ║
-║ OTHER  ║ ██████ 12%                           ║
-╚════════╩══════════════════════════════════════╝
-```
-
----
-
-## Break and Continue
-
-### Break Statement
-
-Exits loop immediately:
-
-```
-counter = 0
-WHILE counter < 100
-    counter = counter + 1
-    IF counter == 10 THEN
-        BREAK  # Exit at 10
-    END
-END
-```
-
-**Visual:**
-```
-Loop: 1→2→3→4→5→6→7→8→9→10 ⛔ BREAK
-      █ █ █ █ █ █ █ █ █ █
-                          └─ Exit here
-```
-
-### Continue Statement
-
-Skips to next iteration:
-
-```
-FOR i FROM 1 TO 10
-    IF i % 2 == 0 THEN
-        CONTINUE  # Skip even numbers
-    END
-    [MEMORY|WRITE*odds*Number: {i}]
-END
-```
-
-**Visual:**
-```
-Numbers: 1  2  3  4  5  6  7  8  9  10
-Output:  ✓  ⊘  ✓  ⊘  ✓  ⊘  ✓  ⊘  ✓  ⊘
-         │     │     │     │     │
-         └─────┴─────┴─────┴─────┴─ Odd only
-```
-
----
-
-## Nested Loops
-
-### Double Loop Pattern
-
-```
-FOR x FROM 1 TO 5
-    FOR y FROM 1 TO 5
-        [MEMORY|WRITE*grid*Cell ({x},{y})]
-    END
-END
-```
-
-### Grid Visualization
-
-```
-     y→  1    2    3    4    5
-x ┌─────────────────────────────┐
-│ │                             │
-1 │  █    █    █    █    █      │
-  │                             │
-2 │  █    █    █    █    █      │
-  │                             │
-3 │  █    █    █    █    █      │
-  │                             │
-4 │  █    █    █    █    █      │
-  │                             │
-5 │  █    █    █    █    █      │
-  │                             │
-  └─────────────────────────────┘
-
-Total cells: 5×5 = 25 iterations
-```
-
----
-
-## Guard Clauses
-
-### Pattern
-
-Exit early if conditions not met:
-
-```
-# Function with guards
-FUNCTION process_data(data)
-    IF data == NULL THEN
-        RETURN "Error: No data"
-    END
-
-    IF data.length == 0 THEN
-        RETURN "Error: Empty data"
-    END
-
-    IF data.length > 1000 THEN
-        RETURN "Error: Too much data"
-    END
-
-    # Process data here
-    RETURN "Success"
-END
-```
-
-### Guard Flow
-
-```
-         START
-           │
-           ▼
-    ┌──────────────┐
-    │  data NULL?  │──YES──┐
-    └──────┬───────┘       │
-           │NO              │
-           ▼                │
-    ┌──────────────┐       │
-    │  length==0?  │──YES──┤
-    └──────┬───────┘       │
-           │NO              │
-           ▼                │
-    ┌──────────────┐       │
-    │  length>1000?│──YES──┤
-    └──────┬───────┘       │
-           │NO              │
-           ▼                ▼
-    ┌──────────────┐  ┌─────────┐
-    │   PROCESS    │  │  ERROR  │
-    │     DATA     │  │  RETURN │
-    └──────┬───────┘  └────┬────┘
-           │               │
-           ▼               │
-    ┌──────────────┐       │
-    │   SUCCESS    │       │
-    └──────┬───────┘       │
-           │               │
-           └───────┬───────┘
-                   ▼
-                  END
-```
-
----
-
-## Best Practices
-
-### ✅ DO
-
-```
-✓ Use meaningful condition names
-✓ Keep loop bodies short (< 20 lines)
-✓ Avoid deep nesting (max 3 levels)
-✓ Use early returns (guard clauses)
-✓ Comment complex conditions
-```
-
-### ❌ DON'T
-
-```
-✗ Infinite loops without exit
-✗ Modify loop counter inside loop
-✗ Nest more than 3 loops deep
-✗ Use GOTO (if available)
-✗ Forget edge cases (0, null, empty)
-```
-
----
-
-## Performance Comparison
-
-```
-╔═══════════════╦════════╦═══════════╦══════════╗
-║ Pattern       ║ Speed  ║ Readability║ Use Case ║
-╠═══════════════╬════════╬═══════════╬══════════╣
-║ IF-ELSE       ║ ██████ ║ █████████ ║ Branches ║
-║ WHILE         ║ ██████ ║ ████████  ║ Unknown  ║
-║ FOR           ║ ██████ ║ █████████ ║ Count    ║
-║ SWITCH        ║ ██████ ║ ████████  ║ Multiple ║
-║ Nested        ║ ███    ║ ████      ║ Grids    ║
-╚═══════════════╩════════╩═══════════╩══════════╝
-
-████████ = Excellent, ██████ = Good, ████ = Fair, ██ = Poor
-```
-
----
-
-## Common Patterns
-
-### 1. Early Exit
-
-```
-IF error_condition THEN
-    RETURN error
-END
-# Continue normal flow
-```
-
-### 2. Loop Until Found
-
-```
-found = FALSE
-WHILE NOT found AND i < max
-    IF item_matches THEN
-        found = TRUE
-    END
-    i = i + 1
-END
-```
-
-### 3. Accumulator
-
-```
-total = 0
-FOR item IN list
-    total = total + item.value
-END
-```
-
-### 4. Filter
-
-```
-FOR item IN list
-    IF item.meets_criteria THEN
-        result.add(item)
-    END
-END
-```
-
----
-
-## Exercises
-
-### Exercise 1: FizzBuzz
-```
-# Print numbers 1-100
-# "Fizz" for multiples of 3
-# "Buzz" for multiples of 5
-# "FizzBuzz" for multiples of both
-```
-
-### Exercise 2: Fibonacci
-```
-# Generate first 10 Fibonacci numbers
-# 1, 1, 2, 3, 5, 8, 13, 21, 34, 55
-```
-
-### Exercise 3: Prime Numbers
-```
-# Find all prime numbers up to 100
-# Use nested loop with break
-```
-
----
-
-## Related Topics
-
-- **Variables:** `knowledge/skills/programming/ucode-basics/variables.md`
-- **Functions:** `knowledge/skills/programming/ucode-basics/functions.md`
-- **Arrays:** `knowledge/skills/programming/ucode-basics/arrays.md`
-- **Error Handling:** `knowledge/skills/programming/ucode-patterns/error-handling.md`
-
----
-
-## Summary
-
-**Key Takeaways:**
-- IF-ELSE for decisions
-- WHILE for unknown iterations
-- FOR for known counts
-- SWITCH for multiple cases
-- Guards for early exits
-- Avoid deep nesting
-
-**Practice:** ████████░░ **80% Complete**
-
----
-
-**Next:** [Functions and Procedures](functions.md), then [Variable Scope](scope.md)
+# Control Flow in uCode
+
+Control flow is the order a program's statements run in: straight
+down by default, branching when a decision is needed, and looping
+when work repeats. In uCode, programs are BBC BASIC, so the
+structured constructs are `IF … THEN … ELSE … ENDIF`,
+`FOR … NEXT`, `REPEAT … UNTIL` and `WHILE … ENDWHILE` — there is
+no `SWITCH`, `BREAK`, `CONTINUE` or bare `END`-closes-everything
+syntax. See [variables](variables.md) for the values these
+constructs test and update.
+
+> Canonical source: the uCode manual, Part 2 "Flow of Control,
+> Loops & Logic" and the User Manual §4 (BASIC Fundamentals), in
+> the uCode repo. This page is the knowledge-bank summary; the
+> manual wins any disagreement. Earlier editions of this page
+> taught a non-canonical `SWITCH`/`CASE`, `FOR … FROM`, `BREAK` /
+> `CONTINUE` and `FUNCTION … RETURN` syntax, with invented
+> `[ASSISTANT|…]` / `[MEMORY|…]` calls; none of that runs in
+> uCode and it has been removed.
+
+## Decisions: IF … THEN … ELSE … ENDIF
+
+```bbcbasic
+10 INPUT "Enter player health (0-100): ", hp%
+20 IF hp% <= 0 THEN
+30   PRINT "Player has fallen! Game Over."
+40 ELSE
+50   PRINT "Player survives with "; hp%; " HP remaining."
+60 ENDIF
+```
+
+The multi-line form closes with `ENDIF`, not `END` — `END` stops
+the whole program. A short decision fits on one line with no
+`ENDIF`: `IF hp% <= 0 THEN PRINT "Game Over" ELSE PRINT "Alive"`.
+
+Equality is a single `=`, as in `IF score% = 100 THEN …`; `==`
+is not BBC BASIC. The full operator set:
+
+| Operator | Meaning | Example |
+|---|---|---|
+| `=` | Equal to | `IF score% = 100` |
+| `<>` | Not equal to | `IF name$ <> ""` |
+| `<` / `>` | Less than / greater than | `IF x% < 0 OR x% > 39` |
+| `<=` / `>=` | Less/greater than or equal | `IF level% >= 5` |
+| `AND` | Both true | `IF hp% > 0 AND mana% > 10` |
+| `OR` | Either true | `IF key$ = "Q" OR key$ = "q"` |
+| `NOT` | Negation | `IF NOT game_over%` |
+
+A flag is an integer used as true/false (see
+[variables](variables.md)), so `IF found% THEN …` tests it
+directly — there is no separate boolean type and no `TRUE` /
+`FALSE` literal to assign.
+
+### Choosing between several branches
+
+There is no `SWITCH`/`CASE` in the manual's construct set. A
+menu or a graded result is a chain of nested `IF`s in the `ELSE`
+branch, each level closing with its own `ENDIF`:
+
+```bbcbasic
+10 INPUT "Temperature: ", temp
+20 IF temp > 30 THEN
+30   PRINT "Hot. Stay hydrated."
+40 ELSE
+50   IF temp > 20 THEN
+60     PRINT "Pleasant weather."
+70   ELSE
+80     IF temp > 10 THEN
+90       PRINT "Cool. Bring a jacket."
+100    ELSE
+110      PRINT "Cold. Bundle up."
+120    ENDIF
+130  ENDIF
+140 ENDIF
+```
+
+Indent each level so the nesting — and which `ENDIF` closes
+which `IF` — can be read at a glance. Order the tests from the
+most specific bound downwards, as above; a test placed after a
+wider one that already catches its cases never runs.
+
+## Counted loops: FOR … NEXT
+
+When the number of repetitions is known in advance:
+
+```bbcbasic
+10 REM Print the 7 times table
+20 FOR i% = 1 TO 10
+30   PRINT i%; " x 7 = "; i% * 7
+40 NEXT i%
+```
+
+`STEP` sets the increment, including counting down:
+
+```bbcbasic
+10 REM Rocket countdown
+20 FOR countdown% = 10 TO 1 STEP -1
+30   PRINT countdown%; "..."
+40 NEXT countdown%
+50 BEEP
+60 PRINT "BLAST OFF!"
+```
+
+The loop variable is an ordinary variable (note the `%`): the
+`FOR` line assigns its start value, each `NEXT` adds the step
+and tests against the end value. Do not assign to the loop
+variable inside the body to steer the loop — restructure with a
+condition or a different construct instead, so the count stays
+readable from the `FOR` line alone. There is no `FOR … FROM`
+form and no for-each over a collection; a collection is a
+dimensioned array walked by index, `FOR i% = 0 TO 9` over
+`cities$(i%)`.
+
+## Conditional loops: REPEAT and WHILE
+
+`REPEAT … UNTIL` tests at the bottom, so the body always runs at
+least once — the natural shape for input-until-done:
+
+```bbcbasic
+10 score% = 0
+20 REPEAT
+30   INPUT "Enter a number to add (0 to finish): ", num%
+40   score% = score% + num%
+50   PRINT "Current total: "; score%
+60 UNTIL num% = 0
+70 PRINT "Final score: "; score%
+```
+
+`WHILE … ENDWHILE` tests at the top, so the body may run zero
+times — the shape for "keep going while this holds":
+
+```bbcbasic
+10 power% = 100
+20 WHILE power% > 10
+30   PRINT "System operational. Power at "; power%; "%"
+40   power% = power% - 25
+50 ENDWHILE
+60 PRINT "Warning: Emergency reserves engaged!"
+```
+
+Choosing between them is choosing when the test happens. If the
+first pass must happen before any test is possible (prompting
+for the value the test examines), use `REPEAT`. If running the
+body even once when the condition is already false would be
+wrong, use `WHILE`. Every conditional loop needs a statement in
+the body that moves the tested value towards the exit —
+`power% = power% - 25` above — or it runs forever.
+
+## Leaving early, without BREAK
+
+BBC BASIC here has no `BREAK` or `CONTINUE`. The structured
+equivalents are a flag in the loop condition and an `IF` around
+the part of the body to skip:
+
+```bbcbasic
+10 REM Stop at the first empty slot
+20 DIM slot$(9)
+30 i% = 0
+40 found% = 0
+50 WHILE i% <= 9 AND NOT found%
+60   IF slot$(i%) = "" THEN found% = -1 ELSE i% = i% + 1
+70 ENDWHILE
+80 IF found% THEN PRINT "Free slot: "; i% ELSE PRINT "Full"
+```
+
+Skipping one pass is the same idea inverted: wrap the work in
+`IF` on the cases to keep, rather than jumping over the cases
+to drop. Early-exit guard clauses in a procedure follow the
+same pattern — test the bad cases first and structure the rest
+inside the `ELSE`, instead of returning from the middle. See
+[functions and procedures](functions.md) for `DEF PROC` /
+`DEF FN` and [scope](scope.md) for `LOCAL`.
+
+## Nesting
+
+Loops and decisions nest freely; the classic case is a grid,
+where the inner loop runs in full for each outer step:
+
+```bbcbasic
+10 FOR row% = 1 TO 5
+20   FOR col% = 1 TO 5
+30     PRINT "#";
+40   NEXT col%
+50   PRINT
+60 NEXT row%
+```
+
+Five outer steps of five inner steps print 25 cells. Keep
+nesting shallow enough to indent honestly — past about three
+levels, lift the inner block into a named `PROC` so each level
+can be read on its own.
+
+## Common errors
+
+- **Closing with `END`** — `END` terminates the program.
+  `IF` closes with `ENDIF`, `WHILE` with `ENDWHILE`, `FOR`
+  with `NEXT`, `REPEAT` with `UNTIL`.
+- **`==` for equality** — BBC BASIC compares with `=` and
+  distinguishes with `<>`.
+- **A loop that never exits** — the tested variable is never
+  updated in the body, or is updated away from the exit value.
+  Trace one pass by hand before running.
+- **Testing after a wider test** — in a nested-`IF` chain, a
+  narrow bound placed below a wider one is unreachable.
+- **Invented constructs** — `SWITCH`, `BREAK`, `CONTINUE`,
+  `FOR … FROM`, `FUNCTION … RETURN` and `TRUE`/`FALSE`
+  literals belong to other languages; they do not run here.
+
+## Try it
+
+Write the countdown with `FOR … STEP -1`, then rewrite it as a
+`WHILE` loop and check both print the same sequence. Then take
+the temperature chain above, add a branch for exactly freezing,
+and confirm the new test sits where it can actually be reached.
+
+## See also
+
+- [Variables](variables.md) — assignment, suffix types, flags
+- [Data types](data-types.md) — `%`, `$` and reals in full
+- [Functions and procedures](functions.md) — `DEF FN` and `DEF PROC`
+- [Scope](scope.md) — `LOCAL` and variable lifetime
