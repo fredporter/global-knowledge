@@ -1,390 +1,123 @@
 ---
 uid: udos-guide-tech-20260129131800-UTC-L300AB82
-title: Variables in uCODE
-tags: [guide, knowledge, tech]
+title: Variables in uCode
+tags: [knowledge, tech, ucode, programming]
 status: living
-updated: 2026-01-30
-spec: wiki_spec_obsidian.md
-authoring-rules:
-- Knowledge guides use 'guide' tag
-- Content organized by technique/category
-- File-based, offline-first
+updated: 2026-12-24
 personal: false
 ---
+# Variables in uCode
 
-> **Canonical source:** `~/Code/uCode/docs/uCode-User-Manual.md` §4 (BASIC Fundamentals).
-> uCode is the tech stack for this knowledge base — see [README.md](README.md).
+A variable is a named box that holds one value while a program
+runs. In uCode, programs are BBC BASIC, so there is no separate
+declaration step and no `SET` keyword: assignment itself creates
+the variable, and the suffix on its name declares its type —
+`age%` integer, `name$` string, `speed` real. See
+[data types](data-types.md) for the three types in full.
 
+> Canonical source: the uCode manual, Part 1 "Variables and Data
+> Types" and the User Manual §4 (BASIC Fundamentals), in the uCode
+> repo. This page is the knowledge-bank summary; the manual wins
+> any disagreement. Earlier editions of this page taught a
+> non-canonical `SET name = value` / `$name` syntax; that syntax
+> does not run in uCode and has been removed.
 
+## Assigning and reading
 
-# Variables in uCODE
-
-**Level**: Beginner
-**Time**: 15 minutes
-**Category**: uCODE Basics
-**Tags**: #variables #data-types #fundamentals
-
----
-
-## 📖 What You'll Learn
-
-- Declare and use variables
-- Understand data types
-- Variable naming rules
-- Scope and lifetime
-- Common patterns
-
----
-
-## 🎯 Variables Explained
-
-Variables store data for later use. In uCODE, declare variables with `SET`:
-
-```ucode
-SET username = "Alice"
-SET age = 25
-SET active = true
+```bbcbasic
+10 name$ = "Alice"
+20 age% = 25
+30 credits = 150.75
+40 PRINT "Name: "; name$
+50 PRINT "Age:  "; age%
+60 age% = age% + 1
+70 PRINT "Next birthday: "; age%
 ```
 
-### Variable Lifecycle (Visual)
+Reading a variable is just naming it — there is no `$` prefix
+form. The `$` belongs at the *end* of a string variable's name,
+as in `name$`; writing `$name` is a syntax error, not a lookup.
 
-```
-Input Value
-  │
-  ▼
-┌───────────┐      Read/Use       ┌───────────┐
-│  SET x    │ ───────────────▶    │  $x       │
-│  = value  │                     │  in code  │
-└───────────┘      Update         └───────────┘
-     ▲             ▲
-     └─────────────┘
-      SET x = new
-```
+## Naming rules
 
-### Variable Use Flowchart
+- Names start with a letter and may contain letters and digits:
+  `score%`, `player1$`, `gridX%`.
+- The suffix is part of the name and fixes the type: `%` integer,
+  `$` string, no suffix real. `score%`, `score` and `score$` are
+  three different variables — legal, but a trap for the next
+  reader, so use one stem per idea.
+- Reserved words (`PRINT`, `IF`, `FOR`, `END`, …) cannot be
+  variable names.
+- Pick names that say what the box holds: `lives%` over `l%`,
+  `title$` over `t$`. Teletext pages and grid code are read far
+  more often than they are written.
 
-```diagram flowchart
-START: Need to store a value
-STEP: Define it with SET name = value
-STEP: Use it with $name in output or logic
-STEP: Update it with SET name = new_value
-END: Reuse the latest value
-```
+## Updating: counters, totals, flags
 
----
-
-## 📊 Data Types
-
-### Strings (Text)
-```ucode
-SET greeting = "Hello, World!"
-SET filepath = "/data/notes.txt"
-SET empty = ""
+```bbcbasic
+10 counter% = 0
+20 REPEAT
+30   counter% = counter% + 1
+40   PRINT "Iteration: "; counter%
+50 UNTIL counter% >= 5
 ```
 
-### Numbers
-```ucode
-SET count = 42
-SET price = 19.99
-SET negative = -10
+An accumulator adds each new value into a running total
+(`total% = total% + value%` inside a loop), and a flag is an
+integer used as true/false: `found% = 0` for no, `found% = -1`
+(or any non-zero value) for yes, tested with `IF found% THEN …`.
+BBC BASIC has no separate boolean or list type; a collection of
+values is a dimensioned array — `DIM cities$(9)` reserves ten
+string slots, `cities$(0)` to `cities$(9)`.
+
+## Strings and numbers together
+
+Strings join with `+`: `full$ = first$ + " " + last$`. Numbers
+become text with `STR$` and text becomes a number with `VAL`;
+adding a number to a string directly is a type error, so convert
+deliberately rather than hoping. `LEN(s$)` gives a string's
+length, `MID$` slices it, and `STRING$(n, ch$)` repeats a
+character — handy for teletext rules and borders.
+
+## Lifetime and scope
+
+A variable lives from its first assignment until the program
+ends, unless it is declared `LOCAL` inside a procedure or
+function, in which case it belongs to that call alone. There is
+no block scope and no delete command: to "clear" a variable,
+assign it a fresh value (`name$ = ""`, `count% = 0`). See
+[scope](scope.md) for `LOCAL`, parameters and recursion, and
+[functions and procedures](functions.md) for `DEF FN` / `DEF PROC`.
+
+## Common errors
+
+- **Type mismatch** — assigning text to a `%` variable, or adding
+  a number to a string. Check the suffix; convert with `VAL` /
+  `STR$`.
+- **Overflow** — an integer past ±2,147,483,647. Counters that
+  can grow without bound belong in a real.
+- **The wrong stem** — updating `score` while printing `score%`.
+  One stem per idea prevents the whole class.
+- **Reading before assigning** — BBC BASIC quietly starts
+  numeric variables at 0 and strings at `""`, so a typo'd name
+  fails silently as a fresh variable. Initialise explicitly at
+  the top of the program.
+
+## Try it
+
+```bbcbasic
+10 REM Temperature converter
+20 celsius = 25
+30 fahrenheit = celsius * 9 / 5 + 32
+40 PRINT celsius; " C = "; fahrenheit; " F"
 ```
 
-### Booleans
-```ucode
-SET isActive = true
-SET hasErrors = false
-```
+Then store a name, an age and a city, print them back in one
+sentence built with `+` and `STR$`, and add one to the age.
 
-### Lists
-```ucode
-SET cities = ["Tokyo", "London", "Sydney"]
-SET numbers = [1, 2, 3, 4, 5]
-SET mixed = ["text", 42, true]
-```
+## See also
 
----
-
-## 🔧 Using Variables
-
-### Reading Variables
-```ucode
-# Use $ prefix to read variable value
-SET name = "Bob"
-PRINT "Hello, $name!"
-# Output: Hello, Bob!
-```
-
-### Updating Variables
-```ucode
-SET counter = 0
-SET counter = $counter + 1
-PRINT "Counter: $counter"
-# Output: Counter: 1
-```
-
-### String Concatenation
-```ucode
-SET first = "John"
-SET last = "Doe"
-SET fullname = "$first $last"
-PRINT $fullname
-# Output: John Doe
-```
-
----
-
-## 📝 Naming Rules
-
-### ✅ Valid Names
-```ucode
-SET username = "alice"
-SET user_name = "alice"
-SET userName = "alice"
-SET user1 = "alice"
-SET _private = "secret"
-```
-
-### ❌ Invalid Names
-```ucode
-SET 1user = "alice"      # Can't start with number
-SET user-name = "alice"  # No hyphens
-SET user name = "alice"  # No spaces
-SET SET = "value"        # Reserved keyword
-```
-
-### Best Practices
-- Use descriptive names: `userCount` not `uc`
-- Consistent style: `snake_case` or `camelCase`
-- Prefix booleans: `isActive`, `hasData`
-- Uppercase constants: `MAX_SIZE`
-
----
-
-## 🎭 Variable Scope
-
-### Global Scope
-```ucode
-# Available everywhere in script
-SET globalVar = "accessible anywhere"
-
-FUNCTION test
-  PRINT $globalVar  # ✅ Works
-END
-```
-
-### Local Scope
-```ucode
-FUNCTION calculate
-  # Only accessible inside function
-  SET localVar = 42
-  PRINT $localVar  # ✅ Works
-END
-
-PRINT $localVar  # ❌ Error: undefined
-```
-
-### Block Scope
-```ucode
-IF $count > 0
-  SET message = "Positive"  # Block-scoped
-  PRINT $message            # ✅ Works
-END
-
-PRINT $message  # ❌ Error: out of scope
-```
-
----
-
-## 💡 Common Patterns
-
-### Counter Pattern
-```ucode
-SET counter = 0
-WHILE $counter < 5
-  PRINT "Iteration: $counter"
-  SET counter = $counter + 1
-END
-```
-
-### Accumulator Pattern
-```ucode
-SET total = 0
-SET numbers = [10, 20, 30, 40]
-
-FOR num IN $numbers
-  SET total = $total + $num
-END
-
-PRINT "Total: $total"
-# Output: Total: 100
-```
-
-### Flag Pattern
-```ucode
-SET found = false
-SET items = ["apple", "banana", "cherry"]
-
-FOR item IN $items
-  IF $item == "banana"
-    SET found = true
-    BREAK
-  END
-END
-
-IF $found
-  PRINT "Banana found!"
-END
-```
-
----
-
-## 🧪 Practice Exercises
-
-### Exercise 1: Personal Info
-Create variables for your name, age, and location (grid cell + TZONE):
-
-```ucode
-SET name = "Your Name"
-SET age = 25
-SET location = "M240-GMT"  # London example
-
-PRINT "Name: $name"
-PRINT "Age: $age"
-PRINT "Location: $location"
-```
-
-### Exercise 2: Temperature Converter
-Convert Celsius to Fahrenheit:
-
-```ucode
-SET celsius = 25
-SET fahrenheit = ($celsius * 9 / 5) + 32
-PRINT "$celsius°C = $fahrenheit°F"
-```
-
-### Exercise 3: List Operations
-Work with a list of cities:
-
-```ucode
-SET cities = ["Tokyo", "Delhi", "Shanghai"]
-PRINT "Cities: $cities"
-
-# Add a city
-SET cities = $cities + ["Sydney"]
-PRINT "Updated: $cities"
-
-# Count cities
-SET count = LENGTH($cities)
-PRINT "Total cities: $count"
-```
-
----
-
-## 🎨 ASCII Diagram: Variable Storage
-
-```
-┌──────────────────────────┐
-│   Variable Memory        │
-├──────────────────────────┤
-│ username → "Alice"       │
-│ age      → 25            │
-│ active   → true          │
-│ cities   → ["T","L","S"] │
-└──────────────────────────┘
-       │
-       ▼
-┌──────────────────────────┐
-│   When Referenced        │
-├──────────────────────────┤
-│ $username → "Alice"      │
-│ $age      → 25           │
-│ $active   → true         │
-└──────────────────────────┘
-```
-
----
-
-## 🚨 Common Errors
-
-### Undefined Variable
-```ucode
-PRINT $missingVar
-# ❌ Error: Variable 'missingVar' not defined
-```
-
-**Fix**: Declare before use
-```ucode
-SET missingVar = "now defined"
-PRINT $missingVar  # ✅ Works
-```
-
-### Type Mismatch
-```ucode
-SET text = "hello"
-SET result = $text + 5
-# ❌ Error: Cannot add number to string
-```
-
-**Fix**: Convert types
-```ucode
-SET number = "42"
-SET result = NUMBER($number) + 5
-PRINT $result  # Output: 47
-```
-
----
-
-## 🏆 Challenge
-
-Create a script that:
-1. Stores your current location (grid cell + TZONE)
-2. Stores the current timestamp (YYYY-MM-DD-HH-MM-SS-TZONE)
-3. Creates a log entry combining both
-4. Prints the formatted log
-
-Example output:
-```
-[2025-11-16-14-30-00-AEST] Located at AA340-AEST (Sydney)
-```
-
----
-
-## 🔗 Related Guides
-
-**Next**: [Control Flow](control-flow.md) - IF/ELSE and loops
-**See Also**: [Data Types](data-types.md), [Functions and Procedures](functions.md)
-**Advanced**: [Variable Scope](scope.md)
-
----
-
-## 📚 uCODE Reference
-
-```ucode
-# Variable Commands
-SET var = value          # Declare/update variable
-GET var                  # Read variable (same as $var)
-UNSET var               # Delete variable
-EXISTS var              # Check if defined
-
-# Type Conversions
-STRING(value)           # Convert to string
-NUMBER(value)           # Convert to number
-BOOLEAN(value)          # Convert to boolean
-LIST(value)             # Convert to list
-
-# List Operations
-LENGTH(list)            # Count items
-APPEND(list, item)      # Add to end
-INSERT(list, pos, item) # Add at position
-REMOVE(list, item)      # Remove item
-```
-
----
-
-**Completion**: Mark this guide as complete:
-```ucode
-[PRIVATE|ADD|completed-guides|ucode-basics/variables.md]
-```
-
-**Time Spent**: ~15 minutes
-**Next Step**: Try the exercises, then move to [Control Flow](control-flow.md)
+- [Data types](data-types.md) — `%`, `$` and reals in full
+- [Control flow](control-flow.md) — branching and loops
+- [Functions and procedures](functions.md) — `DEF FN` and `DEF PROC`
+- [Scope](scope.md) — `LOCAL` and variable lifetime

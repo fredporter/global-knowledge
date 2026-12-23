@@ -3866,15 +3866,16 @@
     {
       "path": "tech/variables.md",
       "uid": "udos-guide-tech-20260129131800-UTC-L300AB82",
-      "title": "Variables in uCODE",
+      "title": "Variables in uCode",
       "tags": [
-        "guide",
         "knowledge",
-        "tech"
+        "tech",
+        "ucode",
+        "programming"
       ],
       "personal": false,
-      "bytes": 7707,
-      "sha256": "a39e56e74068afb486a9df8adfafbf580dfc2c6b5f967bb86f29f144e95e811d"
+      "bytes": 4473,
+      "sha256": "640d908a6ce601c73a6d1dbc8f4aeee3a98f020d19b055e4613bab5376b406f8"
     },
     {
       "path": "teletext/README.md",
