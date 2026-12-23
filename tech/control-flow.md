@@ -612,4 +612,4 @@ END
 
 ---
 
-**Next:** Functions and Procedures (planned)
+**Next:** [Functions and Procedures](functions.md), then [Variable Scope](scope.md)

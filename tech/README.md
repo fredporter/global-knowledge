@@ -53,6 +53,9 @@ uCode equivalent.
 | --- | --- | --- |
 | [variables.md](variables.md) | Variables in uCode | uCode manual §4 |
 | [control-flow.md](control-flow.md) | Control flow in uCode | uCode manual §4 |
+| [data-types.md](data-types.md) | Data types in uCode | uCode manual Part 1, §4 |
+| [functions.md](functions.md) | Functions and procedures in uCode | uCode manual Part 2, §4 |
+| [scope.md](scope.md) | Variable scope in uCode | uCode manual Part 2, §4 |
 | [ucode-mini-game.md](ucode-mini-game.md) | A worked uCode program | uCode manual §6, §7 |
 | [daily-automation.md](daily-automation.md) | Automating a daily task | uCode manual, uCore skills |
 | [pomodoro-guide.md](pomodoro-guide.md) | A study technique, not a device procedure | [wellbeing](../wellbeing/) |

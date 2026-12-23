@@ -352,8 +352,8 @@ Example output:
 ## 🔗 Related Guides
 
 **Next**: [Control Flow](control-flow.md) - IF/ELSE and loops
-**See Also**: Data Types (planned), Functions (planned)
-**Advanced**: Variable Scope (planned)
+**See Also**: [Data Types](data-types.md), [Functions and Procedures](functions.md)
+**Advanced**: [Variable Scope](scope.md)
 
 ---
 

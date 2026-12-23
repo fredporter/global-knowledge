@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 330,
+  "total_entries": 333,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -2532,8 +2532,8 @@
         "planning"
       ],
       "personal": false,
-      "bytes": 2096,
-      "sha256": "65de197f6bac68e09e010ab48c458cabedaef5e96c3a06270a32dc14e197b658"
+      "bytes": 2194,
+      "sha256": "da6698f61a55bc1e8ee0eaf47cff94c22db50a29cb471af09c9f429c229d038b"
     },
     {
       "path": "research/navigation.md",
@@ -3400,8 +3400,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 8154,
-      "sha256": "8b20a871cb145041c93a43db20e7224bfd8785c8069d5741f5cbf6bd388ee973"
+      "bytes": 8412,
+      "sha256": "f479b153cc539243e514148db948f4765c881159d1e0e19d91e8c241d82e7902"
     },
     {
       "path": "tech/control-flow.md",
@@ -3413,8 +3413,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 15323,
-      "sha256": "d6c4d5151e95121db48f963b822398a602d35ff322881458d3a5bbf9038fb8d3"
+      "bytes": 15362,
+      "sha256": "98eb562dd10f031a389ed4cb1341f7656154066d632e1fccc21d9035f4243a23"
     },
     {
       "path": "tech/daily-automation.md",
@@ -3428,6 +3428,20 @@
       "personal": false,
       "bytes": 10760,
       "sha256": "0c296138d6081274a889c8574f4b3f8f4f12663f12f2ceaf951d1117acd2b8fd"
+    },
+    {
+      "path": "tech/data-types.md",
+      "uid": "",
+      "title": "Data types in uCode",
+      "tags": [
+        "knowledge",
+        "tech",
+        "ucode",
+        "programming"
+      ],
+      "personal": false,
+      "bytes": 2939,
+      "sha256": "119df4151350594a76223d61f46a5e67b2d723e8dcf3ce4f3b433e65ecd39994"
     },
     {
       "path": "tech/devices/README.md",
@@ -3768,6 +3782,20 @@
       "sha256": "5b544a639542ce266a2f215b65279ddaf399b40755286e9828f6a0ee11045e8f"
     },
     {
+      "path": "tech/functions.md",
+      "uid": "",
+      "title": "Functions and procedures in uCode",
+      "tags": [
+        "knowledge",
+        "tech",
+        "ucode",
+        "programming"
+      ],
+      "personal": false,
+      "bytes": 2743,
+      "sha256": "5b88caea67e81229f12de3ab896369ab2abbb31a9738da1651499d335d854a36"
+    },
+    {
       "path": "tech/pomodoro-guide.md",
       "uid": "udos-guide-tech-20260129131700-UTC-L300AB81",
       "title": "Pomodoro Technique Guide",
@@ -3779,6 +3807,20 @@
       "personal": false,
       "bytes": 10991,
       "sha256": "7823d57241907533ef2f74011f8f4880db4091196ab52fe3b2336645036412ac"
+    },
+    {
+      "path": "tech/scope.md",
+      "uid": "",
+      "title": "Variable scope in uCode",
+      "tags": [
+        "knowledge",
+        "tech",
+        "ucode",
+        "programming"
+      ],
+      "personal": false,
+      "bytes": 2804,
+      "sha256": "7bf48ab90631b49d3a6898d7878016842c12ed1b2697a259b6844b622dcb09ff"
     },
     {
       "path": "tech/software-library.md",
@@ -3831,8 +3873,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 7677,
-      "sha256": "86bedab2e196c198273de33670ba0d6a76d372e518ed822cd3f07c13b513a126"
+      "bytes": 7707,
+      "sha256": "a39e56e74068afb486a9df8adfafbf580dfc2c6b5f967bb86f29f144e95e811d"
     },
     {
       "path": "teletext/README.md",
