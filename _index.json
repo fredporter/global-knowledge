@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 323,
+  "total_entries": 328,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -3816,8 +3816,76 @@
         "index"
       ],
       "personal": false,
-      "bytes": 360,
-      "sha256": "3203da4032d07b583615dad192631d626431f577cc4e03f0e34462b36799a337"
+      "bytes": 1656,
+      "sha256": "1290015c3735fe50a0cfc71b2e319bd5906c1c9e03874126781ff568a3bb5448"
+    },
+    {
+      "path": "teletext/authoring-checklist.md",
+      "uid": "",
+      "title": "Teletext authoring checklist",
+      "tags": [
+        "knowledge",
+        "teletext",
+        "checklist",
+        "authoring"
+      ],
+      "personal": false,
+      "bytes": 2045,
+      "sha256": "58c93815d48f16cf16d7b34167a29f7a3d55ee0a6c10c7214968bb3aad8a5b7e"
+    },
+    {
+      "path": "teletext/character-set-and-mosaic.md",
+      "uid": "",
+      "title": "Teletext character set and mosaic",
+      "tags": [
+        "knowledge",
+        "teletext",
+        "characters",
+        "mosaic"
+      ],
+      "personal": false,
+      "bytes": 3695,
+      "sha256": "f3122df13b2148c52e0894b2beca384693d35d4b2d2c38b96c5942fbcf84dfba"
+    },
+    {
+      "path": "teletext/colour-and-accessibility.md",
+      "uid": "",
+      "title": "Teletext colour and accessibility",
+      "tags": [
+        "knowledge",
+        "teletext",
+        "colour",
+        "accessibility"
+      ],
+      "personal": false,
+      "bytes": 2482,
+      "sha256": "72c7c924044b816fee78beb34183c0f07cf5dcb65eac8e6a3c575c3481129245"
+    },
+    {
+      "path": "teletext/history.md",
+      "uid": "",
+      "title": "Teletext history",
+      "tags": [
+        "knowledge",
+        "teletext",
+        "history"
+      ],
+      "personal": false,
+      "bytes": 3029,
+      "sha256": "8e656736cb5e14ed3abe9d1bbb38e28164cf6525bc7903e4092b4f0fc5d822b1"
+    },
+    {
+      "path": "teletext/navigation-and-page-numbering.md",
+      "uid": "",
+      "title": "Teletext navigation and page numbering",
+      "tags": [
+        "knowledge",
+        "teletext",
+        "navigation"
+      ],
+      "personal": false,
+      "bytes": 2950,
+      "sha256": "eaf56b600a4b0cb3112508be1216df911c2f4d32a1f3e1ec0bd55a76308cbdc7"
     },
     {
       "path": "teletext/page-craft.md",
@@ -3829,8 +3897,8 @@
         "craft"
       ],
       "personal": false,
-      "bytes": 318,
-      "sha256": "1f14f5402e044cbf4dcfdf599fb192ae1db31b974429c60c09e03e37dbf262a8"
+      "bytes": 2580,
+      "sha256": "1544b26c326b604e4cb36748b26e8dd14eb74ed076e70f415774b2dc8e4012c1"
     },
     {
       "path": "teletext/patterns.md",
@@ -3842,8 +3910,8 @@
         "patterns"
       ],
       "personal": false,
-      "bytes": 482,
-      "sha256": "23cb2ce64547dc6b4854d37ae54e769ca7ba79db3379a4b33641c8b15d23997c"
+      "bytes": 3663,
+      "sha256": "acfe3a7cc46ee886c8dc1c8d1292524c51a9c987b374799f746a973d46854943"
     },
     {
       "path": "water/README.md",
