@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 328,
+  "total_entries": 330,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -1833,8 +1833,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 1521,
-      "sha256": "876c332241d9ba1e882e840dc243e87d5c8d2cf83dc7ca81a2709fcc64ac4344"
+      "bytes": 1567,
+      "sha256": "75bc61d0d8a499c842c364745f1e5b0a06f5f4d12ace044b6f7111a89923d3b9"
     },
     {
       "path": "places/australia.md",
@@ -1849,6 +1849,20 @@
       "personal": false,
       "bytes": 635,
       "sha256": "d5e3624945f6e2583e4ad156054a91b259a76e093262e1171bf529f68e6abb56"
+    },
+    {
+      "path": "places/cities/README.md",
+      "uid": "",
+      "title": "Cities",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "index"
+      ],
+      "personal": false,
+      "bytes": 1109,
+      "sha256": "b6d586fd4386689d8fbce82f6641acfb9acac01882dd9509b02794def8fa9a92"
     },
     {
       "path": "places/cities/adelaide.md",
@@ -3010,6 +3024,20 @@
       "personal": false,
       "bytes": 3535,
       "sha256": "34465984077fb22670ff57b34cc19890121c95816fba8200cac4a5c0dd3e3711"
+    },
+    {
+      "path": "standards/theme-packs/README.md",
+      "uid": "",
+      "title": "Theme packs (seed data)",
+      "tags": [
+        "knowledge",
+        "standards",
+        "usx",
+        "theme-packs"
+      ],
+      "personal": false,
+      "bytes": 407,
+      "sha256": "47d9fed090aaef3faf491b24fd16b5b4a908ea54da5954ab6a40cf75ae191549"
     },
     {
       "path": "survival/INDEX.md",

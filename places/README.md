@@ -20,6 +20,8 @@ Mapped geography: continents, countries, regions, cities and named places, seede
 
 ## Seed cities
 
+Full list: [Cities index](cities/README.md).
+
 - [Brisbane](cities/brisbane.md) — Australia
 - [Sydney](cities/sydney.md) — Australia
 - [Melbourne](cities/melbourne.md) — Australia

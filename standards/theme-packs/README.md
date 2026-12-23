@@ -1,3 +1,8 @@
+---
+title: Theme packs (seed data)
+tags: [knowledge, standards, usx, theme-packs]
+personal: false
+---
 # Theme packs (seed data)
 
 USX theme packs for Spaces. A Space can be a Kingdom, or styled as
