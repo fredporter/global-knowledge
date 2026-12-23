@@ -1,0 +1,22 @@
+---
+title: Learn
+tags: [knowledge, learn, index]
+personal: false
+---
+# Learn
+
+Learn — revival and learning pathways that turn library entries into practice.
+
+## Entries
+
+- [Lesson 1 — Choose what to revive](revival/01-choose-what-to-revive.md)
+- [Lesson 2 — Capture and identify](revival/02-capture-and-identify.md)
+- [Lesson 3 — Build offline media](revival/03-build-offline-media.md)
+- [Lesson 4 — Small tech and routers](revival/04-small-tech-and-routers.md)
+- [Lesson 5 — What it is for](revival/05-what-it-is-for.md)
+
+## Related
+
+- [Global Knowledge](../README.md)
+- [Edition plan](../EDITION_PLAN.md)
+- [Layering and contribution contract](../KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md)

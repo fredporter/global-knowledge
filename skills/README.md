@@ -1,0 +1,22 @@
+---
+title: Skills
+tags: [knowledge, skills, index]
+personal: false
+---
+# Skills
+
+Skills — practical capability guides: campfire, sewing, tool maintenance, map reading and games.
+
+## Entries
+
+- [Campfire Activities & Morale Games](campfire-activities.md)
+- [Dice Games & Probability Practice](dice-games.md)
+- [Map Reading Basics](map-reading-basics.md)
+- [Basic Sewing & Mending Skills](sewing-mending-basics.md)
+- [Basic Tool Skills & Maintenance](tool-skills-maintenance.md)
+
+## Related
+
+- [Global Knowledge](../README.md)
+- [Edition plan](../EDITION_PLAN.md)
+- [Layering and contribution contract](../KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md)

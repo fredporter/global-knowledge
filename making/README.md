@@ -139,8 +139,8 @@ When adding environmental knowledge:
 
 - **[Survival](../survival/README.md)** - Food, water, shelter basics
 - **[Skills](../skills/README.md)** - Building environmental capabilities
-- **[Community](../community/README.md)** - Collective environmental action
-- **[Productivity](../productivity/README.md)** - Efficient resource use
+- **Community (planned shelf)** - Collective environmental action
+- **Productivity (planned shelf)** - Efficient resource use
 - **[Well-Being](../wellbeing/README.md)** - Health benefits of nature connection
 
 ---

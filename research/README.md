@@ -1,0 +1,24 @@
+---
+title: Research
+tags: [knowledge, research, index]
+personal: false
+---
+# Research
+
+Research — curation proposals, evidence files and enhancement planning. Research entries graduate into shelves only after review.
+
+## Entries
+
+- `core-length-conversions.evidence.json` (dataset)
+- [Core edition candidate scope](core-scope.md)
+- [Global Knowledge enhancement plan](enhancement-plan.md)
+- `length-conversions.evidence.json` (dataset)
+- [Length conversion seed audit](length-conversions.md)
+- `navigation.evidence.json` (dataset)
+- [Navigation curation proposal](navigation.md)
+
+## Related
+
+- [Global Knowledge](../README.md)
+- [Edition plan](../EDITION_PLAN.md)
+- [Layering and contribution contract](../KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md)

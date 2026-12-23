@@ -18,7 +18,7 @@ The Prose standard governs document authoring, longform reading, and markdown re
   - Body Text: `1.65` to `1.75` (`--usx-line-height-relaxed`)
   - Code Blocks: `1.45` (`--usx-line-height-code`)
 - **Paragraph Spacing**: `1.0em` bottom margin. Never use consecutive `<br>` tags to fake paragraph rhythm.
-- **Implementation**: [usx-prose.css](../uCore/packages/usx-tokens/usx-prose.css) is the only Prose stylesheet. It uses `--usx-*` tokens exclusively.
+- **Implementation**: usx-prose.css (planned) is the only Prose stylesheet. It uses `--usx-*` tokens exclusively.
 
 ## 2. Typography Stacks (bundled)
 
@@ -38,7 +38,7 @@ must not be referenced by contract styles: they are absent on CMMint targets.
 ## 3. Strict Offline Citation Protocol
 
 Under the sovereign uDos contract, the reader is a peaceful, self-contained local library:
-- **Internal Wiki Links**: `[[Article Name]]` or `[Display Title](relative/path.md)` navigate directly between local vault documents without page reloads.
+- **Internal Wiki Links**: `[[Article Name]]` or `Display Title (planned)` navigate directly between local vault documents without page reloads.
 - **External Web References**: External URLs (`https://...`) do **NOT** link out to the live web. They render as static **citation chips**:
   ```html
   <span class="wiki-citation" data-source="web" title="Captured via BrowserUI">Source: example.com/article</span>

@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 274,
+  "total_entries": 282,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -14,6 +14,18 @@
       "personal": false,
       "bytes": 2503,
       "sha256": "ba42c5ae097148b6efff81796b2df906f3b641f48daaf340addd9593ceca57b6"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "uid": "",
+      "title": "Changelog",
+      "tags": [
+        "knowledge",
+        "changelog"
+      ],
+      "personal": false,
+      "bytes": 170,
+      "sha256": "9ebcb277e2cc598b746ee18cef93c846ce382ea3afb683425c51cfe9fda7343a"
     },
     {
       "path": "CURATION-2026-11-26.md",
@@ -72,8 +84,8 @@
         "readme"
       ],
       "personal": false,
-      "bytes": 1746,
-      "sha256": "f85487501156307e377545c0a75799a5f60306f6acc5dd2c7f5b14e0899ae9ec"
+      "bytes": 2488,
+      "sha256": "cc8c2feb203bed6c9d6d71fce2bd6272cb2ddfe6e25f0c69c06fb4ad2c7df7e2"
     },
     {
       "path": "communication/README.md",
@@ -281,6 +293,19 @@
       "personal": false,
       "bytes": 943,
       "sha256": "53f1ceaad3bd566f184c0eaff3a1005872e9b04a9115a9ff87032894952351f7"
+    },
+    {
+      "path": "datasets/README.md",
+      "uid": "",
+      "title": "Datasets",
+      "tags": [
+        "knowledge",
+        "datasets",
+        "index"
+      ],
+      "personal": false,
+      "bytes": 756,
+      "sha256": "0a769691258ab7764f1a5e320b932d4528e3ecfcd7c1da826e705d2307e83270"
     },
     {
       "path": "datasets/SOVEREIGN_HOST_REFERENCE.md",
@@ -869,6 +894,19 @@
       "sha256": "711ef56b9cdab71c8b52fe3c6fee894eedfca5301257f8544d65d8022581ffca"
     },
     {
+      "path": "learn/README.md",
+      "uid": "",
+      "title": "Learn",
+      "tags": [
+        "knowledge",
+        "learn",
+        "index"
+      ],
+      "personal": false,
+      "bytes": 706,
+      "sha256": "38a31beb0fb3913671dbe92c776d51a6e99b0f054768ce147fafb7cc96f5c972"
+    },
+    {
       "path": "learn/revival/01-choose-what-to-revive.md",
       "uid": "",
       "title": "Lesson 1 — Choose what to revive",
@@ -960,8 +998,8 @@
         "making"
       ],
       "personal": false,
-      "bytes": 4547,
-      "sha256": "633b81bb6f24bcd92f23c71481c9721d55b509bf167de3422817b966bb3ef5e6"
+      "bytes": 4524,
+      "sha256": "3a8dc80defa3d2e4ca18fece2613b699a9383ab44d603fcaa8d4f96d0f0baafc"
     },
     {
       "path": "making/basic-woodworking.md",
@@ -1927,6 +1965,19 @@
       "sha256": "7d8c47cfc11d38484f0eb05cf417466fe3a3ae9acbf4845da69a34c6d4611275"
     },
     {
+      "path": "research/README.md",
+      "uid": "",
+      "title": "Research",
+      "tags": [
+        "knowledge",
+        "research",
+        "index"
+      ],
+      "personal": false,
+      "bytes": 753,
+      "sha256": "786fade54d9c0c4113c2b3592adfa94c447dee16ddbc769b37503d659ed1b16f"
+    },
+    {
       "path": "research/core-scope.md",
       "uid": "",
       "title": "Core edition candidate scope",
@@ -1964,6 +2015,20 @@
       "personal": false,
       "bytes": 1657,
       "sha256": "c230114cea004e9901bdfeced67e623ab1c53da92f69770d1fc9b48b62f3ffe4"
+    },
+    {
+      "path": "research/link-plan-2026-12-24.md",
+      "uid": "",
+      "title": "Link plan — 2026-12-24",
+      "tags": [
+        "knowledge",
+        "research",
+        "links",
+        "planning"
+      ],
+      "personal": false,
+      "bytes": 2096,
+      "sha256": "65de197f6bac68e09e010ab48c458cabedaef5e96c3a06270a32dc14e197b658"
     },
     {
       "path": "research/navigation.md",
@@ -2253,6 +2318,19 @@
       "sha256": "6144538446a8c8d86863c31238a512f83814bf0478eddd4771ebbd091ca33c74"
     },
     {
+      "path": "skills/README.md",
+      "uid": "",
+      "title": "Skills",
+      "tags": [
+        "knowledge",
+        "skills",
+        "index"
+      ],
+      "personal": false,
+      "bytes": 651,
+      "sha256": "bfaa1de3f7d4264100d40855a4a6e7a750e82db7733607a193284a98bfd89758"
+    },
+    {
       "path": "skills/campfire-activities.md",
       "uid": "udos-guide-skills-20260130174000-UTC-L300AB23",
       "title": "Campfire Activities & Morale Games",
@@ -2384,8 +2462,21 @@
         "usx"
       ],
       "personal": false,
-      "bytes": 2697,
-      "sha256": "0e19751212fa4e23c8b1e4a6ba9424954dbd2bd228fe8f669d63d526357bc76e"
+      "bytes": 2651,
+      "sha256": "bcf94f78d7663dc0c919096231c3b1fcef7bc539c03e46bd6e6ebeff2c616380"
+    },
+    {
+      "path": "standards/README.md",
+      "uid": "",
+      "title": "Standards",
+      "tags": [
+        "knowledge",
+        "standards",
+        "index"
+      ],
+      "personal": false,
+      "bytes": 1015,
+      "sha256": "19e4103923e2179f244fb2ce4bd37a38384d63accce19f307712e3be7620f448"
     },
     {
       "path": "standards/USX-STYLE-SPEC.md",
@@ -2399,6 +2490,21 @@
       "personal": false,
       "bytes": 3452,
       "sha256": "fed25a8e4c4ea21cdee5b92a881f9081bf6cf20ef074bd109c25f8406cfff262"
+    },
+    {
+      "path": "standards/WIKI-LINK-TAG-STANDARD.md",
+      "uid": "",
+      "title": "Universal wiki link and tag standard",
+      "tags": [
+        "knowledge",
+        "standards",
+        "wiki",
+        "tags",
+        "tailscale"
+      ],
+      "personal": false,
+      "bytes": 3535,
+      "sha256": "34465984077fb22670ff57b34cc19890121c95816fba8200cac4a5c0dd3e3711"
     },
     {
       "path": "survival/INDEX.md",
@@ -2423,8 +2529,8 @@
         "survival"
       ],
       "personal": false,
-      "bytes": 3318,
-      "sha256": "7535e04a849bca8474943ee6787a0691cdf228a6638f4008cd926343e5dc2cf1"
+      "bytes": 3293,
+      "sha256": "fb3d24defab747249b98d264b3d97c771d88278644ea6091ee3fdbffc5e2bc47"
     },
     {
       "path": "survival/boiling-purification.md",
@@ -2774,8 +2880,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 15345,
-      "sha256": "35ab3e9848466d838749660cf2a2ea4e20d96e7ff180d6e71a03e8cfadd98ef2"
+      "bytes": 15323,
+      "sha256": "d6c4d5151e95121db48f963b822398a602d35ff322881458d3a5bbf9038fb8d3"
     },
     {
       "path": "tech/daily-automation.md",
@@ -2787,8 +2893,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 10814,
-      "sha256": "d6abdd0330bd81bc26bcf09c4c35c4b52a41ae8dfe5b86800dc01e4afe1d39b0"
+      "bytes": 10760,
+      "sha256": "0c296138d6081274a889c8574f4b3f8f4f12663f12f2ceaf951d1117acd2b8fd"
     },
     {
       "path": "tech/devices/README.md",
@@ -2800,8 +2906,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 5736,
-      "sha256": "fdae6a6187f9b2181030da3e7bd210eb7441b6007a89b3082ba0f6b504f29acc"
+      "bytes": 5515,
+      "sha256": "3a28cbe422bd2aba9e932b71d0f84fd38795563ad09ea7af785756e89d742b30"
     },
     {
       "path": "tech/devices/android-tablet.md",
@@ -2891,8 +2997,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 7199,
-      "sha256": "ab253eba16cba504c277a47f495ca563bc023557bfbcf5a346dac2968b08b435"
+      "bytes": 7178,
+      "sha256": "3186368a79857aa63c8079fa403e470d24111d3c56319bc9e6425e7fb039399c"
     },
     {
       "path": "tech/devices/gl-inet-mt300n-v2.md",
@@ -3021,8 +3127,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 7726,
-      "sha256": "5f17d9ca23843473dd08f548ca2caeaf757c12dffec8cb773f8cdd5cf10a5aac"
+      "bytes": 7676,
+      "sha256": "84f4a1dd2242de4dcb79b893c4fafbc8c57880f4920231dabdcfbc9735ddd729"
     },
     {
       "path": "tech/devices/netgear-r7800.md",
@@ -3047,8 +3153,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 7396,
-      "sha256": "fbe262845d37365b708cb6d0a655206549bd30a495f7eee6c9c5a37e5d88024f"
+      "bytes": 7346,
+      "sha256": "9a2298da580865d3fe6da5fcb2af3d3beb4f888234a77d0d66901675c5a97917"
     },
     {
       "path": "tech/devices/sonic-platform.md",
@@ -3152,8 +3258,8 @@
         "generated"
       ],
       "personal": false,
-      "bytes": 9105,
-      "sha256": "75ddf11ea865b210402bcd217d21168bd0520d8cf4c2b72460550f3184108e70"
+      "bytes": 9594,
+      "sha256": "f4aa5af2ed1706a70bf7e7af5cb7749d65e5778fbb4b45a8e4346ac69424107e"
     },
     {
       "path": "tech/ucode-mini-game.md",
@@ -3178,8 +3284,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 7713,
-      "sha256": "b1da09854931904960fc90e1dde60fe9d5315f7bdfa7c6a9d66d2cc3ed4530c8"
+      "bytes": 7677,
+      "sha256": "86bedab2e196c198273de33670ba0d6a76d372e518ed822cd3f07c13b513a126"
     },
     {
       "path": "water/README.md",
@@ -3530,8 +3636,8 @@
         "wellbeing"
       ],
       "personal": false,
-      "bytes": 4328,
-      "sha256": "47eb1ad85ed614e05488f9e8cfeddf1776df166064f1bf31fdb7123c0877689e"
+      "bytes": 4293,
+      "sha256": "21c9108ce3f3b57b49800722c50650b451499deca78552ad72dc57f5eafba5e8"
     },
     {
       "path": "wellbeing/circadian-rhythms.md",

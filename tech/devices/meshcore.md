@@ -284,8 +284,8 @@ Output:
 
 - [Sonic Screwdriver](screwdriver.md) - Device provisioning
 - [Firmware Guide](firmware.md) - Updates
-- [Mesh Setup](../networking/mesh-setup.md) - Network config
-- [Transport Policy](../../reference/transport-policy.md)
+- Mesh Setup (planned) - Network config
+- Transport Policy (planned)
 
 ---
 

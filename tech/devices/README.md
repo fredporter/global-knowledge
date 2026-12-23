@@ -46,13 +46,13 @@ The Sonic Screwdriver is the primary portable device for uDOS:
 - Multiple boot modes (Wizard, Kodi, RetroArch)
 
 **Specifications:**
-- [Sonic Screwdriver v1.0.1](/sonic/docs/specs/sonic-screwdriver-v1.0.1.md)
-- [Sonic Screwdriver v1.1.0](/sonic/docs/specs/sonic-screwdriver-v1.1.0.md)
+- `Sonic Screwdriver v1.0.1` (SonicScrewdriver repo)
+- `Sonic Screwdriver v1.1.0` (SonicScrewdriver repo)
 
 **Setup Guides:**
-- [USB Setup Guide](/sonic/docs/02-usb-setup.md)
-- [Ubuntu Wizard Mode](/sonic/docs/05-ubuntu-wizard.md)
-- [uDOS Core Integration](/sonic/docs/03-udos-core.md)
+- `USB Setup Guide` (SonicScrewdriver repo)
+- `Ubuntu Wizard Mode` (SonicScrewdriver repo)
+- `uDOS Core Integration` (SonicScrewdriver repo)
 
 ---
 
@@ -67,10 +67,10 @@ MeshCore is the P2P mesh network backbone for device-to-device communication:
 - NFC pairing
 
 **Device Catalog:**
-- [Sonic Devices Table](/sonic/datasets/sonic-devices.table.md)
+- `Sonic Devices Table` (SonicScrewdriver repo)
 
 **Setup:**
-- [MeshCore Setup](/knowledge/tech/devices/meshcore.md) (internal reference)
+- `MeshCore Setup` (SonicScrewdriver repo) (internal reference)
 
 ---
 
@@ -85,7 +85,7 @@ Wi-Fi access point devices for local network infrastructure:
 - Plugin caching and distribution
 
 **Specifications:** (in development)
-- See [BEACON-PORTAL.md](/docs/wiki/BEACON-PORTAL.md)
+- See `BEACON-PORTAL.md` (SonicScrewdriver repo)
 
 ---
 
@@ -99,8 +99,8 @@ Gaming-capable devices that can run RetroArch:
 - Handheld emulation devices
 
 **Guides:**
-- [RetroArch Single Profile Netplay](/sonic/docs/retroarch-single-profile-netplay.md)
-- [Sonic Stick Kodi Launcher](/sonic/docs/sonic-stick-kodi-launcher-flow-and-modes.md)
+- `RetroArch Single Profile Netplay` (SonicScrewdriver repo)
+- `Sonic Stick Kodi Launcher` (SonicScrewdriver repo)
 
 ---
 
@@ -114,8 +114,8 @@ Kodi-based media center configurations:
 - Streaming integration
 
 **Guides:**
-- [Sonic Stick Media Addon](/sonic/docs/sonic-stick-media-addon-brief.md)
-- [WantMyMTV Kiosk Wrapper](/sonic/docs/wantmymtv-kiosk-wrapper-spec.md)
+- `Sonic Stick Media Addon` (SonicScrewdriver repo)
+- `WantMyMTV Kiosk Wrapper` (SonicScrewdriver repo)
 
 ---
 
@@ -129,8 +129,8 @@ Pre-built firmware images and flashing tools:
 - Kodi/RetroArch payloads
 
 **Flashing Guide:**
-- [Overview](/sonic/docs/01-overview.md)
-- [Local Drives Setup](/sonic/docs/06-local-drives.md)
+- `Overview` (SonicScrewdriver repo)
+- `Local Drives Setup` (SonicScrewdriver repo)
 
 ---
 
@@ -145,7 +145,7 @@ Scripts for setting up new devices:
 - Mesh network pairing
 
 **Automation:**
-- [Sonic Scripts](/sonic/scripts/)
+- `Sonic Scripts` (SonicScrewdriver repo)
 
 ---
 
@@ -159,7 +159,7 @@ Visual themes and UI configurations for devices:
 - uDOS TUI color schemes
 
 **Customization:**
-- [UI README](/sonic/ui/README.md)
+- `UI README` (SonicScrewdriver repo)
 
 ---
 
@@ -224,10 +224,10 @@ Core device management code:
 
 ## Related Documentation
 
-- [SONIC-SCREWDRIVER.md](/docs/wiki/SONIC-SCREWDRIVER.md) — Device catalog spec
-- [BEACON-PORTAL.md](/docs/wiki/BEACON-PORTAL.md) — Wi-Fi infrastructure
-- [Sonic Roadmap](/docs/roadmap.md#sonic-roadmap) — Future device plans
-- [Sonic Changelog](/sonic/CHANGELOG.md) — Version history
+- `SONIC-SCREWDRIVER.md` (SonicScrewdriver repo) — Device catalog spec
+- `BEACON-PORTAL.md` (SonicScrewdriver repo) — Wi-Fi infrastructure
+- `Sonic Roadmap` (SonicScrewdriver repo) — Future device plans
+- `Sonic Changelog` (SonicScrewdriver repo) — Version history
 
 ---
 

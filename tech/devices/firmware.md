@@ -344,7 +344,7 @@ DEVICE DIAG D1
 
 - [Sonic Screwdriver](screwdriver.md) - Provisioning
 - [MeshCore Devices](meshcore.md) - Device types
-- [Mesh Setup](../networking/mesh-setup.md) - Network config
+- Mesh Setup (planned) - Network config
 
 ---
 

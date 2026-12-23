@@ -1,3 +1,8 @@
+---
+title: Changelog
+tags: [knowledge, changelog]
+personal: false
+---
 # Changelog
 
 ## Unreleased

@@ -20,3 +20,30 @@ This branch is a selective reconciliation proposal based on upstream, not a comp
 - [Navigation curation proposal](research/navigation.md)
 
 Published documents must pass the privacy and feed gate in the [layering and contribution contract](KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md): every document declares `personal: false`, enforced by `python3 bin/check_privacy.py`. Retained VERSION is upstream prerelease metadata, not proof of a verified edition. Standards and datasets beyond this proposal require selective review before import. Runtime code, environments and services remain with product owners.
+
+## Shelves
+
+- [Communication](communication/README.md)
+- [Datasets](datasets/README.md)
+- [Fire](fire/README.md)
+- [Food](food/README.md)
+- [Learn](learn/README.md)
+- [Making](making/README.md)
+- [Medical](medical/README.md)
+- [Navigation](navigation/README.md)
+- [Reference](reference/README.md)
+- [Research](research/README.md)
+- [Shelter](shelter/README.md)
+- [Skills](skills/README.md)
+- [Standards](standards/README.md)
+- [Survival](survival/README.md)
+- [Tech](tech/README.md)
+- [Water](water/README.md)
+- [Wellbeing](wellbeing/README.md)
+
+## Library
+
+- [Link plan 2026-12-24](research/link-plan-2026-12-24.md)
+- [Universal wiki link and tag standard](standards/WIKI-LINK-TAG-STANDARD.md)
+- [Feed](feed.md)
+- [Changelog](CHANGELOG.md)

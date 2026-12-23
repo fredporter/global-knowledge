@@ -377,10 +377,10 @@ Hint: Use TIMESTAMP() with day-of-week logic.
 
 ## 🔗 Related Patterns
 
-- **[Task Manager](task-manager.md)** - Full GTD implementation
-- **[Backup Automation](backup-system.md)** - Automated backups
-- **[Report Generator](report-generator.md)** - Weekly summaries
-- **[Menu System](interactive-menu.md)** - Build interactive UIs
+- **Task Manager (planned)** - Full GTD implementation
+- **Backup Automation (planned)** - Automated backups
+- **Report Generator (planned)** - Weekly summaries
+- **Menu System (planned)** - Build interactive UIs
 
 ---
 
@@ -414,4 +414,4 @@ Hint: Use TIMESTAMP() with day-of-week logic.
 **Maintenance**: Update sections monthly
 **Extensibility**: High - easy to add new sections
 
-**Next**: Try [Task Manager Pattern](task-manager.md) for full GTD workflow →
+**Next**: Try Task Manager Pattern (planned) for full GTD workflow →

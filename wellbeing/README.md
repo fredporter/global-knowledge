@@ -134,9 +134,9 @@ When adding well-being knowledge:
 ## Related Categories
 
 - **[Survival](../survival/README.md)** - Physical safety and basic needs
-- **[Productivity](../productivity/README.md)** - Sustainable work practices
+- **Productivity (planned)** - Sustainable work practices
 - **[Skills](../skills/README.md)** - Developing healthy habits
-- **[Community](../community/README.md)** - Social connection and support
+- **Community (planned)** - Social connection and support
 
 ---
 
