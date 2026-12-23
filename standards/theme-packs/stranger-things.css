@@ -1,0 +1,6 @@
+/* Stranger Things theme pack - The Upside Down. Neon red on black, Hawkins after dark. */
+[data-theme-pack="stranger-things"]{--usx-color-background:#0a0a0a;--usx-color-surface:#161616;
+--usx-color-surface-variant:#1f1f1f;--usx-color-on-surface:#f2e9e4;--usx-color-on-surface-muted:#b09a94;
+--usx-color-border:#5c1a1a;--usx-color-primary:#e62845;--usx-font-family-ui:var(--usx-font-family-serif)}
+[data-theme-pack="stranger-things"] h1{text-transform:uppercase;letter-spacing:var(--usx-letter-spacing-wide);
+color:var(--usx-color-primary)}

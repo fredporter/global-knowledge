@@ -1,0 +1,42 @@
+{
+  "format": "usx-theme-pack/1",
+  "packs": [
+    {
+      "id": "usx",
+      "name": "USX",
+      "description": "Clean semantic USX, light and dark.",
+      "css": null
+    },
+    {
+      "id": "kingdom",
+      "name": "Kingdom",
+      "description": "RPG parchment, serif and gold. A Space as a kingdom.",
+      "css": "kingdom.css",
+      "space_label": "Kingdom"
+    },
+    {
+      "id": "hitchhikers",
+      "name": "Hitchhiker's Guide",
+      "description": "Don't panic. Towel-ready, large friendly letters, deep-space terminal.",
+      "css": "hitchhikers.css"
+    },
+    {
+      "id": "stranger-things",
+      "name": "Stranger Things",
+      "description": "The Upside Down. Neon red on black, Hawkins after dark.",
+      "css": "stranger-things.css"
+    },
+    {
+      "id": "lonely-planet",
+      "name": "Lonely Planet",
+      "description": "Guidebook blue, maps and margins, ready for the road.",
+      "css": "lonely-planet.css"
+    },
+    {
+      "id": "nethack",
+      "name": "NetHack",
+      "description": "ASCII dungeon. @, corridors and very careful steps.",
+      "css": "nethack.css"
+    }
+  ]
+}

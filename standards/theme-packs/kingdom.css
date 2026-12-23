@@ -1,0 +1,12 @@
+/* Kingdom theme pack - RPG style, overrides USX semantic tokens only */
+[data-theme-pack="kingdom"]{
+--usx-color-background:#f3e9d2;--usx-color-background-alt:#eadfc2;
+--usx-color-surface:#fbf4e0;--usx-color-surface-variant:#efe2c4;
+--usx-color-surface-hover:#f6ecd2;--usx-color-on-surface:#3b2a16;
+--usx-color-on-surface-muted:#7a5c33;--usx-color-border:#c9a45c;
+--usx-color-border-light:#ddc28a;--usx-color-primary:#8a5a12;
+--usx-font-family-ui:var(--usx-font-family-serif);
+--usx-card-radius:var(--usx-radius-sm);--usx-btn-radius:var(--usx-radius-sm)}
+[data-theme-pack="kingdom"] .topbar{border-bottom:var(--usx-border-width-thick) solid var(--usx-color-border)}
+[data-theme-pack="kingdom"] .card{box-shadow:0 2px 0 var(--usx-color-border-light)}
+[data-theme-pack="kingdom"] h1{letter-spacing:var(--usx-letter-spacing-wide);text-transform:uppercase}

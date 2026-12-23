@@ -1,0 +1,5 @@
+/* Hitchhiker's Guide theme pack - Don't panic. Towel-ready, large friendly letters, deep-space terminal. */
+[data-theme-pack="hitchhikers"]{--usx-color-background:#0b1026;--usx-color-surface:#141b3d;
+--usx-color-surface-variant:#1b2450;--usx-color-on-surface:#e8ecff;--usx-color-on-surface-muted:#9aa7d9;
+--usx-color-border:#3d4a8a;--usx-color-primary:#ffd600;--usx-font-family-ui:var(--usx-font-family-mono)}
+[data-theme-pack="hitchhikers"] h1{text-transform:uppercase;letter-spacing:var(--usx-letter-spacing-wide)}

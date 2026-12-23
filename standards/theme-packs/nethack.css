@@ -1,0 +1,6 @@
+/* NetHack theme pack - ASCII dungeon. @, corridors and very careful steps. */
+[data-theme-pack="nethack"]{--usx-color-background:#000000;--usx-color-surface:#0d0d0d;
+--usx-color-surface-variant:#1a1a1a;--usx-color-on-surface:#c0c0c0;--usx-color-on-surface-muted:#808080;
+--usx-color-border:#404040;--usx-color-primary:#00c27b;--usx-font-family-ui:var(--usx-font-family-mono);
+--usx-card-radius:0;--usx-btn-radius:0}
+[data-theme-pack="nethack"] .card{box-shadow:none}

@@ -1,0 +1,5 @@
+/* Lonely Planet theme pack - Guidebook blue, maps and margins, ready for the road. */
+[data-theme-pack="lonely-planet"]{--usx-color-background:#eef6fb;--usx-color-surface:#ffffff;
+--usx-color-surface-variant:#dceef8;--usx-color-on-surface:#12344d;--usx-color-on-surface-muted:#4a6b82;
+--usx-color-border:#9fc6de;--usx-color-primary:#006ac9}
+[data-theme-pack="lonely-planet"] .card{border-top:var(--usx-border-width-thick) solid var(--usx-color-primary)}
