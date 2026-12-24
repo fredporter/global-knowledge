@@ -735,7 +735,7 @@ Method 2: Decorative patch
 ## Related Guides
 
 - **Tool Skills:** `GUIDE START tool-skills-maintenance`
-- **Knot Tying:** `GUIDE START knot-tying`
+- **Knot Tying:** [Knot tying](../shelter/knot_tying.md) (shelter shelf — the canonical home, not duplicated here)
 - **Emergency Repairs:** `GUIDE START emergency-repairs` (when created)
 
 ---

@@ -93,6 +93,6 @@ Ridge (top view):       Valley (top view):
 ---
 
 **Related Guides:**
-- Navigation Techniques Field Guide
-- Shadow Stick Method
-- Dead Reckoning Navigation
+- [Map reading](../navigation/map_reading.md) and [Compass use](../navigation/compass_use.md) (navigation shelf)
+- [Shadow stick method](../navigation/shadow_stick_method.md)
+- [Dead reckoning navigation](../navigation/dead_reckoning_navigation.md)

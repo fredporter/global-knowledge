@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 356,
+  "total_entries": 358,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -2699,8 +2699,8 @@
         "planning"
       ],
       "personal": false,
-      "bytes": 3075,
-      "sha256": "723b1fafa4d8cb3860dd8e139548c692f404dd3acdc7b8c8053c260a004ee4d0"
+      "bytes": 3307,
+      "sha256": "2622498254a53bc30ac49d03d9ed015fc1bf30869f5e9cc569445dbea97137c7"
     },
     {
       "path": "research/navigation.md",
@@ -2999,8 +2999,22 @@
         "index"
       ],
       "personal": false,
-      "bytes": 651,
-      "sha256": "bfaa1de3f7d4264100d40855a4a6e7a750e82db7733607a193284a98bfd89758"
+      "bytes": 787,
+      "sha256": "5c71864d5d8dcc1f538199e693abc90cafec2a5193294d9d7b122c88837f3206"
+    },
+    {
+      "path": "skills/bicycle-maintenance-basics.md",
+      "uid": "",
+      "title": "Bicycle maintenance basics",
+      "tags": [
+        "knowledge",
+        "skills",
+        "bicycle",
+        "maintenance"
+      ],
+      "personal": false,
+      "bytes": 3680,
+      "sha256": "1e3680a44a04ec0e665df2a2d9008ed5396548fd7b00b98b35863252a8e8dad4"
     },
     {
       "path": "skills/campfire-activities.md",
@@ -3038,8 +3052,8 @@
         "skills"
       ],
       "personal": false,
-      "bytes": 1928,
-      "sha256": "275d66995f4412de66730719685f010b53a38725aeb343430259b7f9c29bdbfd"
+      "bytes": 2091,
+      "sha256": "c423b38244acaeebce0f01edcd03022648b9d9b8f106e6235c6f1ca0e0a721d7"
     },
     {
       "path": "skills/sewing-mending-basics.md",
@@ -3051,8 +3065,8 @@
         "skills"
       ],
       "personal": false,
-      "bytes": 14274,
-      "sha256": "888bc21774b542aee1623c77ab93f54c65c6cfbd30b9d016a22e193718a439fd"
+      "bytes": 14348,
+      "sha256": "730bb36c95be884f2cd5f66ed0b4470c64ec9ebc8e318a855b70bf4d9efde659"
     },
     {
       "path": "skills/tool-skills-maintenance.md",
@@ -3066,6 +3080,20 @@
       "personal": false,
       "bytes": 16842,
       "sha256": "20ff587478521cea33c93e20d87d70237d4e458e75d71b63ab52a03f6e7f4bce"
+    },
+    {
+      "path": "skills/water-safety-basics.md",
+      "uid": "",
+      "title": "Water safety basics",
+      "tags": [
+        "knowledge",
+        "skills",
+        "water",
+        "safety"
+      ],
+      "personal": false,
+      "bytes": 3704,
+      "sha256": "997e637e4573340e158ba61e56baf1e1ca7e6ccf7a50736fc11bb3599a80ce25"
     },
     {
       "path": "standards/COMMUNICATIONS-LOOP-SPEC.md",

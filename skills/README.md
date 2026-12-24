@@ -5,7 +5,7 @@ personal: false
 ---
 # Skills
 
-Skills — practical capability guides: campfire, sewing, tool maintenance, map reading and games.
+Skills — practical capability guides: campfire, sewing, tool and bicycle maintenance, map reading, water safety and games.
 
 ## Entries
 
@@ -14,6 +14,8 @@ Skills — practical capability guides: campfire, sewing, tool maintenance, map 
 - [Map Reading Basics](map-reading-basics.md)
 - [Basic Sewing & Mending Skills](sewing-mending-basics.md)
 - [Basic Tool Skills & Maintenance](tool-skills-maintenance.md)
+- [Bicycle maintenance basics](bicycle-maintenance-basics.md)
+- [Water safety basics](water-safety-basics.md)
 
 ## Related
 
