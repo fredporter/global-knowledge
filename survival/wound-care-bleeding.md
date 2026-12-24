@@ -1,6 +1,6 @@
 ---
 uid: udos-guide-survival-20260129171000-UTC-L300AB74
-title: First Aid: Wound Care & Bleeding Control
+title: First Aid: Wound Care & Bleeding Control (Survival Edition)
 tags: [guide, knowledge, survival]
 status: living
 updated: 2026-01-30
@@ -13,7 +13,9 @@ personal: false
 ---
 
 
-# First Aid: Wound Care & Bleeding Control
+# First Aid: Wound Care & Bleeding Control (Survival Edition)
+
+> Survival edition. Canonical shelf copy: [First Aid: Wound Care & Bleeding Control](../medical/wound-care-bleeding.md).
 
 **Category**: Medical Knowledge
 **Difficulty**: Beginner to Intermediate

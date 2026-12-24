@@ -15,6 +15,8 @@ personal: false
 
 # Water Purification Methods
 
+> Canonical copy. Survival-shelf edition: [Water Purification Methods (Survival Edition)](../survival/water-purification-methods.md).
+
 **Category:** Water Safety  
 **Priority:** Critical ████████████  
 **Time Required:** 5-60 minutes  

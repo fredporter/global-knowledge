@@ -1,6 +1,6 @@
 ---
 uid: udos-guide-survival-20260129170300-UTC-L300AB67
-title: Australian Snakebite Treatment Guide
+title: Australian Snakebite Treatment Guide (Survival Edition)
 tags: [guide, knowledge, survival]
 status: living
 updated: 2026-01-30
@@ -13,7 +13,9 @@ personal: false
 ---
 
 
-# Australian Snakebite Treatment Guide
+# Australian Snakebite Treatment Guide (Survival Edition)
+
+> Survival edition. Canonical shelf copy: [Australian Snakebite Treatment Guide](../medical/snakebite-treatment.md).
 
 **Category:** Emergency Medical
 **Priority:** Critical ████████████

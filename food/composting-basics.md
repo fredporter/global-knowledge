@@ -15,6 +15,8 @@ personal: false
 
 # Composting Basics
 
+> Canonical copy. Survival-shelf edition: [Composting Basics (Survival Edition)](../survival/composting-basics.md).
+
 **Category**: Food Production
 **Difficulty**: Beginner
 **Time Required**: 2-12 months (method dependent)

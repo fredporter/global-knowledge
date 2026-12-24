@@ -1,9 +1,11 @@
 ---
-title: Singapore
+title: Singapore (City)
 tags: [knowledge, places, city, singapore]
 personal: false
 ---
-# Singapore
+# Singapore (City)
+
+> City entry. Country entry: [Singapore (Country)](../singapore.md).
 
 City seed entry for uPlace.
 

@@ -1,6 +1,6 @@
 ---
 uid: udos-guide-survival-20260129170500-UTC-L300AB69
-title: Solar Power Basics: Off-Grid Systems
+title: Solar Power Basics: Off-Grid Systems (Survival Edition)
 tags: [guide, knowledge, survival]
 status: living
 updated: 2026-01-30
@@ -13,7 +13,9 @@ personal: false
 ---
 
 
-# Solar Power Basics: Off-Grid Systems
+# Solar Power Basics: Off-Grid Systems (Survival Edition)
+
+> Survival edition. Canonical shelf copy: [Solar Power Basics: Off-Grid Systems](../making/solar-power-basics.md).
 
 **Category**: Energy & Power
 **Difficulty**: Intermediate

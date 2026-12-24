@@ -1,6 +1,6 @@
 ---
 uid: udos-guide-survival-20260129170800-UTC-L300AB72
-title: Australian Water Sources & Purification
+title: Australian Water Sources & Purification (Survival Edition)
 tags: [guide, knowledge, survival]
 status: living
 updated: 2026-01-30
@@ -13,7 +13,9 @@ personal: false
 ---
 
 
-# Australian Water Sources & Purification
+# Australian Water Sources & Purification (Survival Edition)
+
+> Survival edition. Canonical shelf copy: [Australian Water Sources & Purification](../water/water-sources.md).
 
 **Category:** Survival - Water
 **Priority:** Critical ████████████

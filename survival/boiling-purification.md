@@ -1,6 +1,6 @@
 ---
 uid: udos-guide-survival-20260129164600-UTC-L300AB50
-title: Water Purification: Boiling Method
+title: Water Purification: Boiling Method (Survival Edition)
 tags: [guide, knowledge, survival]
 status: living
 updated: 2026-01-30
@@ -13,7 +13,9 @@ personal: false
 ---
 
 
-# Water Purification: Boiling Method
+# Water Purification: Boiling Method (Survival Edition)
+
+> Survival edition. Canonical shelf copy: [Water Purification: Boiling Method](../water/boiling-purification.md).
 
 **Category**: Water Systems
 **Difficulty**: Beginner

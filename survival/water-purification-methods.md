@@ -1,6 +1,6 @@
 ---
 uid: udos-guide-survival-20260129170700-UTC-L300AB71
-title: Water Purification Methods
+title: Water Purification Methods (Survival Edition)
 tags: [guide, knowledge, survival]
 status: living
 updated: 2026-01-30
@@ -13,7 +13,9 @@ personal: false
 ---
 
 
-# Water Purification Methods
+# Water Purification Methods (Survival Edition)
+
+> Survival edition. Canonical shelf copy: [Water Purification Methods](../water/water-purification-methods.md).
 
 **Category:** Water Safety  
 **Priority:** Critical ████████████  

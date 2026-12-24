@@ -15,6 +15,8 @@ personal: false
 
 # Australian Water Sources & Purification
 
+> Canonical copy. Survival-shelf edition: [Australian Water Sources & Purification (Survival Edition)](../survival/water-sources-wilderness.md).
+
 **Location:** Australia-wide (AEST/AEDT/ACST/AWST)
 **Last Updated:** 2025-11-16-15-00-00-AEST
 **Grid Reference:** Continental Australia (M280-N450 × 140-240)

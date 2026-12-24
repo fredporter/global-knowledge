@@ -1,6 +1,6 @@
 ---
 uid: udos-guide-water-20251204101400-UTC-L300AB44
-title: Water Purification Methods
+title: Water Purification Methods (Beginner Guide)
 tags: [guide, knowledge, water]
 status: living
 updated: 2026-01-30
@@ -13,7 +13,9 @@ personal: false
 ---
 
 
-# Water Purification Methods
+# Water Purification Methods (Beginner Guide)
+
+> Beginner guide. Full guide: [Water Purification Methods](water-purification-methods.md); survival edition: [Water Purification Methods (Survival Edition)](../survival/water-purification-methods.md).
 
 **Category:** water
 **Difficulty:** beginner

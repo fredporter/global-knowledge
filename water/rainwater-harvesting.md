@@ -15,6 +15,8 @@ personal: false
 
 # Rainwater Harvesting Systems
 
+> Canonical copy. Survival-shelf edition: [Rainwater Harvesting Systems (Survival Edition)](../survival/rainwater-harvesting.md).
+
 **Category**: Water Systems
 **Difficulty**: Beginner to Intermediate
 **Time Required**: Hours to days (system size)

@@ -15,6 +15,8 @@ personal: false
 
 # Water Purification: Chemical Methods
 
+> Canonical copy. Survival-shelf edition: [Water Purification: Chemical Methods (Survival Edition)](../survival/chemical-purification.md).
+
 **Category**: Water Systems
 **Difficulty**: Beginner
 **Time Required**: 30 minutes to 4 hours (depending on method)

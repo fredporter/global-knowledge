@@ -15,6 +15,8 @@ personal: false
 
 # Food Preservation: Drying & Dehydration
 
+> Canonical copy. Survival-shelf edition: [Food Preservation: Drying & Dehydration (Survival Edition)](../survival/drying-dehydration.md).
+
 **Category**: Food Production
 **Difficulty**: Beginner to Intermediate
 **Time Required**: Hours to days (method dependent)

@@ -1,6 +1,6 @@
 ---
 uid: udos-guide-survival-20260129165200-UTC-L300AB56
-title: Food Preservation: Drying & Dehydration
+title: Food Preservation: Drying & Dehydration (Survival Edition)
 tags: [guide, knowledge, survival]
 status: living
 updated: 2026-01-30
@@ -13,7 +13,9 @@ personal: false
 ---
 
 
-# Food Preservation: Drying & Dehydration
+# Food Preservation: Drying & Dehydration (Survival Edition)
+
+> Survival edition. Canonical shelf copy: [Food Preservation: Drying & Dehydration](../food/drying-dehydration.md).
 
 **Category**: Food Production
 **Difficulty**: Beginner to Intermediate

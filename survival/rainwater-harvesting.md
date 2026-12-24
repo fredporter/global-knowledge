@@ -1,6 +1,6 @@
 ---
 uid: udos-guide-survival-20260129170000-UTC-L300AB64
-title: Rainwater Harvesting Systems
+title: Rainwater Harvesting Systems (Survival Edition)
 tags: [guide, knowledge, survival]
 status: living
 updated: 2026-01-30
@@ -13,7 +13,9 @@ personal: false
 ---
 
 
-# Rainwater Harvesting Systems
+# Rainwater Harvesting Systems (Survival Edition)
+
+> Survival edition. Canonical shelf copy: [Rainwater Harvesting Systems](../water/rainwater-harvesting.md).
 
 **Category**: Water Systems
 **Difficulty**: Beginner to Intermediate

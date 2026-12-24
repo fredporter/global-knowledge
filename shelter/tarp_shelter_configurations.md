@@ -15,6 +15,8 @@ personal: false
 
 # Tarp Shelter Configurations
 
+> Canonical copy. Survival-shelf edition: [Tarp Shelter Configurations (Survival Edition)](../survival/tarp-shelter-configurations.md).
+
 **Category:** shelter
 **Difficulty:** beginner
 **Generated:** 2025-11-24

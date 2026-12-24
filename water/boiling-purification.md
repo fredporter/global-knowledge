@@ -15,6 +15,8 @@ personal: false
 
 # Water Purification: Boiling Method
 
+> Canonical copy. Survival-shelf edition: [Water Purification: Boiling Method (Survival Edition)](../survival/boiling-purification.md).
+
 **Category**: Water Systems
 **Difficulty**: Beginner
 **Time Required**: 15-30 minutes

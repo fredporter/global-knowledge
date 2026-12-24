@@ -15,6 +15,8 @@ personal: false
 
 # Wild Edible Plants: Basics & Safety
 
+> Canonical copy. Survival-shelf edition: [Wild Edible Plants: Basics & Safety (Survival Edition)](../survival/wild-edible-basics.md).
+
 **Category**: Food Production
 **Difficulty**: Intermediate
 **Time Required**: Ongoing learning

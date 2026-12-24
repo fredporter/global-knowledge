@@ -1,9 +1,9 @@
 ---
-title: Singapore
+title: Singapore (Country)
 tags: [knowledge, places, country, singapore]
 personal: false
 ---
-# Singapore
+# Singapore (Country)
 
 Country seed entry. Capital: Singapore. Continent: Asia.
 

@@ -15,6 +15,8 @@ personal: false
 
 # Solar Power Basics: Off-Grid Systems
 
+> Canonical copy. Survival-shelf edition: [Solar Power Basics: Off-Grid Systems (Survival Edition)](../survival/solar-power-basics.md).
+
 **Category**: Energy & Power
 **Difficulty**: Intermediate
 **Time Required**: System dependent

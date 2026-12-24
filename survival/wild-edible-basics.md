@@ -1,6 +1,6 @@
 ---
 uid: udos-guide-survival-20260129170900-UTC-L300AB73
-title: Wild Edible Plants: Basics & Safety
+title: Wild Edible Plants: Basics & Safety (Survival Edition)
 tags: [guide, knowledge, survival]
 status: living
 updated: 2026-01-30
@@ -13,7 +13,9 @@ personal: false
 ---
 
 
-# Wild Edible Plants: Basics & Safety
+# Wild Edible Plants: Basics & Safety (Survival Edition)
+
+> Survival edition. Canonical shelf copy: [Wild Edible Plants: Basics & Safety](../food/wild-edible-basics.md).
 
 **Category**: Food Production
 **Difficulty**: Intermediate

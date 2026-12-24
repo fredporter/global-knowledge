@@ -15,6 +15,8 @@ personal: false
 
 # First Aid: Wound Care & Bleeding Control
 
+> Canonical copy. Survival-shelf edition: [First Aid: Wound Care & Bleeding Control (Survival Edition)](../survival/wound-care-bleeding.md).
+
 **Category**: Medical Knowledge
 **Difficulty**: Beginner to Intermediate
 **Time Required**: Varies by severity

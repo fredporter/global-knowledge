@@ -1,6 +1,6 @@
 ---
 uid: udos-guide-survival-20260129170600-UTC-L300AB70
-title: Tarp Shelter Configurations
+title: Tarp Shelter Configurations (Survival Edition)
 tags: [guide, knowledge, survival]
 status: living
 updated: 2026-01-30
@@ -13,7 +13,9 @@ personal: false
 ---
 
 
-# Tarp Shelter Configurations
+# Tarp Shelter Configurations (Survival Edition)
+
+> Survival edition. Canonical shelf copy: [Tarp Shelter Configurations](../shelter/tarp_shelter_configurations.md).
 
 **Category**: Shelter & Building
 **Difficulty**: Beginner to Intermediate

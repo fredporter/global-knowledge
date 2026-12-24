@@ -1,6 +1,6 @@
 ---
 uid: udos-guide-survival-20260129165000-UTC-L300AB54
-title: Water Purification: Chemical Methods
+title: Water Purification: Chemical Methods (Survival Edition)
 tags: [guide, knowledge, survival]
 status: living
 updated: 2026-01-30
@@ -13,7 +13,9 @@ personal: false
 ---
 
 
-# Water Purification: Chemical Methods
+# Water Purification: Chemical Methods (Survival Edition)
+
+> Survival edition. Canonical shelf copy: [Water Purification: Chemical Methods](../water/chemical-purification.md).
 
 **Category**: Water Systems
 **Difficulty**: Beginner

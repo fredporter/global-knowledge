@@ -1,6 +1,6 @@
 ---
 uid: udos-guide-survival-20260129165100-UTC-L300AB55
-title: Composting Basics
+title: Composting Basics (Survival Edition)
 tags: [guide, knowledge, survival]
 status: living
 updated: 2026-01-30
@@ -13,7 +13,9 @@ personal: false
 ---
 
 
-# Composting Basics
+# Composting Basics (Survival Edition)
+
+> Survival edition. Canonical shelf copy: [Composting Basics](../food/composting-basics.md).
 
 **Category**: Food Production
 **Difficulty**: Beginner

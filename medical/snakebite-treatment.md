@@ -15,6 +15,8 @@ personal: false
 
 # Australian Snakebite Treatment Guide
 
+> Canonical copy. Survival-shelf edition: [Australian Snakebite Treatment Guide (Survival Edition)](../survival/snakebite-treatment.md).
+
 **Location:** Australia-wide (AEST/AEDT/ACST/AWST)
 **Last Updated:** 2025-11-16-14-45-00-AEST
 **Grid Reference:** Continental Australia (M280-N450 × 140-240)

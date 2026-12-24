@@ -710,8 +710,8 @@
         "food"
       ],
       "personal": false,
-      "bytes": 12898,
-      "sha256": "92a547e2c8ecb89736e4c80d9372dddbfd91d4d1d7e2a81c73b3194389e207a7"
+      "bytes": 13015,
+      "sha256": "cf452edd7d66903031925925def3c08daa3febea1ad2705f2f0183ae91ff42cb"
     },
     {
       "path": "food/cooking_methods.md",
@@ -736,8 +736,8 @@
         "food"
       ],
       "personal": false,
-      "bytes": 13706,
-      "sha256": "27ebb7dad2017a2dcf1fd283e928cde28a3c37eee216d380475cfdc28ac8acc1"
+      "bytes": 13846,
+      "sha256": "bfcb525a89503c812dd294dcd75a9058d11f717d854e282dc1feaa7f113f9709"
     },
     {
       "path": "food/drying_foods.md",
@@ -918,8 +918,8 @@
         "food"
       ],
       "personal": false,
-      "bytes": 12437,
-      "sha256": "486d868927a9246e153c6425f88cb53d4a35f9dc4e4d72856ee144aa64b8568e"
+      "bytes": 12573,
+      "sha256": "c89022a2190d82b391c9870e74b1321a2bf2ea6a4cfbbbd0cd37ea2ca9f6d021"
     },
     {
       "path": "food/wild_edible_roots_and_tubers.md",
@@ -1208,8 +1208,8 @@
         "making"
       ],
       "personal": false,
-      "bytes": 14315,
-      "sha256": "388cbffc5cbefe0757ef04e3be5803e515f97c2ba85bdcb07baa6a7f4bb213d9"
+      "bytes": 14452,
+      "sha256": "2bb593ad3fe7cdafc66954bafec52f7474d17887d2be6d6313501a3e28dd6c45"
     },
     {
       "path": "making/water-collection-systems.md",
@@ -1521,8 +1521,8 @@
         "medical"
       ],
       "personal": false,
-      "bytes": 28854,
-      "sha256": "7b169aa3d749040489321a5e0e5c4a4ff0c0e8d9ada3cadb6788c1f2cd882adf"
+      "bytes": 28992,
+      "sha256": "e36122961181ccfc428d48ca67feab2dcb1814c9fae2bb311928bef1920e7b6d"
     },
     {
       "path": "medical/splinting_techniques.md",
@@ -1560,8 +1560,8 @@
         "medical"
       ],
       "personal": false,
-      "bytes": 13215,
-      "sha256": "5ef9332f556644d62e3dbd7d337289f4a0d946c9907ee1a1c2b3dabc3e8c6b1d"
+      "bytes": 13357,
+      "sha256": "66d67554a35e397f5f0a93a1b4fcf812177fcbd467cd7a0fa84c0133b43d8d16"
     },
     {
       "path": "medical/wound_care.md",
@@ -2132,7 +2132,7 @@
     {
       "path": "places/cities/singapore.md",
       "uid": "",
-      "title": "Singapore",
+      "title": "Singapore (City)",
       "tags": [
         "knowledge",
         "places",
@@ -2140,8 +2140,8 @@
         "singapore"
       ],
       "personal": false,
-      "bytes": 438,
-      "sha256": "af67b307fe05ee4ba3c061b1a85bd3ca71cbee862dac2ab72c7d3dfe8974af14"
+      "bytes": 522,
+      "sha256": "13d211bc066694629e68b2120fb09123bad3c2cdfa7c29fc4ac5a93c23492f46"
     },
     {
       "path": "places/cities/sydney.md",
@@ -2230,7 +2230,7 @@
     {
       "path": "places/singapore.md",
       "uid": "",
-      "title": "Singapore",
+      "title": "Singapore (Country)",
       "tags": [
         "knowledge",
         "places",
@@ -2238,8 +2238,8 @@
         "singapore"
       ],
       "personal": false,
-      "bytes": 364,
-      "sha256": "4d54d05e19501dfa19bdae549a7971df8268db95de8a190e6345fde77cecc77f"
+      "bytes": 384,
+      "sha256": "b2219f7dc21471ec420f2e463af95707a24c224c38be9619a0da011026b0c2a9"
     },
     {
       "path": "places/united-kingdom.md",
@@ -2877,8 +2877,8 @@
         "shelter"
       ],
       "personal": false,
-      "bytes": 11289,
-      "sha256": "cd0d81912de515958e0fe6ec2a62189f21db538bb831610c5d1ed764b96b93eb"
+      "bytes": 11426,
+      "sha256": "0c0b798c8aa9b511c9399bcf2cdd1cf0d4755323f71119c9c3ac70fd623622a1"
     },
     {
       "path": "shelter/tropical_shelter_building.md",
@@ -3165,15 +3165,15 @@
     {
       "path": "survival/boiling-purification.md",
       "uid": "udos-guide-survival-20260129164600-UTC-L300AB50",
-      "title": "Water Purification: Boiling Method",
+      "title": "Water Purification: Boiling Method (Survival Edition)",
       "tags": [
         "guide",
         "knowledge",
         "survival"
       ],
       "personal": false,
-      "bytes": 7138,
-      "sha256": "302924af46a57fc37f3661f815900d3229aec678b9312185d07b1e4514ea60ce"
+      "bytes": 7291,
+      "sha256": "593aebdeb959bed69e1da4b9af39d3efbde57a543fac33521007bee66b4a86da"
     },
     {
       "path": "survival/bush-navigation.md",
@@ -3217,41 +3217,41 @@
     {
       "path": "survival/chemical-purification.md",
       "uid": "udos-guide-survival-20260129165000-UTC-L300AB54",
-      "title": "Water Purification: Chemical Methods",
+      "title": "Water Purification: Chemical Methods (Survival Edition)",
       "tags": [
         "guide",
         "knowledge",
         "survival"
       ],
       "personal": false,
-      "bytes": 9175,
-      "sha256": "e4bdc0b6dec15cfa73134295613e92ef5a4a7e25a0bff09597490d7e43c172c0"
+      "bytes": 9331,
+      "sha256": "c0a2a9c39f1da4821acd17cc8020ed919cb21ae6169baa8072cfb44c6cca4c2b"
     },
     {
       "path": "survival/composting-basics.md",
       "uid": "udos-guide-survival-20260129165100-UTC-L300AB55",
-      "title": "Composting Basics",
+      "title": "Composting Basics (Survival Edition)",
       "tags": [
         "guide",
         "knowledge",
         "survival"
       ],
       "personal": false,
-      "bytes": 12620,
-      "sha256": "69faa1bdbdf99f2a9843af877fc3a93c5bbc7013050b655c611dc34b49f3e14b"
+      "bytes": 12752,
+      "sha256": "c2020900807dd9b9aaa1242812504eb6039527677b2231496ac5a209b1a95ad0"
     },
     {
       "path": "survival/drying-dehydration.md",
       "uid": "udos-guide-survival-20260129165200-UTC-L300AB56",
-      "title": "Food Preservation: Drying & Dehydration",
+      "title": "Food Preservation: Drying & Dehydration (Survival Edition)",
       "tags": [
         "guide",
         "knowledge",
         "survival"
       ],
       "personal": false,
-      "bytes": 13474,
-      "sha256": "63ef54bc1d865de24223d24fb6c0414aa5cfa81d946af8ee4711aea45d61982a"
+      "bytes": 13629,
+      "sha256": "182884f762e7500dac7f0734bbbd7703f4c06baec7b85f47da1d98f6d1ad8dd5"
     },
     {
       "path": "survival/emergency-debris-hut.md",
@@ -3347,15 +3347,15 @@
     {
       "path": "survival/rainwater-harvesting.md",
       "uid": "udos-guide-survival-20260129170000-UTC-L300AB64",
-      "title": "Rainwater Harvesting Systems",
+      "title": "Rainwater Harvesting Systems (Survival Edition)",
       "tags": [
         "guide",
         "knowledge",
         "survival"
       ],
       "personal": false,
-      "bytes": 12792,
-      "sha256": "614f1b46ec6d228262e93454208d0bb5f801a223a5a01f4e5513c7e312f2f26c"
+      "bytes": 12939,
+      "sha256": "0c0b1140375e52bce19c6db268bea0f1196e83871e40c32b2d508a010ba05a3b"
     },
     {
       "path": "survival/shelter-construction.md",
@@ -3386,15 +3386,15 @@
     {
       "path": "survival/snakebite-treatment.md",
       "uid": "udos-guide-survival-20260129170300-UTC-L300AB67",
-      "title": "Australian Snakebite Treatment Guide",
+      "title": "Australian Snakebite Treatment Guide (Survival Edition)",
       "tags": [
         "guide",
         "knowledge",
         "survival"
       ],
       "personal": false,
-      "bytes": 27060,
-      "sha256": "7fb98da7a93170a4e9e3c0da3e57ecc047b2910ca4d3c06f47974a264ac9ddf5"
+      "bytes": 27216,
+      "sha256": "a21155d05e95d70b33e2bdd07d3f477856a7ad86f46d3325275d7ce72fe6dfe7"
     },
     {
       "path": "survival/snow-shelters.md",
@@ -3412,80 +3412,80 @@
     {
       "path": "survival/solar-power-basics.md",
       "uid": "udos-guide-survival-20260129170500-UTC-L300AB69",
-      "title": "Solar Power Basics: Off-Grid Systems",
+      "title": "Solar Power Basics: Off-Grid Systems (Survival Edition)",
       "tags": [
         "guide",
         "knowledge",
         "survival"
       ],
       "personal": false,
-      "bytes": 14319,
-      "sha256": "4d15c6e426ab05758c0bb22c62ec3b5a40916d6ee94fdd77a9ab4e108ca5f14e"
+      "bytes": 14473,
+      "sha256": "35cf0a3c7e27b4de70f7b434f44759cc06708977162269bce14ae7b57cd7de18"
     },
     {
       "path": "survival/tarp-shelter-configurations.md",
       "uid": "udos-guide-survival-20260129170600-UTC-L300AB70",
-      "title": "Tarp Shelter Configurations",
+      "title": "Tarp Shelter Configurations (Survival Edition)",
       "tags": [
         "guide",
         "knowledge",
         "survival"
       ],
       "personal": false,
-      "bytes": 11410,
-      "sha256": "d5d6069c523a09516cf0d53f334286c1e27500ecb24f2545a4bd3b013cb1af8b"
+      "bytes": 11565,
+      "sha256": "fd57a49f36868f1da678f7fecc1d3ec25e4c42b40e04d077747246ae52bd317c"
     },
     {
       "path": "survival/water-purification-methods.md",
       "uid": "udos-guide-survival-20260129170700-UTC-L300AB71",
-      "title": "Water Purification Methods",
+      "title": "Water Purification Methods (Survival Edition)",
       "tags": [
         "guide",
         "knowledge",
         "survival"
       ],
       "personal": false,
-      "bytes": 27035,
-      "sha256": "d3222fdaa58bbab58d2ac3acf085134f3547c16a9c59a77392745b5640b6bad6"
+      "bytes": 27186,
+      "sha256": "20bc3a9347e7aa72ee81183c99edb2d4c0125485d2dc5034eebe6af8f25107fb"
     },
     {
       "path": "survival/water-sources-wilderness.md",
       "uid": "udos-guide-survival-20260129170800-UTC-L300AB72",
-      "title": "Australian Water Sources & Purification",
+      "title": "Australian Water Sources & Purification (Survival Edition)",
       "tags": [
         "guide",
         "knowledge",
         "survival"
       ],
       "personal": false,
-      "bytes": 28021,
-      "sha256": "76786d315431b7727d17655678bf3061502e0c4b3363359dfcd90c7cb08a1e6f"
+      "bytes": 28172,
+      "sha256": "8d9a124070a42f5533711c308ff6b7980d661fb6df1982e9dd2bc1f39b00f5c8"
     },
     {
       "path": "survival/wild-edible-basics.md",
       "uid": "udos-guide-survival-20260129170900-UTC-L300AB73",
-      "title": "Wild Edible Plants: Basics & Safety",
+      "title": "Wild Edible Plants: Basics & Safety (Survival Edition)",
       "tags": [
         "guide",
         "knowledge",
         "survival"
       ],
       "personal": false,
-      "bytes": 12185,
-      "sha256": "675936cda7350f2799d7f6f383a47b146355c6ae2a50aa81e5165cd89b1bdffe"
+      "bytes": 12336,
+      "sha256": "f41ea697e80e12a4154a8115d6f0c5743a47832481028c40dbf5f8404cc7607e"
     },
     {
       "path": "survival/wound-care-bleeding.md",
       "uid": "udos-guide-survival-20260129171000-UTC-L300AB74",
-      "title": "First Aid: Wound Care & Bleeding Control",
+      "title": "First Aid: Wound Care & Bleeding Control (Survival Edition)",
       "tags": [
         "guide",
         "knowledge",
         "survival"
       ],
       "personal": false,
-      "bytes": 11582,
-      "sha256": "164ccf2491de380ddbf8c8a3b3c7906d943c13f7650120e6887c170480aeaf72"
+      "bytes": 11742,
+      "sha256": "d57b8965860f50c58b98f57b7c5b6fedf740bc36416966e9da50f383a4fdd923"
     },
     {
       "path": "tech/README.md",
@@ -4148,8 +4148,8 @@
         "water"
       ],
       "personal": false,
-      "bytes": 8309,
-      "sha256": "0c5f0bb4e4a314060b503a0b5b0b2be6fc0321f431aae3c0fec34c55819f38a1"
+      "bytes": 8446,
+      "sha256": "18c6e68bde9fa3c4a920d0fb259c52120570c0a2ca0fd4ca40b14a3cbef64ef2"
     },
     {
       "path": "water/chemical-purification.md",
@@ -4161,8 +4161,8 @@
         "water"
       ],
       "personal": false,
-      "bytes": 9281,
-      "sha256": "5c2f612d275ba4035e53ca641690763757bb1dfae2acc795e3f9d3775f1cf200"
+      "bytes": 9421,
+      "sha256": "e11e33468f99681da5cd0175daad7093f4aaae4ccfbf690a894b367184faf090"
     },
     {
       "path": "water/coastal_water_desalination.md",
@@ -4265,8 +4265,8 @@
         "water"
       ],
       "personal": false,
-      "bytes": 14119,
-      "sha256": "2da5ff08a2aeaba1487264787f86d164d6058cf5b89bb5277b5200aee7e42f8b"
+      "bytes": 14250,
+      "sha256": "52f7acc75f2197148e1eb1b343dff378193d1a08f9df9ba96ef7d701c016bf97"
     },
     {
       "path": "water/rainwater_collection.md",
@@ -4343,8 +4343,8 @@
         "water"
       ],
       "personal": false,
-      "bytes": 28000,
-      "sha256": "67af8688bd1ba02549ed3d1eb06fd4a7f173a41b71e10e9bf1a6a675ec044740"
+      "bytes": 28135,
+      "sha256": "42d090c4f8b69cea8006b59c5bee8c08f7f97582ac7656833ca9de0abd03125d"
     },
     {
       "path": "water/water-sources.md",
@@ -4356,8 +4356,8 @@
         "water"
       ],
       "personal": false,
-      "bytes": 28792,
-      "sha256": "e93a83c9bd84a875f98688d7f6f9e9d979daa3849b9499f3df8a3b3f6dc10e71"
+      "bytes": 28938,
+      "sha256": "c3070b8cf73a061dbb4188345b0b00fd49868bc5cf17678b29b3aabc4c9fc79d"
     },
     {
       "path": "water/water_conservation.md",
@@ -4401,15 +4401,15 @@
     {
       "path": "water/water_purification_methods.md",
       "uid": "udos-guide-water-20251204101400-UTC-L300AB44",
-      "title": "Water Purification Methods",
+      "title": "Water Purification Methods (Beginner Guide)",
       "tags": [
         "guide",
         "knowledge",
         "water"
       ],
       "personal": false,
-      "bytes": 7651,
-      "sha256": "7210e863cd6ba05ce171601841173f74d0f8b1c6dac7e4a8fb954e7a0c95bfa7"
+      "bytes": 7887,
+      "sha256": "7d3598fda178c33850419f552da479ae710accc1932a2b1a76b542cfe77068c6"
     },
     {
       "path": "water/water_quality_testing.md",
