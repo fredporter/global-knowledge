@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 349,
+  "total_entries": 351,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -3553,8 +3553,22 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 8412,
-      "sha256": "f479b153cc539243e514148db948f4765c881159d1e0e19d91e8c241d82e7902"
+      "bytes": 8621,
+      "sha256": "58c7e6d7f9a5307d9b3f65d03c8a16b5371808b303f04a9060b25dd1c7639a6a"
+    },
+    {
+      "path": "tech/backup-automation.md",
+      "uid": "",
+      "title": "Backup automation",
+      "tags": [
+        "knowledge",
+        "tech",
+        "backup",
+        "automation"
+      ],
+      "personal": false,
+      "bytes": 3198,
+      "sha256": "872e453ee26463929f564224e64c7603e4faf34f6071066a578f69b3920fa3d3"
     },
     {
       "path": "tech/control-flow.md",
@@ -3580,8 +3594,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 10760,
-      "sha256": "0c296138d6081274a889c8574f4b3f8f4f12663f12f2ceaf951d1117acd2b8fd"
+      "bytes": 10796,
+      "sha256": "8f07577d3d472619c92b3945ec03e67365daf0d1350de533555ea1d71b9b0e22"
     },
     {
       "path": "tech/data-types.md",
@@ -3989,6 +4003,20 @@
       "personal": false,
       "bytes": 9594,
       "sha256": "f4aa5af2ed1706a70bf7e7af5cb7749d65e5778fbb4b45a8e4346ac69424107e"
+    },
+    {
+      "path": "tech/task-manager.md",
+      "uid": "",
+      "title": "Task manager pattern",
+      "tags": [
+        "knowledge",
+        "tech",
+        "productivity",
+        "automation"
+      ],
+      "personal": false,
+      "bytes": 2942,
+      "sha256": "0252045aafc13b43e9263089eac109493b87cf76b9651689b9ede661144cac93"
     },
     {
       "path": "tech/ucode-manual.md",
