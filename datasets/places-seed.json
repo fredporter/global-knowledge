@@ -163,6 +163,46 @@
       "lat": 40.7128,
       "lon": -74.006,
       "timezone": "America/New_York"
+    },
+    {
+      "uid": "place-fremantle",
+      "name": "Fremantle",
+      "type": "city",
+      "country": "Australia",
+      "region": "Western Australia",
+      "lat": -32.0569,
+      "lon": 115.7439,
+      "timezone": "Australia/Perth"
+    },
+    {
+      "uid": "place-alice-springs",
+      "name": "Alice Springs",
+      "type": "city",
+      "country": "Australia",
+      "region": "Northern Territory",
+      "lat": -23.8067,
+      "lon": 133.8691,
+      "timezone": "Australia/Darwin"
+    },
+    {
+      "uid": "place-wellington",
+      "name": "Wellington",
+      "type": "city",
+      "country": "New Zealand",
+      "region": "Wellington Region",
+      "lat": -41.2865,
+      "lon": 174.7762,
+      "timezone": "Pacific/Auckland"
+    },
+    {
+      "uid": "place-christchurch",
+      "name": "Christchurch",
+      "type": "city",
+      "country": "New Zealand",
+      "region": "Canterbury",
+      "lat": -43.5321,
+      "lon": 172.6362,
+      "timezone": "Pacific/Auckland"
     }
   ]
 }

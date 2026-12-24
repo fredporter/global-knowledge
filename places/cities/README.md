@@ -14,10 +14,12 @@ climate, transport, culture, practical notes).
 ## Australia
 
 - [Adelaide](adelaide.md)
+- [Alice Springs](alice-springs.md)
 - [Brisbane](brisbane.md)
 - [Cairns](cairns.md)
 - [Canberra](canberra.md)
 - [Darwin](darwin.md)
+- [Fremantle](fremantle.md)
 - [Geraldton](geraldton.md)
 - [Hobart](hobart.md)
 - [Melbourne](melbourne.md)
@@ -27,16 +29,13 @@ climate, transport, culture, practical notes).
 ## World
 
 - [Auckland](auckland.md) — New Zealand
+- [Christchurch](christchurch.md) — New Zealand
 - [London](london.md) — United Kingdom
 - [New York](new-york.md) — United States
 - [Paris](paris.md) — France
 - [Singapore](singapore.md) — Singapore
 - [Tokyo](tokyo.md) — Japan
-
-## Planned
-
-- (planned) Fremantle, Alice Springs, Wellington, Christchurch — add as
-  seed entries with coordinates and UIDs before linking here.
+- [Wellington](wellington.md) — New Zealand
 
 ## Related
 
