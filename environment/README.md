@@ -28,6 +28,10 @@ resources cycling.
   Matching plant, season and place; zone systems and microclimates
 - [Seed saving](seed-saving.md) - Selecting, cleaning and storing
   seed so varieties adapt to a place
+- [Rainwater rules and rebates](rainwater-rules-and-rebates.md) -
+  The permission checklist: collection, use, installation, rebates
+- [Native planting for pollinators](native-planting-for-pollinators.md) -
+  Flowering sequence, nesting sites and local provenance
 
 ## Cross-shelf systems
 
@@ -56,5 +60,5 @@ resources cycling.
 
 ## Expansion queue
 
-- Rainwater rules and rebates by jurisdiction (planned)
-- Native planting for pollinators (planned)
+- Empty at 2026-12-24: rainwater rules and native planting
+  landed, retiring the last planned markers on this shelf.

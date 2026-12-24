@@ -81,5 +81,5 @@ becomes the local planting calendar no book can sell you.
 Expand into the space and water you actually have, and let
 the zone — not the seed catalogue photograph — set the menu.
 
-See also Native planting for pollinators (planned) and
+See also [Native planting for pollinators](native-planting-for-pollinators.md) and
 [Water collection systems](../making/water-collection-systems.md).

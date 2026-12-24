@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 347,
+  "total_entries": 349,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -342,8 +342,8 @@
         "sustainability"
       ],
       "personal": false,
-      "bytes": 2295,
-      "sha256": "0f28b671fda9ddcc7af1c33b968e2b78bde4a8b76e8917593f91801a56bab670"
+      "bytes": 2577,
+      "sha256": "3def876d68ece8bba631c21c97df1577621e4ef6432d88c11e320e51a4fc4bd9"
     },
     {
       "path": "environment/composting-and-soil.md",
@@ -370,8 +370,36 @@
         "climate"
       ],
       "personal": false,
-      "bytes": 3659,
-      "sha256": "8ee41d882127fdebd16a3126db37afb40182b6d89b0d1ad67aa3a6b13064109f"
+      "bytes": 3687,
+      "sha256": "8ee9584db1e28cc7f6f20f430b48104e2f57d6aff778071029cce1ab03d7f7c1"
+    },
+    {
+      "path": "environment/native-planting-for-pollinators.md",
+      "uid": "",
+      "title": "Native planting for pollinators",
+      "tags": [
+        "knowledge",
+        "environment",
+        "gardening",
+        "pollinators"
+      ],
+      "personal": false,
+      "bytes": 3357,
+      "sha256": "355f08f1cd8e94cb4ef576268249b04acc90fb10fbaedcdabbb5f4e4e0879f83"
+    },
+    {
+      "path": "environment/rainwater-rules-and-rebates.md",
+      "uid": "",
+      "title": "Rainwater rules and rebates",
+      "tags": [
+        "knowledge",
+        "environment",
+        "water",
+        "regulation"
+      ],
+      "personal": false,
+      "bytes": 3748,
+      "sha256": "53395023512e95bf96cdefa7aef1787639af7a2cceef27d03735216d590bf618"
     },
     {
       "path": "environment/seed-saving.md",
@@ -2657,8 +2685,8 @@
         "planning"
       ],
       "personal": false,
-      "bytes": 2673,
-      "sha256": "d67824b4e4cbfede5f30d495692a60d549f7157677dccf445928f2086caef13f"
+      "bytes": 2698,
+      "sha256": "d874a790a2bcc004aeee001c800a641d435047ecd9b7702ee253c506100973b9"
     },
     {
       "path": "research/navigation.md",
