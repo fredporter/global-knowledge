@@ -1657,8 +1657,8 @@
         "survival"
       ],
       "personal": false,
-      "bytes": 11453,
-      "sha256": "12e2bdac1a31a3e9d05533fd3c2e73192bb283e01cf4a1362caf1444cb78d1af"
+      "bytes": 2249,
+      "sha256": "2bc322fcceb84643a2329dde1e193995e4e69ba73c4eead2d5f990610b0d881d"
     },
     {
       "path": "navigation/astronomy-navigation-guide.md",
@@ -2726,8 +2726,8 @@
         "survival"
       ],
       "personal": false,
-      "bytes": 8855,
-      "sha256": "ae7fb1a18c6ad65fed2d5cf97e8f2b333b5a1c19c0dffc5d2b29fbb6c2fc4375"
+      "bytes": 2045,
+      "sha256": "5c232747c883f31a198b8317c4c8af76bbfefa7827418f7a2ddbc0f853e8159d"
     },
     {
       "path": "shelter/a-frame_shelters.md",
@@ -3257,8 +3257,8 @@
         "survival"
       ],
       "personal": false,
-      "bytes": 3321,
-      "sha256": "3e84dac665e6dd6111f0ee2fa4182f17353c7c28fb7400db246e762951975eb3"
+      "bytes": 3150,
+      "sha256": "73a5e70da7dcb7f2b8c56ffacef1c47dc33f4dd05ef375bc915cdf5efa2db405"
     },
     {
       "path": "survival/boiling-purification.md",
@@ -3663,8 +3663,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 5515,
-      "sha256": "3a28cbe422bd2aba9e932b71d0f84fd38795563ad09ea7af785756e89d742b30"
+      "bytes": 2278,
+      "sha256": "849ff5b45baaf1492f4022ca3cd1ac79e51a4e1c6467d8684465812762c13428"
     },
     {
       "path": "tech/devices/android-tablet.md",
@@ -4320,8 +4320,8 @@
         "survival"
       ],
       "personal": false,
-      "bytes": 5159,
-      "sha256": "a558a9d96762a84320d317186c5a5516581ec8da7e4476e86e98e4a4050d57f9"
+      "bytes": 2690,
+      "sha256": "4ef7100cfbbaa48b2d8e5e16b4727def69fb9efd58d59c4de20adf042cc15d27"
     },
     {
       "path": "water/boiling-purification.md",

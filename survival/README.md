@@ -14,98 +14,57 @@ personal: false
 
 # Survival Knowledge
 
-**Category Focus**: Essential skills and information for meeting basic needs and handling emergencies.
+Essential skills for meeting basic needs and handling emergencies:
+fire, water, shelter, food, first aid and navigation. Every entry on
+this shelf is linked below (26 files including the index); the
+previous contents described fictional `first-aid/`, `food-water/`,
+`shelter/` and `tools/` subdirectories instead of the real entries.
+Many topics also have a fuller canonical shelf (fire, food, medical,
+navigation, shelter, water) — these are the survival editions,
+cross-linked from there.
 
-## What Belongs Here
+> **Safety:** this knowledge is educational, not a substitute for
+> professional help. Verify techniques against reliable sources,
+> heed the warnings in each guide, and call emergency services
+> (000 in Australia) when someone is in danger.
 
-Practical, actionable knowledge for:
-- **Emergency preparedness** - Disaster readiness, survival kits
-- **First aid** - Medical emergencies, basic treatment
-- **Food and water** - Finding, purifying, storing essentials
-- **Shelter** - Emergency housing, weatherproofing, staying safe
-- **Basic tools** - Multi-purpose tools, improvisation, repairs
+## Start here
+- [Survival Guide Library Index](INDEX.md)
+- [Situational Awareness & Threat Assessment](situational-awareness.md)
+- [Bushfire Survival Guide](bushfire-survival.md)
 
-## Subcategories
+## Fire and shelter
+- [Fire Building Basics](fire-building-basics.md)
+- [Shelter Construction Guide](shelter-construction.md)
+- [Emergency Debris Hut Construction](emergency-debris-hut.md)
+- [Lean-To Shelter Construction](lean-to-shelter.md)
+- [Snow Shelters: Quinzhee & Snow Cave](snow-shelters.md)
+- [Tarp Shelter Configurations (Survival Edition)](tarp-shelter-configurations.md)
 
-### first-aid/
-Medical emergencies and basic healthcare:
-- CPR and basic life support
-- Wound care and bleeding control
-- Fractures, sprains, and injuries
-- Common illnesses and treatments
-- Emergency childbirth
-- Poison and overdose response
-- Medical supply lists
+## Water and food
+- [Australian Water Sources & Purification (Survival Edition)](water-sources-wilderness.md)
+- [Water Purification Methods (Survival Edition)](water-purification-methods.md)
+- [Water Purification: Boiling Method (Survival Edition)](boiling-purification.md)
+- [Water Purification: Chemical Methods (Survival Edition)](chemical-purification.md)
+- [Rainwater Harvesting Systems (Survival Edition)](rainwater-harvesting.md)
+- [Australian Native Edible Plants (Bush Tucker)](bush-tucker-foraging.md)
+- [Wild Edible Plants: Basics & Safety (Survival Edition)](wild-edible-basics.md)
+- [Food Preservation: Drying & Dehydration (Survival Edition)](drying-dehydration.md)
+- [Composting Basics (Survival Edition)](composting-basics.md)
 
-### food-water/
-Essential nutrition and hydration:
-- Water purification methods
-- Finding water sources
-- Food preservation techniques
-- Foraging for edible plants
-- Emergency food supplies
-- Calorie requirements
-- Long-term food storage
+## Navigation and tools
+- [Australian Bush Navigation Guide](bush-navigation.md)
+- [Map & Compass Navigation](map-compass-basics.md)
+- [Knife Sharpening Fundamentals](knife-sharpening.md)
+- [Essential Knots for Survival](essential-knots.md)
+- [Knot Tying Guide](knot-tying.md)
+- [Solar Power Basics: Off-Grid Systems (Survival Edition)](solar-power-basics.md)
 
-### shelter/
-Protection from elements:
-- Emergency shelter construction
-- Weatherproofing techniques
-- Fire building and safety
-- Temperature regulation
-- Site selection
-- Tool-free shelter options
+## First aid
+- [First Aid: Wound Care & Bleeding Control (Survival Edition)](wound-care-bleeding.md)
+- [Australian Snakebite Treatment Guide (Survival Edition)](snakebite-treatment.md)
 
-### tools/
-Essential survival tools:
-- Multi-tool selection and use
-- Knife skills and maintenance
-- Fire-starting methods
-- Rope and knot techniques
-- Basic repair skills
-- Tool improvisation
-
-## Content Guidelines
-
-### ✅ Include
-- **Practical**, step-by-step instructions
-- **Proven** techniques with safety warnings
-- **No-equipment** or minimal-equipment solutions
-- **Regional** variations when relevant
-- **Safety** precautions and risks
-
-### ❌ Exclude
-- Extreme survival scenarios (rare edge cases)
-- Military/tactical content
-- Weapons or combat techniques
-- Overly complex techniques requiring specialized equipment
-- Unverified or dangerous advice
-
-## Example Documents
-
-- `first-aid/basic-cpr.md` - CPR steps with diagrams
-- `food-water/water-purification.md` - Methods comparison
-- `shelter/winter-emergency-shelter.md` - Cold weather survival
-- `tools/essential-10-tools.md` - Survival tool recommendations
-
-## Contributing
-
-When adding survival knowledge:
-1. **Verify** information from reliable sources (Red Cross, CDC, wilderness experts)
-2. **Include** safety warnings and when to seek professional help
-3. **Test** instructions for clarity (can someone follow without prior knowledge?)
-4. **Cite** sources when possible
-5. **Update** regularly as best practices evolve
-
-## Related Categories
-
-- **[Productivity](../wellbeing/productivity.md)** - Once survival needs met, productivity systems
-- **[Well-Being](../wellbeing/README.md)** - Physical and mental health beyond emergencies
-- **[Skills](../skills/README.md)** - Long-term skill development
-- **[Environment](../environment/README.md)** - Sustainable living practices
-
----
-
-**Remember**: This knowledge could save lives. Accuracy and clarity are critical.
-
-**Last Updated**: November 14, 2025
+Parallel editions (for example the two knot entries here, and
+survival editions of canonical-shelf topics) stay linked until a
+maintainer decides on merging; nothing was merged or deleted in
+this conversion.
