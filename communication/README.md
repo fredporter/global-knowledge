@@ -23,41 +23,41 @@ Emergency signaling, visual/audio communication methods, and coordination system
 ## 📚 Complete Guide Inventory
 
 ### Emergency Signaling (3 guides)
-- **Emergency Communication** ⭐ - `emergency_communication.md` - When lost, establishing contact
-- **Visual Distress Signals** ⭐⭐ - `visual_distress_signals.md` - Mirrors, panels, contrast markers
-- **Ground-to-Air Signals** ⭐⭐ - `ground-to-air_signals.md` - Body signals, material layouts, international symbols
+- [Emergency Communication](emergency_communication.md) ⭐ — When lost, establishing contact
+- [Visual Distress Signals](visual_distress_signals.md) ⭐⭐ — Mirrors, panels, contrast markers
+- [Ground-to-Air Signals](ground-to-air_signals.md) ⭐⭐ — Body signals, material layouts, international symbols
 
 ### Visual Signaling (4 guides)
-- **Mirror Signals** ⭐⭐ - `mirror_signals.md` - Heliograph, aiming technique, range
-- **Smoke Signals** ⭐⭐ - `smoke_signals.md` - Creating visible columns, color contrast
-- **Semaphore Flag System** ⭐⭐⭐ - `semaphore_flag_system.md` - Visual alphabet, flag positions
-- **Hand Signals** ⭐⭐ - `hand_signals.md` - Silent communication, tactical gestures
+- [Mirror Signals](mirror_signals.md) ⭐⭐ — Heliograph, aiming technique, range
+- [Smoke Signals](smoke_signals.md) ⭐⭐ — Creating visible columns, color contrast
+- [Semaphore Flag System](semaphore_flag_system.md) ⭐⭐⭐ — Visual alphabet, flag positions
+- [Hand Signals](hand_signals.md) ⭐⭐ — Silent communication, tactical gestures
 
 ### Audio Signaling (2 guides)
-- **Whistle Codes** ⭐ - `whistle_codes.md` - Distress patterns, coordination signals
-- **Morse Code** ⭐⭐⭐ - `morse_code.md` - International alphabet, SOS, common phrases
+- [Whistle Codes](whistle_codes.md) ⭐ — Distress patterns, coordination signals
+- [Morse Code](morse_code.md) ⭐⭐⭐ — International alphabet, SOS, common phrases
 
 ### Radio Communication (1 guide)
-- **Radio Basics** ⭐⭐⭐ - `radio_basics.md` - Frequencies, protocols, emergency channels
+- [Radio Basics](radio_basics.md) ⭐⭐⭐ — Frequencies, protocols, emergency channels
 
 ### Group Coordination (2 guides)
-- **Community Coordination** ⭐⭐ - `community_coordination.md` - Group operations, leadership
-- **Message Systems** ⭐⭐ - `message_systems.md` - Dead drops, caches, coded messages
+- [Community Coordination](community_coordination.md) ⭐⭐ — Group operations, leadership
+- [Message Systems](message_systems.md) ⭐⭐ — Dead drops, caches, coded messages
 
 ### Security (3 guides)
-- **Security Protocols** ⭐⭐⭐ - `security_protocols.md` - OPSEC, secure communication
-- **Encrypted Messaging Basics** ⭐⭐⭐⭐ - `encrypted_messaging_basics.md` - Ciphers, modern encryption
-- **Dead Drop Techniques** ⭐⭐⭐ - `dead_drop_techniques.md` - Covert message exchange
+- [Security Protocols](security_protocols.md) ⭐⭐⭐ — OPSEC, secure communication
+- [Encrypted Messaging Basics](encrypted_messaging_basics.md) ⭐⭐⭐⭐ — Ciphers, modern encryption
+- [Dead Drop Techniques](dead_drop_techniques.md) ⭐⭐⭐ — Covert message exchange
 
 ---
 
 ## 🎯 Quick Start Learning Paths
 
 ### **Essential Emergency Signals** (Day 1)
-1. Read `whistle_codes.md` - Three blasts = SOS (15 min)
-2. Practice `mirror_signals.md` - Heliograph aiming (30 min)
-3. Review `ground-to-air_signals.md` - International symbols (15 min)
-4. Learn basic `morse_code.md` - SOS (···---···) (30 min)
+1. Read [whistle codes](whistle_codes.md) — Three blasts = SOS (15 min)
+2. Practice [mirror signals](mirror_signals.md) — Heliograph aiming (30 min)
+3. Review [ground-to-air signals](ground-to-air_signals.md) — International symbols (15 min)
+4. Learn basic [morse code](morse_code.md) — SOS (···---···) (30 min)
 
 **PRIORITY:** Know SOS in three methods (whistle, mirror, Morse) before any wilderness trip.
 
@@ -207,15 +207,15 @@ Emergency signaling, visual/audio communication methods, and coordination system
 - **Medical** → Emergency medical signals (X symbol, urgent protocols)
 
 **Reference Materials:**
-- Navigation-techniques-field-guide.md covers some signaling
+- [Navigation Techniques Field Guide](../reference/navigation-techniques-field-guide.md) covers some signaling
 - Ground-to-air signals relate to navigation emergency markers
 
 **Overlap with Navigation Category:**
-- `rescue_signals.md` (both categories)
-- `ground-to-air_signals.md` (both categories)
+- [rescue_signals.md](../navigation/rescue_signals.md) (both categories)
+- [ground-to-air_signals.md](ground-to-air_signals.md) (both categories)
 - `mirror_signals.md` (visual distress in both)
-- `sos_procedures.md` (navigation has this)
-- `emergency_location_markers.md` (navigation)
+- [sos_procedures.md](../navigation/sos_procedures.md) (navigation has this)
+- [emergency_location_markers.md](../navigation/emergency_location_markers.md) (navigation)
 
 *Note: These guides serve dual purposes - navigation when lost AND communication for rescue.*
 

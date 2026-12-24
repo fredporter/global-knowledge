@@ -84,8 +84,8 @@
         "readme"
       ],
       "personal": false,
-      "bytes": 2620,
-      "sha256": "d51f50b8b38e3ec34d689d60fa96753ea6134a1352dbdccf5a8d0bd920e8d6af"
+      "bytes": 2653,
+      "sha256": "1d15c548e78a6f353858e5ddc1449126a2b108b63f7448d31f1fc2168e98b4ea"
     },
     {
       "path": "communication/README.md",
@@ -97,8 +97,8 @@
         "communication"
       ],
       "personal": false,
-      "bytes": 13238,
-      "sha256": "442ea63563f61f6df957f6d5d6a60521c52a1f33e11943509ed4307868f13e71"
+      "bytes": 13454,
+      "sha256": "c0c9590a03cbb81d0a867537964bafa7623ff33d5d2b1056b854b061c53d99b6"
     },
     {
       "path": "communication/community_coordination.md",
@@ -2362,8 +2362,8 @@
         "reference"
       ],
       "personal": false,
-      "bytes": 1233,
-      "sha256": "4f9a9f28d87d303061a7bfe0da70df7f82daaed47b669efdc472ce726cce42e2"
+      "bytes": 2266,
+      "sha256": "9a15a5b9a6b43cbf8e5c40227ecfe4cf3fafff4052a54eebf62b13d2f8fa9b75"
     },
     {
       "path": "reference/astrogeography.md",

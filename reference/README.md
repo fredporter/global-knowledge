@@ -12,40 +12,43 @@ authoring-rules:
 personal: false
 ---
 
-# Tools & Equipment
+# Reference & Data
 
-Tool making, maintenance, and usage.
+Quick-reference charts, comparisons and mapping references. Every
+entry on this shelf is linked below; the previous contents listed
+tool topics (hand tools, blacksmithing, woodworking) with no entries
+behind them — making and tool craft live on the
+[Making](../making/README.md) shelf.
 
-## Contents
+## Sky, mapping and calendars
 
-- **Hand Tools**: Selection, use, maintenance
-- **Tool Making**: Crafting from raw materials
-- **Blacksmithing**: Basic metalworking
-- **Woodworking**: Joinery, construction
-- **Knife Skills**: Sharpening, carving, safety
-- **Rope & Cordage**: Knots, lashing, making rope
-- **Primitive Tools**: Stone, bone, wood tools
+- [Astrogeography](astrogeography.md) — mapping Earth through the stars
+- [Astronomy & World Mapping](astronomy-mapping-system-index.md) — complete system guide
+- [Celestial Coordinate Systems](celestial-coordinate-systems.md) — Earth mapping coordinates
+- [Celestial Mechanics](celestial-mechanics.md) — orbital mechanics reference
+- [Celestial Objects](celestial-objects.md) — objects reference
+- [Chinese Astrology](chinese-astrology.md) — astrology reference
+- [Numerology Basics](numerology-basics.md)
+- [Planetary Systems & Galaxies](planetary-systems-galaxies.md) — galactic structures
+- [Australian Seasonal Calendar](seasonal-calendar-australia.md) — seasonal and gardening guide
+- [World Map Layers](world-map-layers.md) — layered world-map system
 
-## Essential Skills
+## Field quick references
 
-- Axe and saw maintenance
-- Knife sharpening techniques
-- Rope splicing and knots
-- Basic forge operation
-- Making charcoal
-- Primitive tool construction
+- [Australian Edible Plants](edible-plants-australia.md) — quick reference
+- [Essential Knots](essential-knots.md) — knots reference
+- [Fire Starting Methods](fire-starting-methods-comparison.md) — comparison chart
+- [First Aid Quick Reference](first-aid-quick-reference.md)
+- [Knots Quick Reference](knots-quick-reference.md)
+- [Navigation Techniques](navigation-techniques-field-guide.md) — field guide
+- [Survival Priorities](survival-priorities-chart.md) — reference chart
+- [Water Purification Methods](water-purification-methods-comparison.md) — comparison guide
 
-## Tool Priorities
+## Library and forms
 
-**Critical tools to have/make**:
-1. Cutting tools (knife, axe, saw)
-2. Digging tools (shovel, hoe)
-3. Fastening tools (hammer, drill)
-4. Measuring tools (level, square)
-5. Sharpening equipment
+- [Device Library](device-library.md) — device reference entries
+- [Form Example](form-example.md) — example form layout
 
 ## Tier: Public (Tier 4)
 
-Tool knowledge empowers self-sufficiency - shared freely.
-
-- [Device library](device-library.md)
+Reference knowledge is shared freely.

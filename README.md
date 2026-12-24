@@ -28,6 +28,7 @@ Published documents must pass the privacy and feed gate in the [layering and con
 - [Teletext](teletext/README.md)
 - [Communication](communication/README.md)
 - [Datasets](datasets/README.md)
+- [Elements](elements/README.md)
 - [Environment](environment/README.md)
 - [Fire](fire/README.md)
 - [Food](food/README.md)
