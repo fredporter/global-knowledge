@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 333,
+  "total_entries": 336,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -3888,8 +3888,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 1656,
-      "sha256": "1290015c3735fe50a0cfc71b2e319bd5906c1c9e03874126781ff568a3bb5448"
+      "bytes": 1711,
+      "sha256": "8ab74f75871400bf0e73b3a44d2b1b082273f3ac63a0ed3f816f4ca6e2b61f65"
     },
     {
       "path": "teletext/authoring-checklist.md",
@@ -3984,6 +3984,48 @@
       "personal": false,
       "bytes": 3663,
       "sha256": "acfe3a7cc46ee886c8dc1c8d1292524c51a9c987b374799f746a973d46854943"
+    },
+    {
+      "path": "teletext/subtitles-and-captions.md",
+      "uid": "",
+      "title": "Subtitles and captions",
+      "tags": [
+        "knowledge",
+        "teletext",
+        "accessibility",
+        "captions"
+      ],
+      "personal": false,
+      "bytes": 2773,
+      "sha256": "52a657821de0fb2fceb9619d9197eca46679d1ec782db388958636236d9e156a"
+    },
+    {
+      "path": "teletext/telesoftware-and-data-pages.md",
+      "uid": "",
+      "title": "Telesoftware and data pages",
+      "tags": [
+        "knowledge",
+        "teletext",
+        "software",
+        "history"
+      ],
+      "personal": false,
+      "bytes": 2960,
+      "sha256": "547220d90c394c2d10829862cf8a1fd94e190b22c639b85899581726af2fc6e9"
+    },
+    {
+      "path": "teletext/teletext-in-other-countries.md",
+      "uid": "",
+      "title": "Teletext in other countries",
+      "tags": [
+        "knowledge",
+        "teletext",
+        "history",
+        "standards"
+      ],
+      "personal": false,
+      "bytes": 3176,
+      "sha256": "9d3ec13aa781124b51bbaeafb04112b7b84c7167dbd9d77a9806be32eeab0b6e"
     },
     {
       "path": "water/README.md",

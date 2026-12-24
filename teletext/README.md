@@ -30,13 +30,11 @@ and reachable by a three-digit number anyone can remember.
 - [Authoring checklist](authoring-checklist.md) — the pre-publish
   pass for a Mode 7 page.
 
-## Planned
-
-- Teletext in other countries (planned) — Antiope, Videotext and
-  the services that still broadcast.
-- Telesoftware and data pages (planned) — programs and data sent
-  as pages.
-- Subtitles and captions (planned) — the accessibility service
-  that outlived the pages around it.
+- [Teletext in other countries](teletext-in-other-countries.md)
+  — Antiope, Videotext and the services that still broadcast.
+- [Telesoftware and data pages](telesoftware-and-data-pages.md)
+  — programs and data sent as pages.
+- [Subtitles and captions](subtitles-and-captions.md) — the
+  accessibility service that outlived the pages around it.
 
 [Global Knowledge](../README.md) · [uCode manual](../tech/ucode-manual.md)
