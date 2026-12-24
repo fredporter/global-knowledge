@@ -60,6 +60,8 @@ uCode equivalent.
 | [daily-automation.md](daily-automation.md) | Automating a daily task | uCode manual, uCore skills |
 | [task-manager.md](task-manager.md) | Capture/clarify/review task pattern | General reference |
 | [backup-automation.md](backup-automation.md) | 3-2-1 backups, retention, restore drills | General reference |
+| [report-generator.md](report-generator.md) | Dated summaries from existing records | General reference |
+| [menu-system.md](menu-system.md) | Small named-choice interfaces | General reference |
 | [pomodoro-guide.md](pomodoro-guide.md) | A study technique, not a device procedure | [wellbeing](../wellbeing/) |
 | [devices/](devices/) | Device library and generated procedures | `datasets/device-capabilities.json` |
 | [software-library.md](software-library.md) | Generated software catalogue | `datasets/software-library.json` |

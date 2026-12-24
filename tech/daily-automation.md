@@ -379,8 +379,8 @@ Hint: Use TIMESTAMP() with day-of-week logic.
 
 - [Task manager pattern](task-manager.md) - Full GTD implementation
 - [Backup automation](backup-automation.md) - Automated backups
-- **Report Generator (planned)** - Weekly summaries
-- **Menu System (planned)** - Build interactive UIs
+- [Report generator pattern](report-generator.md) - Weekly summaries
+- [Menu system pattern](menu-system.md) - Build interactive UIs
 
 ---
 

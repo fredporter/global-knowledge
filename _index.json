@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 351,
+  "total_entries": 353,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -2685,8 +2685,8 @@
         "planning"
       ],
       "personal": false,
-      "bytes": 2698,
-      "sha256": "d874a790a2bcc004aeee001c800a641d435047ecd9b7702ee253c506100973b9"
+      "bytes": 2800,
+      "sha256": "990c188c098b746f70f95a636088acf39855c189ff20a7f584757ce1cb409340"
     },
     {
       "path": "research/navigation.md",
@@ -3553,8 +3553,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 8621,
-      "sha256": "58c7e6d7f9a5307d9b3f65d03c8a16b5371808b303f04a9060b25dd1c7639a6a"
+      "bytes": 8817,
+      "sha256": "8876a361c2f65a7bb8305484056cd172b878e0e2f144e1e88d1c4d1a22d8a8c8"
     },
     {
       "path": "tech/backup-automation.md",
@@ -3594,8 +3594,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 10796,
-      "sha256": "8f07577d3d472619c92b3945ec03e67365daf0d1350de533555ea1d71b9b0e22"
+      "bytes": 10825,
+      "sha256": "ffe8dc07aa376a9025b3696f314046440c17574d92a7971dc93ed114cdbf98cd"
     },
     {
       "path": "tech/data-types.md",
@@ -3964,6 +3964,20 @@
       "sha256": "5b88caea67e81229f12de3ab896369ab2abbb31a9738da1651499d335d854a36"
     },
     {
+      "path": "tech/menu-system.md",
+      "uid": "",
+      "title": "Menu system pattern",
+      "tags": [
+        "knowledge",
+        "tech",
+        "automation",
+        "interface"
+      ],
+      "personal": false,
+      "bytes": 3284,
+      "sha256": "02f02563b6ba0aa4546409b3c16e9efc7e7e34c14c63944b5df4ea89ea149c55"
+    },
+    {
       "path": "tech/pomodoro-guide.md",
       "uid": "udos-guide-tech-20260129131700-UTC-L300AB81",
       "title": "Pomodoro Technique Guide",
@@ -3975,6 +3989,20 @@
       "personal": false,
       "bytes": 10991,
       "sha256": "7823d57241907533ef2f74011f8f4880db4091196ab52fe3b2336645036412ac"
+    },
+    {
+      "path": "tech/report-generator.md",
+      "uid": "",
+      "title": "Report generator pattern",
+      "tags": [
+        "knowledge",
+        "tech",
+        "automation",
+        "reporting"
+      ],
+      "personal": false,
+      "bytes": 3323,
+      "sha256": "283766e5a0d22fcce47d87c3dbd6d00a7bb96a863e75f917fd3ebeadff762dad"
     },
     {
       "path": "tech/scope.md",
