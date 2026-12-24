@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 340,
+  "total_entries": 342,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -2588,8 +2588,8 @@
         "planning"
       ],
       "personal": false,
-      "bytes": 2194,
-      "sha256": "da6698f61a55bc1e8ee0eaf47cff94c22db50a29cb471af09c9f429c229d038b"
+      "bytes": 2282,
+      "sha256": "2b3e8b1b07c86b0601c1171c3a5996654d20894ea116d47ea8b67652df8379ce"
     },
     {
       "path": "research/navigation.md",
@@ -4432,8 +4432,8 @@
         "wellbeing"
       ],
       "personal": false,
-      "bytes": 4293,
-      "sha256": "21c9108ce3f3b57b49800722c50650b451499deca78552ad72dc57f5eafba5e8"
+      "bytes": 4574,
+      "sha256": "95d46da7303dc9eaac7618a2e249e5e89171b0ff04e5c4b41f8aa3774f3681ac"
     },
     {
       "path": "wellbeing/circadian-rhythms.md",
@@ -4449,6 +4449,20 @@
       "sha256": "a498ab3e552d38e7a347c41303b33935fa9bd7a553cdbe96dceaeb98de604d60"
     },
     {
+      "path": "wellbeing/community.md",
+      "uid": "",
+      "title": "Community and social connection",
+      "tags": [
+        "knowledge",
+        "wellbeing",
+        "community",
+        "relationships"
+      ],
+      "personal": false,
+      "bytes": 2376,
+      "sha256": "b81e6cffc9d315b91f0034fde102321c07ff4d629289d2d9eba6489791b389a6"
+    },
+    {
       "path": "wellbeing/mood-factors.md",
       "uid": "udos-guide-wellbeing-20260130022100-UTC-L300AB51",
       "title": "Mood Factors System",
@@ -4460,6 +4474,20 @@
       "personal": false,
       "bytes": 5768,
       "sha256": "aab94a8cb7ace3c3442de01f6c9363d5e1b2a56d943ae9f4b20a66cfe1d14d84"
+    },
+    {
+      "path": "wellbeing/productivity.md",
+      "uid": "",
+      "title": "Productivity and sustainable work",
+      "tags": [
+        "knowledge",
+        "wellbeing",
+        "productivity",
+        "work"
+      ],
+      "personal": false,
+      "bytes": 2555,
+      "sha256": "7792efcdd5a85c497ce737e5969b37cc42386fec99bdfd60fe27ee2914ed92cf"
     },
     {
       "path": "wellbeing/sleep-hygiene-optimization.md",

@@ -88,12 +88,14 @@ Present awareness:
 - Diet culture and body shaming
 - Pseudo-science and unfounded claims
 
-## Example Documents
+## Contents
 
-- `mental-health/stress-management.md` - Evidence-based stress reduction
-- `physical-health/sleep-hygiene.md` - Science of better sleep
-- `relationships/active-listening.md` - Communication skills
-- `mindfulness/box-breathing.md` - Quick calming technique
+- [Circadian rhythms](circadian-rhythms.md) - The 24-hour clock behind sleep and alertness
+- [Sleep hygiene optimization](sleep-hygiene-optimization.md) - Science of better sleep
+- [Stress management and resilience](stress-management-resilience.md) - Load, recovery and coping
+- [Mood factors](mood-factors.md) - What moves mood, and what helps
+- [Productivity and sustainable work](productivity.md) - Output without borrowing from tomorrow
+- [Community and social connection](community.md) - Close ties, regulars and shared tasks
 
 ## Well-Being Philosophy
 
@@ -134,9 +136,9 @@ When adding well-being knowledge:
 ## Related Categories
 
 - **[Survival](../survival/README.md)** - Physical safety and basic needs
-- **Productivity (planned)** - Sustainable work practices
+- **[Productivity](productivity.md)** - Sustainable work practices
 - **[Skills](../skills/README.md)** - Developing healthy habits
-- **Community (planned)** - Social connection and support
+- **[Community](community.md)** - Social connection and support
 
 ---
 
