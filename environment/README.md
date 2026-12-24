@@ -1,0 +1,58 @@
+---
+title: Environment Knowledge
+tags: [knowledge, environment, sustainability]
+personal: false
+---
+# Environment Knowledge
+
+**Category Focus**: Living lightly and locally — soil, waste,
+energy and water treated as loops to close rather than lines
+to feed.
+
+This shelf is the practical companion to
+[Making](../making/README.md), which owns building things
+(woodwork, cordage, solar and water systems), and to
+[Survival](../survival/README.md), which owns meeting basic
+needs in an emergency. Environment owns the everyday,
+non-emergency version of the same questions: what happens to
+stuff after use, and how a household or neighbourhood keeps
+resources cycling.
+
+## Contents
+
+- [Composting and soil](composting-and-soil.md) - Turning
+  kitchen and garden waste back into growing medium
+- [Waste, reuse and repair](waste-reuse-repair.md) - The
+  hierarchy that keeps material in use longest
+
+## Cross-shelf systems
+
+- [Solar power basics](../making/solar-power-basics.md) -
+  Off-grid generation, owned by Making
+- [Water collection systems](../making/water-collection-systems.md) -
+  Catchment and storage, owned by Making
+- [Community and social connection](../wellbeing/community.md) -
+  The regulars and shared-task groups collective action
+  actually runs on
+
+## Principles
+
+- **Local adaptation first.** Climate zone, soil type, water
+  rules and council services decide what works; a technique
+  that sings in one place can fail in another.
+- **Loops over lines.** Prefer arrangements where one
+  process's output is another's input: scraps to compost,
+  compost to beds, beds to meals.
+- **Repair before replace, reuse before recycle.** Each step
+  down the hierarchy costs more energy than the one above it.
+- **Measure the boring numbers.** Bin weight, water use and
+  power draw, recorded simply, beat good intentions.
+- **No greenwash.** Claims need a mechanism and a quantity;
+  if neither is available, say so.
+
+## Expansion queue
+
+- Gardening basics by climate zone (planned)
+- Seed saving (planned)
+- Rainwater rules and rebates by jurisdiction (planned)
+- Native planting for pollinators (planned)

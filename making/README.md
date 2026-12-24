@@ -1,6 +1,6 @@
 ---
 uid: udos-guide-making-20260129180000-UTC-L300AB21
-title: Environment Knowledge
+title: Making Knowledge
 tags: [guide, knowledge, making]
 status: living
 updated: 2026-01-29
@@ -12,7 +12,7 @@ authoring-rules:
 personal: false
 ---
 
-# Environment Knowledge
+# Making Knowledge
 
 **Category Focus**: Sustainable living, ecological awareness, and harmonious relationship with nature.
 
@@ -88,12 +88,15 @@ Sustainable design systems:
 - Judgmental or preachy tone
 - One-size-fits-all mandates
 
-## Example Documents
+## Contents
 
-- `gardening/square-foot-garden.md` - Intensive small-space growing
-- `conservation/zero-waste-kitchen.md` - Reducing kitchen waste
-- `renewable-energy/diy-solar-setup.md` - Basic solar installation
-- `permaculture/food-forest-design.md` - Layered edible ecosystems
+- [Basic woodworking](basic-woodworking.md) - Timber projects and joinery
+- [Rope making and natural cordage](rope-making-cordage.md) - Fibre into line
+- [Solar power basics](solar-power-basics.md) - Off-grid generation and storage
+- [Water collection systems](water-collection-systems.md) - Catchment and storage
+
+Everyday environmental practice — composting, waste, repair —
+lives on the [Environment](../environment/README.md) shelf.
 
 ## Environmental Philosophy
 
@@ -139,8 +142,9 @@ When adding environmental knowledge:
 
 - **[Survival](../survival/README.md)** - Food, water, shelter basics
 - **[Skills](../skills/README.md)** - Building environmental capabilities
-- **Community (planned shelf)** - Collective environmental action
-- **Productivity (planned shelf)** - Efficient resource use
+- **[Environment](../environment/README.md)** - Soil, waste and repair loops
+- **[Community](../wellbeing/community.md)** - Collective environmental action
+- **[Productivity](../wellbeing/productivity.md)** - Efficient resource use
 - **[Well-Being](../wellbeing/README.md)** - Health benefits of nature connection
 
 ---

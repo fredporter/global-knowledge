@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 342,
+  "total_entries": 345,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -84,8 +84,8 @@
         "readme"
       ],
       "personal": false,
-      "bytes": 2581,
-      "sha256": "c458ad595cae4bb9457a0b575fb15543d5742234ddc64d7193bfc618c0269706"
+      "bytes": 2620,
+      "sha256": "d51f50b8b38e3ec34d689d60fa96753ea6134a1352dbdccf5a8d0bd920e8d6af"
     },
     {
       "path": "communication/README.md",
@@ -331,6 +331,47 @@
       "personal": false,
       "bytes": 395,
       "sha256": "d6472098734f4f68ce26eb8b2da349238e4fbd06cd346efd0be3dddec5e3bf2f"
+    },
+    {
+      "path": "environment/README.md",
+      "uid": "",
+      "title": "Environment Knowledge",
+      "tags": [
+        "knowledge",
+        "environment",
+        "sustainability"
+      ],
+      "personal": false,
+      "bytes": 2118,
+      "sha256": "32a5ba866d00f6907c9fa7a6d6762feaecc737fdc18bf746299dacc1878dfc44"
+    },
+    {
+      "path": "environment/composting-and-soil.md",
+      "uid": "",
+      "title": "Composting and soil",
+      "tags": [
+        "knowledge",
+        "environment",
+        "gardening",
+        "soil"
+      ],
+      "personal": false,
+      "bytes": 2504,
+      "sha256": "b3d60118a9e8a4c0013b04b38bcc2e78ee0a30dce15afb919e72c05b5ed8e305"
+    },
+    {
+      "path": "environment/waste-reuse-repair.md",
+      "uid": "",
+      "title": "Waste, reuse and repair",
+      "tags": [
+        "knowledge",
+        "environment",
+        "waste",
+        "repair"
+      ],
+      "personal": false,
+      "bytes": 2399,
+      "sha256": "941beb61be79e44259f89a5182183c277dca68c3ea9399dd9e593a72805afa99"
     },
     {
       "path": "fire/README.md",
@@ -1121,15 +1162,15 @@
     {
       "path": "making/README.md",
       "uid": "udos-guide-making-20260129180000-UTC-L300AB21",
-      "title": "Environment Knowledge",
+      "title": "Making Knowledge",
       "tags": [
         "guide",
         "knowledge",
         "making"
       ],
       "personal": false,
-      "bytes": 4524,
-      "sha256": "3a8dc80defa3d2e4ca18fece2613b699a9383ab44d603fcaa8d4f96d0f0baafc"
+      "bytes": 4786,
+      "sha256": "9d6b686a3b275e6ce1e71ea3b9bcbacbdebd5b2a4d1e91f9a381c2484205dcb7"
     },
     {
       "path": "making/basic-woodworking.md",
@@ -2588,8 +2629,8 @@
         "planning"
       ],
       "personal": false,
-      "bytes": 2282,
-      "sha256": "2b3e8b1b07c86b0601c1171c3a5996654d20894ea116d47ea8b67652df8379ce"
+      "bytes": 2445,
+      "sha256": "b63ef63ed2651107d1af5d3180bf8b6aeb1bb0950e0e008e5260ac596168609b"
     },
     {
       "path": "research/navigation.md",
@@ -3118,8 +3159,8 @@
         "survival"
       ],
       "personal": false,
-      "bytes": 3293,
-      "sha256": "fb3d24defab747249b98d264b3d97c771d88278644ea6091ee3fdbffc5e2bc47"
+      "bytes": 3321,
+      "sha256": "3e84dac665e6dd6111f0ee2fa4182f17353c7c28fb7400db246e762951975eb3"
     },
     {
       "path": "survival/boiling-purification.md",
