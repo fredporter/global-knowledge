@@ -69,7 +69,7 @@
     },
     {
       "id": "jekyll-flaneur",
-      "title": "Flâneur",
+      "title": "Fl\u00e2neur",
       "summary": "uCorePub theme source for udo.place. MIT covers theme code. Exclude demo content and review asset licences.",
       "provenance": "upstream",
       "license": "MIT",
@@ -230,33 +230,6 @@
       ]
     },
     {
-      "id": "cline",
-      "title": "Cline CLI",
-      "summary": "Cline coding agent CLI used for bounded development rounds and uCore Developer work",
-      "provenance": "upstream",
-      "license": "Apache-2.0",
-      "upstream_url": "https://registry.npmjs.org/cline/-/cline-3.0.76.tgz",
-      "editions": [
-        {
-          "id": "cline-3.0.76",
-          "treatment": "authentic",
-          "status": "verified",
-          "media_policy": "bundled",
-          "resolved_ref": "3.0.76",
-          "capsules": [
-            {
-              "id": "cline-3.0.76",
-              "kind": "tool",
-              "version": "3.0.76",
-              "file_name": "cline-3.0.76.tgz",
-              "sha256": "34aa3b458039adbcebc9c0f486483df99d39d6b4723a9559ef02ea5c4c6612db",
-              "bytes": 208989
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "cogsend",
       "title": "CogSend",
       "summary": "Self-hosted social scheduler for Mastodon, Bluesky, LinkedIn, Threads, Instagram and X; the Worker, database and media bucket live in the operator's own Cloudflare account",
@@ -377,60 +350,6 @@
               "sha256": "ea9b8f1d58e571f8107c687386dc86c9c2dd8248cc8285452e4419d7d4b9e6e8",
               "bytes": 9935877,
               "platform": "darwin-arm64"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "kanban",
-      "title": "Cline Kanban",
-      "summary": "Board runtime behind the uCore Engineering board and the kanban CLI rounds",
-      "provenance": "upstream",
-      "license": "Apache-2.0",
-      "upstream_url": "https://registry.npmjs.org/kanban/-/kanban-0.1.70.tgz",
-      "editions": [
-        {
-          "id": "kanban-0.1.70",
-          "treatment": "authentic",
-          "status": "verified",
-          "media_policy": "bundled",
-          "resolved_ref": "0.1.70",
-          "capsules": [
-            {
-              "id": "kanban-0.1.70",
-              "kind": "tool",
-              "version": "0.1.70",
-              "file_name": "kanban-0.1.70.tgz",
-              "sha256": "39084bbfd9a28d899fa63c914b9f6d8744cef1a9a6562a9964b6a36dcb63b429",
-              "bytes": 11362451
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "kanban-cline-cache",
-      "title": "Kanban and Cline offline cache",
-      "summary": "Frozen npm cache so Kanban 0.1.70 and Cline 3.0.76 install with no network",
-      "provenance": "ecosystem",
-      "license": "Various (npm, per-package)",
-      "upstream_url": "https://registry.npmjs.org",
-      "editions": [
-        {
-          "id": "kanban-cline-cache-0.1.70-3.0.76",
-          "treatment": "adapted",
-          "status": "verified",
-          "media_policy": "bundled",
-          "resolved_ref": "0.1.70-3.0.76",
-          "capsules": [
-            {
-              "id": "kanban-cline-npm-cache-macos-arm64",
-              "kind": "package",
-              "version": "0.1.70-3.0.76",
-              "file_name": "kanban-0.1.70-cline-3.0.76-npm-cache-macos-arm64.tar.gz",
-              "sha256": "9553432923225bd4becd5c1823af39dd5ac72e201a22c602796c5e0c76398a84",
-              "bytes": 388967377
             }
           ]
         }

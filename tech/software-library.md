@@ -40,7 +40,6 @@ Every row is a pinned capsule the Depot can restore with no network. A file in t
 | `bbcbasic-console-darwin-arm64-6c302988` | BBC BASIC Console Mode 6c302988ee2a08c5f9a65fa3eb8e76bcacc6079f | in-depot | 6c302988ee2a08c5f9a65fa3eb8e76bcacc6079f | zlib | `9a5bea5c62417111` |
 | `bbcbasic-sdl-linux` | BBC BASIC for SDL 2.0 1.44a | in-depot | 1.44a | BBC BASIC licence (R. T. Russell) | `8673856a9b9ba96e` |
 | `bedstead-3.261` | Bedstead (teletext font) 3.261 | in-depot | 3.261 | Public domain (Bedstead by Ben Harris) | `697b61ef9236031d` |
-| `cline-3.0.76` | Cline CLI 3.0.76 | in-depot | 3.0.76 | Apache-2.0 | `34aa3b458039adbc` |
 | `cogsend-1.32.3` | CogSend 1.32.3 | in-depot | 1.32.3 | MIT | `189a556e75c894be` |
 | `cogsend-1.32.3-manifest` | CogSend 1.32.3 | in-depot | 1.32.3 | MIT | `d182418530d62fda` |
 | `cogsend-1.32.3-manifest-sig` | CogSend 1.32.3 | in-depot | 1.32.3 | MIT | `efebd7f877d059fc` |
@@ -50,8 +49,6 @@ Every row is a pinned capsule the Depot can restore with no network. A file in t
 | `docker-cli-29.10.1-darwin-arm64` | Docker CLI 29.10.1 | in-depot | 29.10.1 | Apache-2.0 | `ea9b8f1d58e571f8` |
 | `jekyll-flaneur` | Flâneur da19e63f58ea1516ebabd0960d8319cdf461edd7 | in-depot | da19e63f58ea1516ebabd0960d8319cdf461edd7 | MIT | `e7961f3637b7b4ae` |
 | `jekyll-moonwalk` | Moonwalk 1f82b0deecdb901a6a967b6eeb8ad7b8dfcbbc8e | in-depot | 1f82b0deecdb901a6a967b6eeb8ad7b8dfcbbc8e | MIT | `b54286e3e23e59d0` |
-| `kanban-0.1.70` | Cline Kanban 0.1.70 | in-depot | 0.1.70 | Apache-2.0 | `39084bbfd9a28d89` |
-| `kanban-cline-npm-cache-macos-arm64` | Kanban and Cline offline cache 0.1.70-3.0.76 | in-depot | 0.1.70-3.0.76 | Various (npm, per-package) | `9553432923225bd4` |
 | `knowledge-edition-1.1.0` | Knowledge Edition 1.1.0 | in-depot | 1.1.0 | CC-BY-4.0 | `37ab01c57ec9fc90` |
 | `mint-cinnamon-iso` | Linux Mint 22.3 | in-depot | 22.3 | Various (distribution media) | `a081ab202cfda17f` |
 | `mint-xfce-iso` | Linux Mint 22.3 | in-depot | 22.3 | Various (distribution media) | `45a835b5dddaf40e` |

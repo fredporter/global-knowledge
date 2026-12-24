@@ -78,22 +78,6 @@
       "doc": "tech/software-library.md"
     },
     {
-      "id": "cline-3.0.76",
-      "kind": "artifact",
-      "title": "Cline CLI 3.0.76",
-      "summary": "Cline coding agent CLI used for bounded development rounds and uCore Developer work",
-      "status": "in-depot",
-      "version": "3.0.76",
-      "licence": "Apache-2.0",
-      "digest": "34aa3b458039adbcebc9c0f486483df99d39d6b4723a9559ef02ea5c4c6612db",
-      "bytes": 208989,
-      "source": {
-        "kind": "depot-capsule",
-        "ref": "cline-3.0.76"
-      },
-      "doc": "tech/software-library.md"
-    },
-    {
       "id": "cogsend-1.32.3",
       "kind": "artifact",
       "title": "CogSend 1.32.3",
@@ -234,38 +218,6 @@
       "source": {
         "kind": "depot-capsule",
         "ref": "jekyll-moonwalk"
-      },
-      "doc": "tech/software-library.md"
-    },
-    {
-      "id": "kanban-0.1.70",
-      "kind": "artifact",
-      "title": "Cline Kanban 0.1.70",
-      "summary": "Board runtime behind the uCore Engineering board and the kanban CLI rounds",
-      "status": "in-depot",
-      "version": "0.1.70",
-      "licence": "Apache-2.0",
-      "digest": "39084bbfd9a28d899fa63c914b9f6d8744cef1a9a6562a9964b6a36dcb63b429",
-      "bytes": 11362451,
-      "source": {
-        "kind": "depot-capsule",
-        "ref": "kanban-0.1.70"
-      },
-      "doc": "tech/software-library.md"
-    },
-    {
-      "id": "kanban-cline-npm-cache-macos-arm64",
-      "kind": "artifact",
-      "title": "Kanban and Cline offline cache 0.1.70-3.0.76",
-      "summary": "Frozen npm cache so Kanban 0.1.70 and Cline 3.0.76 install with no network",
-      "status": "in-depot",
-      "version": "0.1.70-3.0.76",
-      "licence": "Various (npm, per-package)",
-      "digest": "9553432923225bd4becd5c1823af39dd5ac72e201a22c602796c5e0c76398a84",
-      "bytes": 388967377,
-      "source": {
-        "kind": "depot-capsule",
-        "ref": "kanban-cline-npm-cache-macos-arm64"
       },
       "doc": "tech/software-library.md"
     },

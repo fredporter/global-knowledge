@@ -77,13 +77,10 @@ platforms are intentionally table-only (named, never bound — see
 | `bbcbasic-sdl-linux` | BBC BASIC for SDL 2.0 `1.44a` (from the `bbcsdl` binary string in `bbclinux.zip`); offline-restorable artifact |
 | `bbcbasic-console-darwin-arm64-6c302988` | BBC BASIC Console Mode for darwin-arm64, pinned by git SHA |
 | `bedstead-3.261` | Bedstead teletext font 3.261 |
-| `cline-3.0.76` | Cline CLI 3.0.76 |
 | `cogsend-1.32.3` | CogSend 1.32.3 pack |
 | `cogsend-1.32.3-manifest` | CogSend 1.32.3 manifest |
 | `cogsend-1.32.3-manifest-sig` | CogSend 1.32.3 manifest signature |
 | `deepagents-0.7.44-wheelhouse-py312-macos-arm64` | LangChain Deep Agents 0.7.44 wheelhouse (py312, macos-arm64) |
-| `kanban-0.1.70` | Cline Kanban 0.1.70 |
-| `kanban-cline-npm-cache-macos-arm64` | Frozen Kanban + Cline npm cache (offline install) |
 | `knowledge-edition-1.1.0` | Knowledge Edition 1.1.0 |
 | `nanocoder` | NanoCoder 1.30.0 installer |
 | `nanocoder-npm-cache` | NanoCoder 1.30.0 npm cache |
