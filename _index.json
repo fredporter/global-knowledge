@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 355,
+  "total_entries": 356,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -304,8 +304,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 756,
-      "sha256": "0a769691258ab7764f1a5e320b932d4528e3ecfcd7c1da826e705d2307e83270"
+      "bytes": 942,
+      "sha256": "f7b35d5e1d633431bce60bbd92aee42b2b80a6d3fbef9e5c3c6d4bfa7e66bad9"
     },
     {
       "path": "datasets/SOVEREIGN_HOST_REFERENCE.md",
@@ -318,6 +318,20 @@
       "personal": false,
       "bytes": 1331,
       "sha256": "f9253980a1c09963ed49412d9a85cdb209cd35c09a9b1c41196384e24f39ce19"
+    },
+    {
+      "path": "datasets/provenance.md",
+      "uid": "",
+      "title": "Dataset provenance",
+      "tags": [
+        "knowledge",
+        "datasets",
+        "provenance",
+        "licence"
+      ],
+      "personal": false,
+      "bytes": 5285,
+      "sha256": "a94e016e6ed454b9d1429b4696546a3dc3efe38b518b4036fdca80ac7a650aa8"
     },
     {
       "path": "elements/README.md",
@@ -2685,8 +2699,8 @@
         "planning"
       ],
       "personal": false,
-      "bytes": 2887,
-      "sha256": "20806526d5bada8bdde1f83301c9f9b12c2c5940340c452aadc1a8c2b534d56b"
+      "bytes": 3075,
+      "sha256": "723b1fafa4d8cb3860dd8e139548c692f404dd3acdc7b8c8053c260a004ee4d0"
     },
     {
       "path": "research/navigation.md",
