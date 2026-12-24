@@ -24,6 +24,10 @@ resources cycling.
   kitchen and garden waste back into growing medium
 - [Waste, reuse and repair](waste-reuse-repair.md) - The
   hierarchy that keeps material in use longest
+- [Gardening basics by climate zone](gardening-basics-by-climate-zone.md) -
+  Matching plant, season and place; zone systems and microclimates
+- [Seed saving](seed-saving.md) - Selecting, cleaning and storing
+  seed so varieties adapt to a place
 
 ## Cross-shelf systems
 
@@ -52,7 +56,5 @@ resources cycling.
 
 ## Expansion queue
 
-- Gardening basics by climate zone (planned)
-- Seed saving (planned)
 - Rainwater rules and rebates by jurisdiction (planned)
 - Native planting for pollinators (planned)

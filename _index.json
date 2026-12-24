@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 345,
+  "total_entries": 347,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -342,8 +342,8 @@
         "sustainability"
       ],
       "personal": false,
-      "bytes": 2118,
-      "sha256": "32a5ba866d00f6907c9fa7a6d6762feaecc737fdc18bf746299dacc1878dfc44"
+      "bytes": 2295,
+      "sha256": "0f28b671fda9ddcc7af1c33b968e2b78bde4a8b76e8917593f91801a56bab670"
     },
     {
       "path": "environment/composting-and-soil.md",
@@ -358,6 +358,34 @@
       "personal": false,
       "bytes": 2504,
       "sha256": "b3d60118a9e8a4c0013b04b38bcc2e78ee0a30dce15afb919e72c05b5ed8e305"
+    },
+    {
+      "path": "environment/gardening-basics-by-climate-zone.md",
+      "uid": "",
+      "title": "Gardening basics by climate zone",
+      "tags": [
+        "knowledge",
+        "environment",
+        "gardening",
+        "climate"
+      ],
+      "personal": false,
+      "bytes": 3659,
+      "sha256": "8ee41d882127fdebd16a3126db37afb40182b6d89b0d1ad67aa3a6b13064109f"
+    },
+    {
+      "path": "environment/seed-saving.md",
+      "uid": "",
+      "title": "Seed saving",
+      "tags": [
+        "knowledge",
+        "environment",
+        "gardening",
+        "seeds"
+      ],
+      "personal": false,
+      "bytes": 3055,
+      "sha256": "2754d2a445b9b9823181a9d97cfb3bde2a3d2b72aa4c5ddf0de4f36c779f9fbd"
     },
     {
       "path": "environment/waste-reuse-repair.md",
@@ -2629,8 +2657,8 @@
         "planning"
       ],
       "personal": false,
-      "bytes": 2445,
-      "sha256": "b63ef63ed2651107d1af5d3180bf8b6aeb1bb0950e0e008e5260ac596168609b"
+      "bytes": 2673,
+      "sha256": "d67824b4e4cbfede5f30d495692a60d549f7157677dccf445928f2086caef13f"
     },
     {
       "path": "research/navigation.md",
