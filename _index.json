@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 358,
+  "total_entries": 360,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -2699,8 +2699,8 @@
         "planning"
       ],
       "personal": false,
-      "bytes": 3307,
-      "sha256": "2622498254a53bc30ac49d03d9ed015fc1bf30869f5e9cc569445dbea97137c7"
+      "bytes": 3467,
+      "sha256": "d0eec9bd2162f69126ed56d0b464940bb5c3f37918c46db3785dfc5653fc6855"
     },
     {
       "path": "research/navigation.md",
@@ -4658,8 +4658,8 @@
         "wellbeing"
       ],
       "personal": false,
-      "bytes": 4574,
-      "sha256": "95d46da7303dc9eaac7618a2e249e5e89171b0ff04e5c4b41f8aa3774f3681ac"
+      "bytes": 4811,
+      "sha256": "c95e1c75ee59169d648eac67c003ac58f997567856995f85911b9942cf3955b4"
     },
     {
       "path": "wellbeing/circadian-rhythms.md",
@@ -4689,6 +4689,21 @@
       "sha256": "b81e6cffc9d315b91f0034fde102321c07ff4d629289d2d9eba6489791b389a6"
     },
     {
+      "path": "wellbeing/ergonomics-and-posture.md",
+      "uid": "",
+      "title": "Ergonomics and posture",
+      "tags": [
+        "knowledge",
+        "wellbeing",
+        "ergonomics",
+        "posture",
+        "work"
+      ],
+      "personal": false,
+      "bytes": 3786,
+      "sha256": "9b32c1e5a67e6721d26213f10a6dd05267475f1fe8a0d88d0faac72dce8cf024"
+    },
+    {
       "path": "wellbeing/mood-factors.md",
       "uid": "udos-guide-wellbeing-20260130022100-UTC-L300AB51",
       "title": "Mood Factors System",
@@ -4700,6 +4715,20 @@
       "personal": false,
       "bytes": 5768,
       "sha256": "aab94a8cb7ace3c3442de01f6c9363d5e1b2a56d943ae9f4b20a66cfe1d14d84"
+    },
+    {
+      "path": "wellbeing/movement-and-exercise-basics.md",
+      "uid": "",
+      "title": "Movement and exercise basics",
+      "tags": [
+        "knowledge",
+        "wellbeing",
+        "exercise",
+        "movement"
+      ],
+      "personal": false,
+      "bytes": 3627,
+      "sha256": "349f69ca94f30e172047a69a66002c700b880dd12173d4718c9ee2ececf4576e"
     },
     {
       "path": "wellbeing/productivity.md",

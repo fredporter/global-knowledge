@@ -96,6 +96,8 @@ Present awareness:
 - [Mood factors](mood-factors.md) - What moves mood, and what helps
 - [Productivity and sustainable work](productivity.md) - Output without borrowing from tomorrow
 - [Community and social connection](community.md) - Close ties, regulars and shared tasks
+- [Movement and exercise basics](movement-and-exercise-basics.md) - Aerobic, strength, balance and mobility, made repeatable
+- [Ergonomics and posture](ergonomics-and-posture.md) - Fitting the task to the body, variation over perfection
 
 ## Well-Being Philosophy
 
