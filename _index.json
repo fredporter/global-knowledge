@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 353,
+  "total_entries": 355,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -2685,8 +2685,8 @@
         "planning"
       ],
       "personal": false,
-      "bytes": 2800,
-      "sha256": "990c188c098b746f70f95a636088acf39855c189ff20a7f584757ce1cb409340"
+      "bytes": 2887,
+      "sha256": "20806526d5bada8bdde1f83301c9f9b12c2c5940340c452aadc1a8c2b534d56b"
     },
     {
       "path": "research/navigation.md",
@@ -3553,8 +3553,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 8817,
-      "sha256": "8876a361c2f65a7bb8305484056cd172b878e0e2f144e1e88d1c4d1a22d8a8c8"
+      "bytes": 8799,
+      "sha256": "09f3556cc5174fa1fe287640629f769592efb91235d14c3b43188c9d55af7e6b"
     },
     {
       "path": "tech/backup-automation.md",
@@ -3712,8 +3712,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 7178,
-      "sha256": "3186368a79857aa63c8079fa403e470d24111d3c56319bc9e6425e7fb039399c"
+      "bytes": 7193,
+      "sha256": "bbaa41eb3412fd261a78f04c8f808cda4e6ee4b912b90dfa505a0771d229c703"
     },
     {
       "path": "tech/devices/gl-inet-mt300n-v2.md",
@@ -3833,6 +3833,21 @@
       "sha256": "d74f98badd5a16bed722419cff6feb3523cb13c949c3399e5d6dbe0deb9531c2"
     },
     {
+      "path": "tech/devices/mesh-setup.md",
+      "uid": "",
+      "title": "Mesh setup pattern",
+      "tags": [
+        "knowledge",
+        "tech",
+        "devices",
+        "mesh",
+        "networking"
+      ],
+      "personal": false,
+      "bytes": 3802,
+      "sha256": "4ae7dcd8d24feaf5cea6fe72c29742f5c1b3fc95851acf7fd8234502f714fae7"
+    },
+    {
       "path": "tech/devices/meshcore.md",
       "uid": "udos-guide-tech-20260129131500-UTC-L300AB79",
       "title": "MeshCore Devices",
@@ -3842,8 +3857,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 7676,
-      "sha256": "84f4a1dd2242de4dcb79b893c4fafbc8c57880f4920231dabdcfbc9735ddd729"
+      "bytes": 7754,
+      "sha256": "2f81bf98a6069188de45ff06f9154c860b2e72807afc0eea3a032990499538a6"
     },
     {
       "path": "tech/devices/netgear-r7800.md",
@@ -3868,8 +3883,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 7346,
-      "sha256": "9a2298da580865d3fe6da5fcb2af3d3beb4f888234a77d0d66901675c5a97917"
+      "bytes": 7366,
+      "sha256": "4c6a37e221fa01fb28284e856a3536b905bde65d6ae086028ef964efaf674cfe"
     },
     {
       "path": "tech/devices/sonic-platform.md",
@@ -3896,6 +3911,22 @@
       "personal": false,
       "bytes": 2031,
       "sha256": "5372ff675a726f6b6a53247e9f1ffcfe2c2cdddc03cc13828e0421988141309c"
+    },
+    {
+      "path": "tech/devices/transport-policy.md",
+      "uid": "",
+      "title": "Transport policy",
+      "tags": [
+        "knowledge",
+        "tech",
+        "devices",
+        "mesh",
+        "networking",
+        "policy"
+      ],
+      "personal": false,
+      "bytes": 3836,
+      "sha256": "f1bb223b8a00970ff65df5c0b44f8343a0ded7f550dc6c0c37a926e7d42b742c"
     },
     {
       "path": "tech/devices/ubiquiti-edgerouter-x.md",
@@ -4029,8 +4060,8 @@
         "generated"
       ],
       "personal": false,
-      "bytes": 9594,
-      "sha256": "f4aa5af2ed1706a70bf7e7af5cb7749d65e5778fbb4b45a8e4346ac69424107e"
+      "bytes": 9241,
+      "sha256": "fb62206027df1e4127f88e40c4a1099339420b6e90fa5c965491c52d069383ef"
     },
     {
       "path": "tech/task-manager.md",

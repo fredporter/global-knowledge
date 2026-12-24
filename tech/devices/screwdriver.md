@@ -309,8 +309,8 @@ Devices follow uDOS transport policy:
 
 - [MeshCore Devices](meshcore.md)
 - [Firmware Guide](firmware.md)
-- Mesh Network Setup (planned)
-- Transport Policy (planned)
+- [Mesh setup pattern](mesh-setup.md)
+- [Transport policy](transport-policy.md)
 
 ---
 

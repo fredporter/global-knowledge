@@ -148,6 +148,8 @@ Device management for peer-to-peer mesh networking.
 - [MeshCore Devices](devices/meshcore.md) - Device registry
 - [Sonic Screwdriver](devices/screwdriver.md) - Provisioning
 - [Firmware Guide](devices/firmware.md) - Updates & flashing
+- [Mesh setup pattern](devices/mesh-setup.md) - Roles and bring-up order
+- [Transport policy](devices/transport-policy.md) - Private data vs public signal
 
 ---
 
