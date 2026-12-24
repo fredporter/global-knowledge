@@ -454,8 +454,8 @@
         "survival"
       ],
       "personal": false,
-      "bytes": 9055,
-      "sha256": "f0b6cd3c792d974db4dd52725cdf4c37c4b0532c2176e0fbf234351321e54361"
+      "bytes": 2033,
+      "sha256": "5cb8cd919c4684488c01e6d714e8fe4a1d15b05437d9489de8a361d400ddd041"
     },
     {
       "path": "fire/bow_drill_technique.md",
@@ -728,8 +728,8 @@
         "survival"
       ],
       "personal": false,
-      "bytes": 7564,
-      "sha256": "89011e6209faae0cc01ad04395bd59c1dcc97dd8c47df6c7ce930efc1dea9022"
+      "bytes": 2273,
+      "sha256": "091a7827ff8b986568cb300b81974bc544044390f137b57f7f20449828db51e5"
     },
     {
       "path": "food/bird_snaring_techniques.md",
@@ -1305,8 +1305,8 @@
         "survival"
       ],
       "personal": false,
-      "bytes": 10026,
-      "sha256": "0e813995e75c445e37663853eab2306bbba45740440709771038c85a2435e321"
+      "bytes": 2511,
+      "sha256": "7162654a789c15121ea3194cdee959f47eb4c11e2e62f587639f8628db5efc49"
     },
     {
       "path": "medical/basic-cpr.md",
