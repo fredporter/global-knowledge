@@ -25,13 +25,10 @@ source excerpt was imported. The two lessons are for practice on
 familiar ground; route planning, emergency procedures and off-track
 navigation are outside this batch.
 
-From the uCore checkout, run the
-[evidence manifest](navigation.evidence.json):
+Verify the [evidence manifest](navigation.evidence.json) from this repo:
 
 ```sh
-python3 scripts/audit_knowledge_evidence.py \
-  --root ../global-knowledge \
-  --manifest ../global-knowledge/research/navigation.evidence.json
+python3 bin/check_evidence.py
 ```
 
 For source review, compare each draft against the matching recovery

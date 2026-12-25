@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 365,
+  "total_entries": 366,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -330,8 +330,8 @@
         "licence"
       ],
       "personal": false,
-      "bytes": 5607,
-      "sha256": "eb65ce125275e64c923b77460a0820a95cddf888aa880beca2412ef560add14a"
+      "bytes": 7604,
+      "sha256": "66fc1d89b5773e9157c82fb6ab0720c8711d2685b365ebef2094e33d4e60961f"
     },
     {
       "path": "elements/README.md",
@@ -2706,8 +2706,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 855,
-      "sha256": "3a8a22e3ec65e551ed380515217a1f21008c3acd5bb64f51ed650c186f2913a3"
+      "bytes": 924,
+      "sha256": "0107724c20538879ae19a0bbb27f54168bb4c18b7e624b80ae7f52d0e94fb1e2"
     },
     {
       "path": "research/core-scope.md",
@@ -2736,6 +2736,20 @@
       "sha256": "a2fde4123308342d5027530f5ba9c743060d3f6a58973e16d42d9332da915ac0"
     },
     {
+      "path": "research/evidence-graduation.md",
+      "uid": "",
+      "title": "Evidence graduation audit — 2026-12-25",
+      "tags": [
+        "knowledge",
+        "research",
+        "evidence",
+        "provenance"
+      ],
+      "personal": false,
+      "bytes": 2777,
+      "sha256": "44995c4475e96dcb304633b1f1d55495ca73aa0a893340ac8a7e1990632f9cc9"
+    },
+    {
       "path": "research/length-conversions.md",
       "uid": "",
       "title": "Length conversion seed audit",
@@ -2745,8 +2759,8 @@
         "length-conversions"
       ],
       "personal": false,
-      "bytes": 1657,
-      "sha256": "c230114cea004e9901bdfeced67e623ab1c53da92f69770d1fc9b48b62f3ffe4"
+      "bytes": 1515,
+      "sha256": "8b1b38083c914efabc025a8c4b9410feb243dc1bb92d4146365f455534bf0131"
     },
     {
       "path": "research/link-plan-2026-12-24.md",
@@ -2759,8 +2773,8 @@
         "planning"
       ],
       "personal": false,
-      "bytes": 4244,
-      "sha256": "951b0cf475aa5850d26fe2f828f7907deb519ae8d651fe56f4b747759a60f1ec"
+      "bytes": 4736,
+      "sha256": "df778364a45a19e6e2b564ed2221d6fd01c7412e21d332b1d2cc1b18dd85176c"
     },
     {
       "path": "research/navigation.md",
@@ -2772,8 +2786,8 @@
         "navigation"
       ],
       "personal": false,
-      "bytes": 2512,
-      "sha256": "68c3e172c1279da10d3bfd41604bd33f57cb2a3f6b6b382d4fa5bb627a2facc5"
+      "bytes": 2391,
+      "sha256": "4468a3752c6e44e446a3280202b62cf8d9469031844d940285f7dfc2d78c1581"
     },
     {
       "path": "research/world-parameters.md",
@@ -4177,7 +4191,7 @@
       ],
       "personal": false,
       "bytes": 9513,
-      "sha256": "087f8bb45bb33e1cfc90ce60eb4321acd0f87b139bc94fd1fb82fcb2544cb658"
+      "sha256": "44e07e0c58f4451d05ce672bc22851970614228e41b7dee345f66c820c709de4"
     },
     {
       "path": "tech/task-manager.md",

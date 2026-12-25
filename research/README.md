@@ -12,6 +12,7 @@ Research — curation proposals, evidence files and enhancement planning. Resear
 - `core-length-conversions.evidence.json` (dataset)
 - [Core edition candidate scope](core-scope.md)
 - [Global Knowledge enhancement plan](enhancement-plan.md)
+- [Evidence graduation audit — 2026-12-25](evidence-graduation.md)
 - `length-conversions.evidence.json` (dataset)
 - [Length conversion seed audit](length-conversions.md)
 - [Link plan — 2026-12-24](link-plan-2026-12-24.md)

@@ -3,7 +3,7 @@
   "files": [
     {
       "path": "navigation/map_reading.md",
-      "sha256": "71ec5551aebfcc0e5b3d2ebb5c3ea96f25b7f21dae48c532039ca96e1aa49485",
+      "sha256": "bbdd150b38d3947111a48262a3efab5b806db07383f7ab448e9f9e941eb5dc3d",
       "uid": "udos-guide-navigation-20251204193500-UTC-L300AB73",
       "links": [
         "compass_use.md"
@@ -22,7 +22,7 @@
     },
     {
       "path": "navigation/compass_use.md",
-      "sha256": "a21521fd7f9ff1053090566590f57ab86b64c1fa144ce3b40bc73d44ba8fc266",
+      "sha256": "827121506e8698ec94489edc9db3c541ab095c440b227bd4ba015ce609c2f2d6",
       "uid": "udos-guide-navigation-20251204193000-UTC-L300AB68",
       "links": [
         "map_reading.md"

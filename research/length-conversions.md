@@ -26,13 +26,10 @@ Length” table and accompanying note (p. C-10). Checked 12 November 2026.
 The evidence records numerical facts and original explanatory prose;
 no source table image or source text has been imported.
 
-Run the [evidence manifest](length-conversions.evidence.json) from the
-sibling uCore checkout:
+Verify the [evidence manifest](length-conversions.evidence.json) from this repo:
 
 ```sh
-python3 scripts/audit_knowledge_evidence.py \
-  --root ~/Public/global-knowledge \
-  --manifest ../global-knowledge/research/length-conversions.evidence.json
+python3 bin/check_evidence.py
 ```
 
 All four installed values match the evidence. Keep their keys and
