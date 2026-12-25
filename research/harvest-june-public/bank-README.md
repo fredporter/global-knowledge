@@ -37,7 +37,7 @@ Last Updated:  2025-11-24
 
 ## 🗂️ Knowledge Categories
 
-### 1. 💧 [Water](water/README.md) - Procurement & Purification
+### 1. 💧 [Water](../../water/README.md) - Procurement & Purification
 **26 / 150 guides (17.3%)**
 
 Finding, purifying, and storing water in all environments.
@@ -48,7 +48,7 @@ Finding, purifying, and storing water in all environments.
 
 ---
 
-### 2. 🔥 [Fire](fire/README.md) - Starting & Maintenance
+### 2. 🔥 [Fire](../../fire/README.md) - Starting & Maintenance
 **20 / 100 guides (20.0%)**
 
 Fire starting techniques, maintenance, and safety protocols.
@@ -59,7 +59,7 @@ Fire starting techniques, maintenance, and safety protocols.
 
 ---
 
-### 3. 🏠 [Shelter](shelter/README.md) - Construction & Protection
+### 3. 🏠 [Shelter](../../shelter/README.md) - Construction & Protection
 **20 / 120 guides (16.7%)**
 
 Building shelters for protection from elements.
@@ -70,7 +70,7 @@ Building shelters for protection from elements.
 
 ---
 
-### 4. 🍖 [Food](food/README.md) - Foraging & Preservation
+### 4. 🍖 [Food](../../food/README.md) - Foraging & Preservation
 **23 / 180 guides (12.8%)**
 
 Finding, preparing, and preserving food.
@@ -81,7 +81,7 @@ Finding, preparing, and preserving food.
 
 ---
 
-### 5. 🧭 [Navigation](navigation/README.md) - Wayfinding & Signaling
+### 5. 🧭 [Navigation](../../navigation/README.md) - Wayfinding & Signaling
 **20 / 100 guides (20.0%)**
 
 Navigation techniques and emergency signaling.
@@ -92,7 +92,7 @@ Navigation techniques and emergency signaling.
 
 ---
 
-### 6. ⚕️ [Medical](medical/README.md) - First Aid & Wilderness Medicine
+### 6. ⚕️ [Medical](../../medical/README.md) - First Aid & Wilderness Medicine
 **27 / 150 guides (18.0%)**
 
 Emergency medical care and wilderness medicine.
@@ -103,7 +103,7 @@ Emergency medical care and wilderness medicine.
 
 ---
 
-### 7. 🔨 [Tools](tools/README.md) - Use & Maintenance
+### 7. 🔨 Tools (not in this repo) - Use & Maintenance
 **15 / 100 guides (15.0%)**
 
 Tool use, maintenance, and crafting.
@@ -114,7 +114,7 @@ Tool use, maintenance, and crafting.
 
 ---
 
-### 8. 📡 [Communication](communication/README.md) - Coordination & Security
+### 8. 📡 [Communication](../../communication/README.md) - Coordination & Security
 **15 / 100 guides (15.0%)**
 
 Communication systems and community coordination.
@@ -127,7 +127,7 @@ Communication systems and community coordination.
 
 ## 📖 Additional Resources
 
-### [System](system/README.md) ⚙️
+### System (not in this repo) ⚙️
 uDOS technical documentation, commands, and configuration.
 
 **Key Files**:
@@ -135,12 +135,12 @@ uDOS technical documentation, commands, and configuration.
 - `commands.json` - Command specifications
 - `OK.md` - OK Assistant documentation
 
-### [Reference](reference/README.md) 📖
+### [Reference](../../reference/README.md) 📖
 Maps, charts, diagrams, and quick-reference materials.
 
 **Contents**: SVG diagrams, reference charts, technical specifications
 
-### [Demos](demos/README.md) 🎮
+### Demos (not in this repo) 🎮
 Interactive demonstrations and example scripts.
 
 **Contents**: Selector demos, UI examples, workflow samples
@@ -367,7 +367,7 @@ SEARCH "emergency" --all
 
 *Building a comprehensive knowledge commons for human resilience and self-sufficiency.*
 
-### 4. [Medical](medical/README.md) 🏥
+### 4. [Medical](../../medical/README.md) 🏥
 **First aid and medical treatment information.**
 
 Contents: 4 guides covering CPR, wound care, emergency treatment
@@ -378,7 +378,7 @@ Contents: 4 guides covering CPR, wound care, emergency treatment
 
 ---
 
-### 5. [Food](food/README.md) 🍽️
+### 5. [Food](../../food/README.md) 🍽️
 **Foraging, preservation, recipes, and nutrition.**
 
 Contents: 5 guides covering wild edibles, preservation methods, bushcraft recipes
@@ -389,7 +389,7 @@ Contents: 5 guides covering wild edibles, preservation methods, bushcraft recipe
 
 ---
 
-### 6. [Water](water/README.md) 💧
+### 6. [Water](../../water/README.md) 💧
 **Purification, sources, and harvesting.**
 
 Contents: 6 guides covering purification methods, rainwater harvesting, water sources
@@ -400,7 +400,7 @@ Contents: 6 guides covering purification methods, rainwater harvesting, water so
 
 ---
 
-### 7. [Making](making/README.md) 🔨
+### 7. [Making](../../making/README.md) 🔨
 **Building, energy, and environment.**
 
 Contents: 2 guides covering construction, solar power, composting
@@ -409,7 +409,7 @@ Contents: 2 guides covering construction, solar power, composting
 
 ---
 
-### 8. [Tech](tech/README.md) 💻
+### 8. [Tech](../../tech/README.md) 💻
 **Programming, productivity, and communication.**
 
 Contents: 5 guides covering technical skills, workflows, digital tools
@@ -522,7 +522,7 @@ Each category has a README explaining:
 - Example documents
 - How to contribute
 
-**See**: [Knowledge Architecture](../wiki/Knowledge-Architecture.md) for complete organization system
+**See**: Knowledge Architecture (not in this repo) for complete organization system
 
 ---
 
@@ -584,10 +584,10 @@ When editing existing guides:
 ## 📚 Related Documentation
 
 - **[KNOWLEDGE-SYSTEM.md](KNOWLEDGE-SYSTEM.md)** - Technical overview
-- **[Knowledge Architecture Wiki](../wiki/Knowledge-Architecture.md)** - Organization system
-- **[GUIDE Command](system/commands.json)** - Interactive guide viewer
-- **[DIAGRAM Command](system/commands.json)** - ASCII art browser
-- **[Content Curation](../wiki/Content-Curation.md)** - Quality guidelines
+- **Knowledge Architecture Wiki (not in this repo)** - Organization system
+- **GUIDE Command (not in this repo)** - Interactive guide viewer
+- **DIAGRAM Command (not in this repo)** - ASCII art browser
+- **Content Curation (not in this repo)** - Quality guidelines
 
 ---
 
@@ -601,7 +601,7 @@ When editing existing guides:
 - Discuss in community forums
 - Submit a pull request
 
-**See**: [Content Curation](../wiki/Content-Curation.md) *(coming soon)* for detailed guidelines
+**See**: Content Curation (not in this repo) *(coming soon)* for detailed guidelines
 
 ---
 
@@ -623,10 +623,10 @@ This is that world. Welcome to the knowledge commons.
 
 ## 📚 Related Documentation
 
-- **[Knowledge Architecture](../wiki/Knowledge-Architecture.md)** - Complete organization system
-- **[Philosophy](../wiki/Philosophy.md)** - Why uDOS exists
-- **[Content Curation](../wiki/Content-Curation.md)** - How to curate knowledge *(coming soon)*
-- **[Getting Started](../wiki/Getting-Started.md)** - New user guide
+- **Knowledge Architecture (not in this repo)** - Complete organization system
+- **Philosophy (not in this repo)** - Why uDOS exists
+- **Content Curation (not in this repo)** - How to curate knowledge *(coming soon)*
+- **Getting Started (not in this repo)** - New user guide
 
 ---
 
@@ -636,9 +636,9 @@ This is that world. Welcome to the knowledge commons.
 **Remember**: Knowledge shared is knowledge multiplied. Contribute what you know. Learn what others share.
 ## See also
 
-- [Reference & Data](reference/README.md)
-- [Astrogeography - Mapping Earth Through the Stars](reference/astrogeography.md)
-- [Celestial Coordinate Systems & Earth Mapping](reference/celestial-coordinate-systems.md)
+- [Reference & Data](../../reference/README.md)
+- [Astrogeography - Mapping Earth Through the Stars](../../reference/astrogeography.md)
+- [Celestial Coordinate Systems & Earth Mapping](../../reference/celestial-coordinate-systems.md)
 
 
 ---

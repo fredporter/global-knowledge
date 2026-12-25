@@ -162,11 +162,11 @@ When adding community knowledge:
 
 ## Related Categories
 
-- **[Well-Being](../well-being/README.md)** - Social connection and support
-- **[Skills](../skills/README.md)** - Collaboration and communication abilities
-- **[Environment](../environment/README.md)** - Community environmental action
-- **[Survival](../survival/README.md)** - Community emergency preparedness
-- **[Productivity](../productivity/README.md)** - Effective group workflows
+- **[Well-Being](../../wellbeing/README.md)** - Social connection and support
+- **[Skills](../../skills/README.md)** - Collaboration and communication abilities
+- **[Environment](../../environment/README.md)** - Community environmental action
+- **[Survival](../../survival/README.md)** - Community emergency preparedness
+- **[Productivity](../../wellbeing/productivity.md)** - Effective group workflows
 
 ---
 
@@ -177,7 +177,7 @@ When adding community knowledge:
 
 - [Geography-Knowledge Linking System](GEOGRAPHY-KNOWLEDGE-SPEC.md)
 - [Knowledge Base System](KNOWLEDGE-SYSTEM.md)
-- [Communication & Signaling](communication/README.md)
+- [Communication & Signaling](../../communication/README.md)
 
 
 ---

@@ -163,8 +163,8 @@ LEARN COMMANDS    # Lists all command guides
 ## See also
 
 - [Geography-Knowledge Linking System](GEOGRAPHY-KNOWLEDGE-SPEC.md)
-- [Communication & Signaling](communication/README.md)
-- [Community Coordination](communication/community_coordination.md)
+- [Communication & Signaling](../../communication/README.md)
+- [Community Coordination](../../communication/community_coordination.md)
 
 
 ---

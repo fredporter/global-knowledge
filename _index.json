@@ -2788,8 +2788,8 @@
         "spec"
       ],
       "personal": false,
-      "bytes": 11946,
-      "sha256": "699b35888d6f5ccb6a8800cf85376ed47cc1dde10bd24e98046eb5673ff33bb1"
+      "bytes": 11958,
+      "sha256": "71d9ef942940556e2e6eb97075b9cae16a5b8021a147492db89b51ab73ea8e38"
     },
     {
       "path": "research/harvest-june-public/KNOWLEDGE-SYSTEM.md",
@@ -2801,8 +2801,8 @@
         "system"
       ],
       "personal": false,
-      "bytes": 4067,
-      "sha256": "fe0e73a5b9850d05f8e5a9a87ed8345b4437cc600dad9df44c107896c424fe70"
+      "bytes": 4079,
+      "sha256": "1c570996e9c75ccfafffbafd522a74280470ac32ce75ef3fffacbafd215ce58b"
     },
     {
       "path": "research/harvest-june-public/README.md",
@@ -2813,8 +2813,8 @@
         "harvest"
       ],
       "personal": false,
-      "bytes": 639,
-      "sha256": "8e1f7a5ae29139078d17672386a154349f85264e5cc8f5cdf0c2147ab08b4aa7"
+      "bytes": 913,
+      "sha256": "56b2d868e9ccdbb7bb91c5b672ceafa486cdadf6a1d7e26a711d6f5c1bfaf6b9"
     },
     {
       "path": "research/harvest-june-public/bank-README.md",
@@ -2826,8 +2826,8 @@
         "reference"
       ],
       "personal": false,
-      "bytes": 17531,
-      "sha256": "3d2a829374deeed15e0a455756c8c0b51e4ec935daa4f0e192d473711f7061a8"
+      "bytes": 17509,
+      "sha256": "0b7d612cb3297995cbea59447cf8f13f167e234fe2e523ad4ba460d6a0e424e6"
     },
     {
       "path": "research/harvest-june-public/community-README.md",
@@ -2839,8 +2839,8 @@
         "community"
       ],
       "personal": false,
-      "bytes": 5277,
-      "sha256": "d0f1eff6037a2c62e939ece67206e33cd7f037dcbad89a7a84d83cdcd4f83e97"
+      "bytes": 5300,
+      "sha256": "202a7f78469da3a1ca2ecd50302dd93e2b3fb3c6e488ad5c5614dbfc4153d58d"
     },
     {
       "path": "research/harvest-june-public/contributor-submission-manifest.md",

@@ -425,9 +425,9 @@ All geographic knowledge must be:
 *Version: 1.0.0 | Author: uDOS System | Last Updated: 2026-01-07*
 ## See also
 
-- [Astrogeography - Mapping Earth Through the Stars](reference/astrogeography.md)
+- [Astrogeography - Mapping Earth Through the Stars](../../reference/astrogeography.md)
 - [Knowledge Base System](KNOWLEDGE-SYSTEM.md)
-- [Communication & Signaling](communication/README.md)
+- [Communication & Signaling](../../communication/README.md)
 
 
 ---

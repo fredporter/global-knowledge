@@ -13,3 +13,5 @@ Unique non-corpus specs harvested into canon; contributor corpus inventoried as 
 - [Knowledge bank](bank-README.md)
 - [Community](community-README.md)
 - [Contributor submission manifest](contributor-submission-manifest.md)
+
+Link repair 2026-12-25: harvested links written for the fork's root layout were repointed to the canonical shelves (`../../<shelf>/…`); links to fork-only `tools/`, `system/`, `demos/` and `../wiki/` pages are unlinked and marked (not in this repo) rather than invented.
