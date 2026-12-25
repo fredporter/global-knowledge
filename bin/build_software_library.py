@@ -54,14 +54,15 @@ PLATFORMS = [
         "title": "uCore",
         "summary": (
             "The UI and service host: surfaces, skills, tasks and the Developer workbench. "
-            "Reason version/licence are not pinned here: uCore is a live repo "
-            "(~/Code/uCore) whose version and licence live there, not in a catalogue pin."
+            "Licence pinned here as MIT from the repo LICENSE (checked 2026-12-25); the repo "
+            "is now ~/Code/MarkSmith (formerly uCore). Reason version is not pinned here: it lives there, "
+            "not in a catalogue pin."
         ),
         "version": "",
-        "licence": "",
+        "licence": "MIT",
         "digest": "",
         "bytes": 0,
-        "source": {"kind": "repo", "ref": "~/Code/uCore"},
+        "source": {"kind": "repo", "ref": "~/Code/MarkSmith"},
         "doc": "tech/README.md",
     },
     {
@@ -71,11 +72,12 @@ PLATFORMS = [
         "title": "uCode",
         "summary": (
             "The tech stack for global-knowledge: BBC BASIC programs, not other systems' tools. "
-            "Reason version/licence are not pinned here: uCode is a live repo "
-            "(~/Code/uCode) whose version lives in its library catalogue, not in a catalogue pin."
+            "Licence pinned here as MIT from the repo LICENSE (checked 2026-12-25); uCode is a "
+            "live repo (~/Code/uCode). Reason version is not pinned here: it lives in its library catalogue, "
+            "not in a catalogue pin."
         ),
         "version": "",
-        "licence": "",
+        "licence": "MIT",
         "digest": "",
         "bytes": 0,
         "source": {"kind": "repo", "ref": "~/Code/uCode"},
@@ -88,11 +90,12 @@ PLATFORMS = [
         "title": "Sonic Screwdriver",
         "summary": (
             "Hardware discovery, profiles and revival media: the device library's tool. "
-            "Reason version/licence are not pinned here: Sonic is a live repo "
-            "(~/Code/SonicScrewdriver) whose version and licence live there, not in a catalogue pin."
+            "Licence pinned here as MIT from the repo LICENSE (checked 2026-12-25); Sonic is a "
+            "live repo (~/Code/SonicScrewdriver). Reason version is not pinned here: it lives there, "
+            "not in a catalogue pin."
         ),
         "version": "",
-        "licence": "",
+        "licence": "MIT",
         "digest": "",
         "bytes": 0,
         "source": {"kind": "repo", "ref": "~/Code/SonicScrewdriver"},

@@ -330,8 +330,8 @@
         "licence"
       ],
       "personal": false,
-      "bytes": 5598,
-      "sha256": "8251caa008ec9a05295e1833d0ad49c393eef8d5f10f1e4bdf49736a1a13ee18"
+      "bytes": 5607,
+      "sha256": "eb65ce125275e64c923b77460a0820a95cddf888aa880beca2412ef560add14a"
     },
     {
       "path": "elements/README.md",
@@ -2706,8 +2706,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 801,
-      "sha256": "0a332f8ef44118ae43256b7c9cf8f0ef5e6f2085d4e43371a4317b33cc91df90"
+      "bytes": 855,
+      "sha256": "3a8a22e3ec65e551ed380515217a1f21008c3acd5bb64f51ed650c186f2913a3"
     },
     {
       "path": "research/core-scope.md",
@@ -2759,8 +2759,8 @@
         "planning"
       ],
       "personal": false,
-      "bytes": 3961,
-      "sha256": "44d7dbb87a56c7a950df2a58e6e4502532aae84a40c3895da4eda37402f5213d"
+      "bytes": 4244,
+      "sha256": "951b0cf475aa5850d26fe2f828f7907deb519ae8d651fe56f4b747759a60f1ec"
     },
     {
       "path": "research/navigation.md",
@@ -3669,8 +3669,8 @@
         "tech"
       ],
       "personal": false,
-      "bytes": 8799,
-      "sha256": "09f3556cc5174fa1fe287640629f769592efb91235d14c3b43188c9d55af7e6b"
+      "bytes": 9525,
+      "sha256": "46ea5334dd3972ca3b4d24587cb9c9559ca6975fccb049efc48f847a6cc8761d"
     },
     {
       "path": "tech/backup-automation.md",
@@ -4176,8 +4176,8 @@
         "generated"
       ],
       "personal": false,
-      "bytes": 9241,
-      "sha256": "fb62206027df1e4127f88e40c4a1099339420b6e90fa5c965491c52d069383ef"
+      "bytes": 9513,
+      "sha256": "087f8bb45bb33e1cfc90ce60eb4321acd0f87b139bc94fd1fb82fcb2544cb658"
     },
     {
       "path": "tech/task-manager.md",

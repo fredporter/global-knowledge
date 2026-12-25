@@ -81,7 +81,10 @@ platforms are intentionally table-only (named, never bound — see
 | `cogsend-1.32.3-manifest` | CogSend 1.32.3 manifest |
 | `cogsend-1.32.3-manifest-sig` | CogSend 1.32.3 manifest signature |
 | `deepagents-0.7.44-wheelhouse-py312-macos-arm64` | LangChain Deep Agents 0.7.44 wheelhouse (py312, macos-arm64) |
+| `jekyll-flaneur` | Flâneur Jekyll theme source for udo.place; MIT covers theme code, demo content excluded, asset licences to review |
+| `jekyll-moonwalk` | Moonwalk Jekyll theme source for udo.guide; MIT covers theme code, demo content excluded, asset licences to review |
 | `knowledge-edition-1.1.0` | Knowledge Edition 1.1.0 |
+| `muse-code-1.4.28-R10562.1-darwin-arm64` | Muse Code CLI 1.4.28 (darwin-arm64); proprietary, local retention only |
 | `nanocoder` | NanoCoder 1.30.0 installer |
 | `nanocoder-npm-cache` | NanoCoder 1.30.0 npm cache |
 | `omnimux-0.1.0-wheelhouse-py312-macos-arm64` | OmniMux 0.1.0 wheelhouse (py312, macos-arm64); licence NOASSERTION with reason in the catalogue |
@@ -89,7 +92,9 @@ platforms are intentionally table-only (named, never bound — see
 | `retro-fonts` | Retro font set (teletext, C64, ZX, VGA, emoji) |
 | `sonic-font-collection` | Sonic font collection (curated, with manifest) |
 | `ucode-dev-requirements` | uCode development requirements wheelhouse (py312, macos-arm64) |
+| `ucode-amiga` | Amiga emulator/core research spike (uCode library program); Kickstart and disk media user-supplied only, nothing distributed |
 | `ucode-apple-panic` | Apple Panic (uCode library program) |
+| `ucode-bob-parade` | BBC BASIC BOB Parade parser fixture (uCode library program); never engine-run |
 | `ucode-basic-lab` | BBC BASIC Lab (uCode library program) |
 | `ucode-eamon` | Eamon (uCode library program) |
 | `ucode-elite` | Elite research capsule (uCode library program) |
@@ -98,6 +103,7 @@ platforms are intentionally table-only (named, never bound — see
 | `ucode-nethack-basic-prototype` | NetHack prototype in BBC BASIC (uCode library program) |
 | `ucode-nethack-upstream` | NetHack upstream (uCode library program) |
 | `ucode-repton` | Repton (uCode library program) |
+| `ucode-tile-fixture` | Tile Fixture CC0 vertical slice (uCode library program) |
 | `ucode-uconstruct` | uConstruct (uCode library program) |
 
 ## Rules for writing here

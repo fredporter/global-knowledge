@@ -14,6 +14,7 @@ Research — curation proposals, evidence files and enhancement planning. Resear
 - [Global Knowledge enhancement plan](enhancement-plan.md)
 - `length-conversions.evidence.json` (dataset)
 - [Length conversion seed audit](length-conversions.md)
+- [Link plan — 2026-12-24](link-plan-2026-12-24.md)
 - `navigation.evidence.json` (dataset)
 - [Navigation curation proposal](navigation.md)
 - [World parameters audit](world-parameters.md)

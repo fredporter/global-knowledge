@@ -270,6 +270,22 @@
       "doc": "tech/software-library.md"
     },
     {
+      "id": "muse-code-1.4.28-R10562.1-darwin-arm64",
+      "kind": "artifact",
+      "title": "Muse Code CLI 1.4.28-R10562.1",
+      "summary": "Interactive Meta coding agent for uEngineering on Apple Silicon. Local retention only.",
+      "status": "in-depot",
+      "version": "1.4.28-R10562.1",
+      "licence": "Proprietary",
+      "digest": "b1d3a4032de4adceb19e247e1a423d1c4b0edaf425b1627333413382411a956e",
+      "bytes": 463431776,
+      "source": {
+        "kind": "depot-capsule",
+        "ref": "muse-code-1.4.28-R10562.1-darwin-arm64"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
       "id": "nanocoder",
       "kind": "artifact",
       "title": "NanoCoder 1.30.0",
@@ -722,9 +738,9 @@
       "kind": "platform",
       "status": "in-repo",
       "title": "Sonic Screwdriver",
-      "summary": "Hardware discovery, profiles and revival media: the device library's tool. Reason version/licence are not pinned here: Sonic is a live repo (~/Code/SonicScrewdriver) whose version and licence live there, not in a catalogue pin.",
+      "summary": "Hardware discovery, profiles and revival media: the device library's tool. Licence pinned here as MIT from the repo LICENSE (checked 2026-12-25); Sonic is a live repo (~/Code/SonicScrewdriver). Reason version is not pinned here: it lives there, not in a catalogue pin.",
       "version": "",
-      "licence": "",
+      "licence": "MIT",
       "digest": "",
       "bytes": 0,
       "source": {
@@ -738,9 +754,9 @@
       "kind": "platform",
       "status": "in-repo",
       "title": "uCode",
-      "summary": "The tech stack for global-knowledge: BBC BASIC programs, not other systems' tools. Reason version/licence are not pinned here: uCode is a live repo (~/Code/uCode) whose version lives in its library catalogue, not in a catalogue pin.",
+      "summary": "The tech stack for global-knowledge: BBC BASIC programs, not other systems' tools. Licence pinned here as MIT from the repo LICENSE (checked 2026-12-25); uCode is a live repo (~/Code/uCode). Reason version is not pinned here: it lives in its library catalogue, not in a catalogue pin.",
       "version": "",
-      "licence": "",
+      "licence": "MIT",
       "digest": "",
       "bytes": 0,
       "source": {
@@ -754,14 +770,14 @@
       "kind": "platform",
       "status": "in-repo",
       "title": "uCore",
-      "summary": "The UI and service host: surfaces, skills, tasks and the Developer workbench. Reason version/licence are not pinned here: uCore is a live repo (~/Code/uCore) whose version and licence live there, not in a catalogue pin.",
+      "summary": "The UI and service host: surfaces, skills, tasks and the Developer workbench. Licence pinned here as MIT from the repo LICENSE (checked 2026-12-25); the repo is now ~/Code/MarkSmith (formerly uCore). Reason version is not pinned here: it lives there, not in a catalogue pin.",
       "version": "",
-      "licence": "",
+      "licence": "MIT",
       "digest": "",
       "bytes": 0,
       "source": {
         "kind": "repo",
-        "ref": "~/Code/uCore"
+        "ref": "~/Code/MarkSmith"
       },
       "doc": "tech/README.md"
     },
@@ -826,6 +842,22 @@
       "source": {
         "kind": "ucode-library",
         "ref": "programs/basic-lab/src/basic_lab.bbc"
+      },
+      "doc": "tech/software-library.md"
+    },
+    {
+      "id": "ucode-bob-parade",
+      "kind": "program",
+      "title": "BBC BASIC BOB Parade (4\u00d74 Dot Lattice)",
+      "summary": "Reference demonstration of Blitter Objects (BOBs) moving over the sovereign 4x4 dot lattice with edge bouncing and bounding-box collision detection. Parser fixture only: the BOB lines are not native BBC BASIC statements and the demo was never engine-run.",
+      "status": "uCode-library",
+      "version": "2026",
+      "licence": "catalogue-owned",
+      "digest": "",
+      "bytes": 0,
+      "source": {
+        "kind": "ucode-library",
+        "ref": "programs/demos/bob_parade.bas"
       },
       "doc": "tech/software-library.md"
     },
