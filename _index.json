@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 362,
+  "total_entries": 364,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -1144,8 +1144,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 706,
-      "sha256": "38a31beb0fb3913671dbe92c776d51a6e99b0f054768ce147fafb7cc96f5c972"
+      "bytes": 877,
+      "sha256": "1e60e4b233b68d8c1f897034ee0791042660d00c6a46c8445d030b0a5672a873"
     },
     {
       "path": "learn/revival/01-choose-what-to-revive.md",
@@ -1228,6 +1228,36 @@
       "personal": false,
       "bytes": 2504,
       "sha256": "d6a0505f41206dfa3c806df7df3c8dd660cb37a5abf640c0f4cc4b3852f7a960"
+    },
+    {
+      "path": "learn/spaced-repetition-and-recall-basics.md",
+      "uid": "",
+      "title": "Spaced repetition and recall basics",
+      "tags": [
+        "knowledge",
+        "learn",
+        "memory",
+        "recall",
+        "practice"
+      ],
+      "personal": false,
+      "bytes": 4147,
+      "sha256": "a811a4626d28c53287cda94ac5cbcac4704c7fbf13ef48ed9e8136d62e526b2c"
+    },
+    {
+      "path": "learn/teaching-and-explaining-basics.md",
+      "uid": "",
+      "title": "Teaching and explaining basics",
+      "tags": [
+        "knowledge",
+        "learn",
+        "teaching",
+        "explaining",
+        "communication"
+      ],
+      "personal": false,
+      "bytes": 3934,
+      "sha256": "9f3cee5a65758ecc20d97a34f27bfbb9802f15b38789c92971ea0212787e2fdc"
     },
     {
       "path": "making/README.md",
@@ -2729,8 +2759,8 @@
         "planning"
       ],
       "personal": false,
-      "bytes": 3569,
-      "sha256": "2e5c60633ec6c1c1f825e05c16bcd6833b2a2f323a00437118c1cff1fa05ce0a"
+      "bytes": 3728,
+      "sha256": "17530c2a8eb07061e0a7e04cfeb93f152ea7746b8508a765bf13788b7db286fe"
     },
     {
       "path": "research/navigation.md",
@@ -3247,8 +3277,8 @@
         "tailscale"
       ],
       "personal": false,
-      "bytes": 3535,
-      "sha256": "34465984077fb22670ff57b34cc19890121c95816fba8200cac4a5c0dd3e3711"
+      "bytes": 3538,
+      "sha256": "3feef2f26f2f93359dbd7ca86c49bb81871e0d2e6f3b5ce55435db536daa23fe"
     },
     {
       "path": "standards/theme-packs/README.md",

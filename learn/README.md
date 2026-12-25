@@ -15,6 +15,11 @@ Learn — revival and learning pathways that turn library entries into practice.
 - [Lesson 4 — Small tech and routers](revival/04-small-tech-and-routers.md)
 - [Lesson 5 — What it is for](revival/05-what-it-is-for.md)
 
+## Practice basics
+
+- [Spaced repetition and recall basics](spaced-repetition-and-recall-basics.md)
+- [Teaching and explaining basics](teaching-and-explaining-basics.md)
+
 ## Related
 
 - [Global Knowledge](../README.md)
