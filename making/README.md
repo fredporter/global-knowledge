@@ -94,6 +94,8 @@ Sustainable design systems:
 - [Rope making and natural cordage](rope-making-cordage.md) - Fibre into line
 - [Solar power basics](solar-power-basics.md) - Off-grid generation and storage
 - [Water collection systems](water-collection-systems.md) - Catchment and storage
+- [Measuring and marking basics](measuring-and-marking-basics.md) - Layout accuracy before the cut
+- [Fasteners and adhesives basics](fasteners-and-adhesives-basics.md) - Choosing screws, nails, bolts and glue
 
 Everyday environmental practice — composting, waste, repair —
 lives on the [Environment](../environment/README.md) shelf.

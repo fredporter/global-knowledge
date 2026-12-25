@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 360,
+  "total_entries": 362,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -1239,8 +1239,8 @@
         "making"
       ],
       "personal": false,
-      "bytes": 4786,
-      "sha256": "9d6b686a3b275e6ce1e71ea3b9bcbacbdebd5b2a4d1e91f9a381c2484205dcb7"
+      "bytes": 4996,
+      "sha256": "0174901706c0ac15ed899f71be90801843c15bc8251e1482df67ce6a0881e610"
     },
     {
       "path": "making/basic-woodworking.md",
@@ -1254,6 +1254,36 @@
       "personal": false,
       "bytes": 26825,
       "sha256": "eb65fa05e7dbcdeec304097956ed8b2988619364df90997961a598af3a18d095"
+    },
+    {
+      "path": "making/fasteners-and-adhesives-basics.md",
+      "uid": "",
+      "title": "Fasteners and adhesives basics",
+      "tags": [
+        "knowledge",
+        "making",
+        "fasteners",
+        "adhesives",
+        "joinery"
+      ],
+      "personal": false,
+      "bytes": 4069,
+      "sha256": "c34d20cb664474f3af74629345e45b83e05001505da0ddde99948016126efe01"
+    },
+    {
+      "path": "making/measuring-and-marking-basics.md",
+      "uid": "",
+      "title": "Measuring and marking basics",
+      "tags": [
+        "knowledge",
+        "making",
+        "measuring",
+        "marking",
+        "layout"
+      ],
+      "personal": false,
+      "bytes": 3929,
+      "sha256": "5be4a4fa16d9752f31e2a6f75858fe4a82bfdcd227c835ab597d64f8c756ddcd"
     },
     {
       "path": "making/rope-making-cordage.md",
@@ -2699,8 +2729,8 @@
         "planning"
       ],
       "personal": false,
-      "bytes": 3467,
-      "sha256": "d0eec9bd2162f69126ed56d0b464940bb5c3f37918c46db3785dfc5653fc6855"
+      "bytes": 3569,
+      "sha256": "2e5c60633ec6c1c1f825e05c16bcd6833b2a2f323a00437118c1cff1fa05ce0a"
     },
     {
       "path": "research/navigation.md",
