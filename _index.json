@@ -1055,8 +1055,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 1045,
-      "sha256": "502f96f2ac449232fc3aceebb0dd668fb49f4a6517d2065f87ec937bfb3f67cf"
+      "bytes": 1177,
+      "sha256": "05b88460e63c3ee8a193152ef306c1c67882ae7779a10dd98dd14b635922056a"
     },
     {
       "path": "general/arts-and-culture.md",
@@ -1094,8 +1094,8 @@
         "history"
       ],
       "personal": false,
-      "bytes": 521,
-      "sha256": "eeb6af2559037bb5123b9238818456c054bd3c0f898c86764ed62b69edd107a9"
+      "bytes": 5477,
+      "sha256": "9431c3bc2ac4e2eeea7781aa058f47b410ac7cbc77f6089942c5cd55c508e3b5"
     },
     {
       "path": "general/human-body.md",
@@ -1107,8 +1107,8 @@
         "human-body"
       ],
       "personal": false,
-      "bytes": 486,
-      "sha256": "4bcf98104d836d19b6895f3f62cf7ca7a422cbb5be6f7eab7f203f91ccd2d8dd"
+      "bytes": 5588,
+      "sha256": "72841c25f39d038ed2fb7cc12c5b9ddfcc7d832f9bf3d0318a03d650fc8da0cc"
     },
     {
       "path": "general/inventions-and-technology.md",
@@ -2879,8 +2879,8 @@
         "planning"
       ],
       "personal": false,
-      "bytes": 4976,
-      "sha256": "ffaf4683922f5680107ba9ae251a864298af23f1bab0470ee3ed92d9f5d5dbe5"
+      "bytes": 4979,
+      "sha256": "0e971174db58931c933e15c3b0bdc459aa2d7155dbca75d9f20b32cb2d397d8d"
     },
     {
       "path": "research/navigation.md",
