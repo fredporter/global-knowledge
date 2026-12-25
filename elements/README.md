@@ -16,6 +16,12 @@ groups do, and the everyday chemistry that follows.
 - [Element groups and everyday chemistry](element-groups-and-everyday-chemistry.md)
   — alkali metals to noble gases as met in the kitchen,
   shed and body, plus household mixing and storage rules.
+- [Acids and alkalis basics](acids-and-alkalis-basics.md)
+  — the pH scale, what each end dissolves, indicators,
+  and the never-mix rules.
+- [Isotopes and radioactivity basics](isotopes-and-radioactivity-basics.md)
+  — neutron variants, alpha/beta/gamma, half-life,
+  dating, tracers, and time-distance-shielding.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
@@ -33,8 +39,6 @@ here so the two meanings stop being mistaken for each
 other.
 
 Expansion queue: per-element entries for the elements
-people handle (iron, copper, aluminium, lead), isotopes
-and radioactivity basics, acids and alkalis as their own
-entry.
+people handle (iron, copper, aluminium, lead).
 
 [Global Knowledge](../README.md)

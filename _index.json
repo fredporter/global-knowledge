@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 376,
+  "total_entries": 378,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,22 @@
         "index"
       ],
       "personal": false,
-      "bytes": 1391,
-      "sha256": "43edf4e506570d8e5086df190c76f49022c0c6b5a4d30a30caf5c0ee325b10ae"
+      "bytes": 1637,
+      "sha256": "37b82f15a9a9a2a1d5bfb16cd703e3fc760a388072d38ca385813216a100183a"
+    },
+    {
+      "path": "elements/acids-and-alkalis-basics.md",
+      "uid": "",
+      "title": "Acids and alkalis basics",
+      "tags": [
+        "knowledge",
+        "elements",
+        "chemistry",
+        "safety"
+      ],
+      "personal": false,
+      "bytes": 4774,
+      "sha256": "12c07fc1eb33067167fff4821cdbe52fea6518392c49c1a7855d84d1ba745102"
     },
     {
       "path": "elements/element-groups-and-everyday-chemistry.md",
@@ -359,6 +373,21 @@
       "personal": false,
       "bytes": 4258,
       "sha256": "7a6c3a9b0fe1fca47bbec1f914532138c718b349b9769a08e92828a98138fdb1"
+    },
+    {
+      "path": "elements/isotopes-and-radioactivity-basics.md",
+      "uid": "",
+      "title": "Isotopes and radioactivity basics",
+      "tags": [
+        "knowledge",
+        "elements",
+        "chemistry",
+        "physics",
+        "safety"
+      ],
+      "personal": false,
+      "bytes": 5064,
+      "sha256": "3ea9771117952f551fbc2475f3ce6aea3ce7507c44e138cff4fb6e2c9ee3ed19"
     },
     {
       "path": "elements/periodic-table-basics.md",
