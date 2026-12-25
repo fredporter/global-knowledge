@@ -46,7 +46,7 @@ unwritten entry is plain text marked `(planned)`, never a dead link.
 | Location | Resolver | Example result |
 |---|---|---|
 | Internal (Obsidian, local vault) | Obsidian + uid alias | opens `Vault/<binder>/<uid>.md` |
-| Self-hosted (tailnet) | MarkSmith Tailscale resolver, MagicDNS + Serve, tailnet-only HTTPS | `https://dell-mint.<tailnet>.ts.net:8443/...` or `freds-imac` equivalent |
+| Self-hosted (tailnet) | MarkSmith Tailscale resolver, MagicDNS + Serve, tailnet-only HTTPS | `https://dell-mint.<tailnet>.ts.net:8443/...` or `freddy-imac` equivalent |
 | Cloud (published) | PublishSmith / GitHub Pages | public URL for `personal: false` docs only |
 
 Same document, three doors. Promotion is changing the resolver, not
@@ -55,7 +55,7 @@ Fail closed: a `personal: true` or access-restricted document never
 resolves through the cloud door, and the tailnet door requires
 tailnet identity (ACLs mirror binder access classes).
 
-Device hints: `fred/dell-mint/...` or `fred/freds-imac/...` pin a
+Device hints: `fred/dell-mint/...` or `fred/freddy-imac/...` pin a
 host when the work is host-specific (build, USB, Apple adapters).
 Unpinned links resolve to the nearest healthy host.
 
@@ -73,7 +73,7 @@ shelf/<shelf>          distro/<distro>      host/<host>
 
 - `distro/` names tomorrow's core distros: pods, feeds, beacons,
   nugget, binder, knowledge-bank, tomb, crypt.
-- `host/` only when content is host-specific: dell-mint, freds-imac.
+- `host/` only when content is host-specific: dell-mint, freddy-imac.
 - No free-form tags in published docs; propose new namespaces in
   research/ first. Tags are metadata, never identity: renaming a tag
   must not break a link.
