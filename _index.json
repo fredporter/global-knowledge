@@ -1055,8 +1055,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 1315,
-      "sha256": "62786aea4b2bc904e453556b04259ad7df43c76440becdbeb3010cd82fcfb7a9"
+      "bytes": 1289,
+      "sha256": "04d82a6458df5d9080385d6d10e343047f40f38c64e53b82556af9561d436d09"
     },
     {
       "path": "general/arts-and-culture.md",
@@ -1068,8 +1068,8 @@
         "arts-and-culture"
       ],
       "personal": false,
-      "bytes": 567,
-      "sha256": "bbd2d707806de4c985dc9e83667f02f29cd4bcb5ccc0b7ff85e3d3cccee9f603"
+      "bytes": 6144,
+      "sha256": "bed5ad3212480b743a5d80ba25f79a1357e4944de3ba855b4cf6d2fedaa5187f"
     },
     {
       "path": "general/earth-and-space.md",
@@ -1133,8 +1133,8 @@
         "language-and-literature"
       ],
       "personal": false,
-      "bytes": 550,
-      "sha256": "81465481d99a02878b5343ceeae706f50f34e3847e32296403c849e993a6de77"
+      "bytes": 6730,
+      "sha256": "d6882c9b4b341bf8b39572ecde68d54b40512f9b8c1ffdb971db09eab704affe"
     },
     {
       "path": "general/mathematics.md",
@@ -2879,8 +2879,8 @@
         "planning"
       ],
       "personal": false,
-      "bytes": 4978,
-      "sha256": "e917ff926c09498f515532a1429261eb557d479a503ae9ee1d81d6b6132dd527"
+      "bytes": 4976,
+      "sha256": "c35cae9f214c65affa74bc5249024cff590f0e92ca1ae1b58e4ee7b5a197af04"
     },
     {
       "path": "research/navigation.md",
