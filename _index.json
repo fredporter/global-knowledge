@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 374,
+  "total_entries": 376,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -1172,8 +1172,38 @@
         "index"
       ],
       "personal": false,
-      "bytes": 877,
-      "sha256": "1e60e4b233b68d8c1f897034ee0791042660d00c6a46c8445d030b0a5672a873"
+      "bytes": 1043,
+      "sha256": "22343edf4926c13817b18b319beaea6a478597b65c6e4b57a33636971b3fce85"
+    },
+    {
+      "path": "learn/deliberate-practice-and-feedback-basics.md",
+      "uid": "",
+      "title": "Deliberate practice and feedback basics",
+      "tags": [
+        "knowledge",
+        "learn",
+        "practice",
+        "feedback",
+        "skills"
+      ],
+      "personal": false,
+      "bytes": 4410,
+      "sha256": "56a1e510418674300e92d0023e00822ff92e7d4b451c8cd8e7d03be856888c64"
+    },
+    {
+      "path": "learn/note-taking-and-summarising-basics.md",
+      "uid": "",
+      "title": "Note-taking and summarising basics",
+      "tags": [
+        "knowledge",
+        "learn",
+        "notes",
+        "summarising",
+        "writing"
+      ],
+      "personal": false,
+      "bytes": 4203,
+      "sha256": "4c4b570676e500aea381f87ef2eff765b545ee7b2d035cd692cfdd8ae336c099"
     },
     {
       "path": "learn/revival/01-choose-what-to-revive.md",

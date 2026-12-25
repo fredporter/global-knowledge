@@ -19,6 +19,8 @@ Learn — revival and learning pathways that turn library entries into practice.
 
 - [Spaced repetition and recall basics](spaced-repetition-and-recall-basics.md)
 - [Teaching and explaining basics](teaching-and-explaining-basics.md)
+- [Note-taking and summarising basics](note-taking-and-summarising-basics.md)
+- [Deliberate practice and feedback basics](deliberate-practice-and-feedback-basics.md)
 
 ## Related
 
