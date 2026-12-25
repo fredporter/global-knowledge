@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 366,
+  "total_entries": 374,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,36 @@
         "index"
       ],
       "personal": false,
-      "bytes": 395,
-      "sha256": "d6472098734f4f68ce26eb8b2da349238e4fbd06cd346efd0be3dddec5e3bf2f"
+      "bytes": 1391,
+      "sha256": "43edf4e506570d8e5086df190c76f49022c0c6b5a4d30a30caf5c0ee325b10ae"
+    },
+    {
+      "path": "elements/element-groups-and-everyday-chemistry.md",
+      "uid": "",
+      "title": "Element groups and everyday chemistry",
+      "tags": [
+        "knowledge",
+        "elements",
+        "chemistry",
+        "safety"
+      ],
+      "personal": false,
+      "bytes": 4258,
+      "sha256": "7a6c3a9b0fe1fca47bbec1f914532138c718b349b9769a08e92828a98138fdb1"
+    },
+    {
+      "path": "elements/periodic-table-basics.md",
+      "uid": "",
+      "title": "Periodic table basics",
+      "tags": [
+        "knowledge",
+        "elements",
+        "chemistry",
+        "periodic-table"
+      ],
+      "personal": false,
+      "bytes": 3935,
+      "sha256": "e36cc37eae261548763cac8a37d490011595bb31d3714bef063dfadf678db46d"
     },
     {
       "path": "environment/README.md",
@@ -2748,6 +2776,84 @@
       "personal": false,
       "bytes": 2777,
       "sha256": "44995c4475e96dcb304633b1f1d55495ca73aa0a893340ac8a7e1990632f9cc9"
+    },
+    {
+      "path": "research/harvest-june-public/GEOGRAPHY-KNOWLEDGE-SPEC.md",
+      "uid": "udos-guide-geography-20260107080000-UTC-L300AB10",
+      "title": "Geography-Knowledge Linking System",
+      "tags": [
+        "guide",
+        "knowledge",
+        "geography",
+        "spec"
+      ],
+      "personal": false,
+      "bytes": 11946,
+      "sha256": "699b35888d6f5ccb6a8800cf85376ed47cc1dde10bd24e98046eb5673ff33bb1"
+    },
+    {
+      "path": "research/harvest-june-public/KNOWLEDGE-SYSTEM.md",
+      "uid": "udos-guide-knowledge-20260129100000-UTC-L300AB11",
+      "title": "Knowledge Base System",
+      "tags": [
+        "guide",
+        "knowledge",
+        "system"
+      ],
+      "personal": false,
+      "bytes": 4067,
+      "sha256": "fe0e73a5b9850d05f8e5a9a87ed8345b4437cc600dad9df44c107896c424fe70"
+    },
+    {
+      "path": "research/harvest-june-public/README.md",
+      "uid": "",
+      "title": "June Public harvest — 2026-12-25",
+      "tags": [
+        "knowledge",
+        "harvest"
+      ],
+      "personal": false,
+      "bytes": 639,
+      "sha256": "8e1f7a5ae29139078d17672386a154349f85264e5cc8f5cdf0c2147ab08b4aa7"
+    },
+    {
+      "path": "research/harvest-june-public/bank-README.md",
+      "uid": "udos-wiki-knowledge-20260130120000-UTC-L300AB00",
+      "title": "uDOS Knowledge Bank",
+      "tags": [
+        "wiki",
+        "knowledge",
+        "reference"
+      ],
+      "personal": false,
+      "bytes": 17531,
+      "sha256": "3d2a829374deeed15e0a455756c8c0b51e4ec935daa4f0e192d473711f7061a8"
+    },
+    {
+      "path": "research/harvest-june-public/community-README.md",
+      "uid": "udos-guide-community-20260130040000-UTC-L300AB25",
+      "title": "Community Knowledge",
+      "tags": [
+        "guide",
+        "knowledge",
+        "community"
+      ],
+      "personal": false,
+      "bytes": 5277,
+      "sha256": "d0f1eff6037a2c62e939ece67206e33cd7f037dcbad89a7a84d83cdcd4f83e97"
+    },
+    {
+      "path": "research/harvest-june-public/contributor-submission-manifest.md",
+      "uid": "",
+      "title": "June Public contributor corpus — submission manifest",
+      "tags": [
+        "knowledge",
+        "harvest",
+        "submissions"
+      ],
+      "personal": false,
+      "bytes": 31621,
+      "sha256": "bedf076f10a9cf78343dfb7e1997f2ab6d53535cf9f5671e8408a135a4da63bd"
     },
     {
       "path": "research/length-conversions.md",

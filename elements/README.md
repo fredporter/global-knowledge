@@ -5,8 +5,36 @@ personal: false
 ---
 # Elements
 
-Chemical elements reference. Machine-readable catalogue: `catalog.json` in this folder.
+Chemical elements reference: the periodic table, what its
+groups do, and the everyday chemistry that follows.
 
-Expansion queue: periodic table article, element groups, everyday chemistry, safety notes cross-linked to [General Knowledge](../general/README.md) and [Medical](../medical/README.md).
+## Contents
+
+- [Periodic table basics](periodic-table-basics.md) —
+  reading a cell, periods, groups, blocks, metals and
+  non-metals, trends, and where the table ends at 118.
+- [Element groups and everyday chemistry](element-groups-and-everyday-chemistry.md)
+  — alkali metals to noble gases as met in the kitchen,
+  shed and body, plus household mixing and storage rules.
+
+Cross-links: [General Knowledge](../general/README.md) for
+chemistry among the sciences, [Medical](../medical/README.md)
+for poisoning and first-aid entries.
+
+## Not this shelf: the interface element catalogue
+
+`catalog.json` in this folder is a different meaning of
+"elements": the uDos curated user-interface element
+library (version 1.0.0) — 3 cards, 4 BOB animations and
+2 dividers, lattice-aligned for the grid surfaces. It is
+kept here because that is where it has always lived;
+renaming or moving it is a maintainer decision, recorded
+here so the two meanings stop being mistaken for each
+other.
+
+Expansion queue: per-element entries for the elements
+people handle (iron, copper, aluminium, lead), isotopes
+and radioactivity basics, acids and alkalis as their own
+entry.
 
 [Global Knowledge](../README.md)
