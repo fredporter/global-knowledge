@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 364,
+  "total_entries": 365,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -330,8 +330,8 @@
         "licence"
       ],
       "personal": false,
-      "bytes": 5285,
-      "sha256": "a94e016e6ed454b9d1429b4696546a3dc3efe38b518b4036fdca80ac7a650aa8"
+      "bytes": 5598,
+      "sha256": "8251caa008ec9a05295e1833d0ad49c393eef8d5f10f1e4bdf49736a1a13ee18"
     },
     {
       "path": "elements/README.md",
@@ -2706,8 +2706,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 753,
-      "sha256": "786fade54d9c0c4113c2b3592adfa94c447dee16ddbc769b37503d659ed1b16f"
+      "bytes": 801,
+      "sha256": "0a332f8ef44118ae43256b7c9cf8f0ef5e6f2085d4e43371a4317b33cc91df90"
     },
     {
       "path": "research/core-scope.md",
@@ -2759,8 +2759,8 @@
         "planning"
       ],
       "personal": false,
-      "bytes": 3728,
-      "sha256": "17530c2a8eb07061e0a7e04cfeb93f152ea7746b8508a765bf13788b7db286fe"
+      "bytes": 3961,
+      "sha256": "44d7dbb87a56c7a950df2a58e6e4502532aae84a40c3895da4eda37402f5213d"
     },
     {
       "path": "research/navigation.md",
@@ -2774,6 +2774,20 @@
       "personal": false,
       "bytes": 2512,
       "sha256": "68c3e172c1279da10d3bfd41604bd33f57cb2a3f6b6b382d4fa5bb627a2facc5"
+    },
+    {
+      "path": "research/world-parameters.md",
+      "uid": "",
+      "title": "World parameters audit",
+      "tags": [
+        "knowledge",
+        "research",
+        "datasets",
+        "provenance"
+      ],
+      "personal": false,
+      "bytes": 3603,
+      "sha256": "f55c59562a8e36d2b103bdd7bdcdc886dc7aa0042f32f9635202eedb5b978d46"
     },
     {
       "path": "shelter/README.md",

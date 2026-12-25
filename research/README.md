@@ -16,6 +16,7 @@ Research — curation proposals, evidence files and enhancement planning. Resear
 - [Length conversion seed audit](length-conversions.md)
 - `navigation.evidence.json` (dataset)
 - [Navigation curation proposal](navigation.md)
+- [World parameters audit](world-parameters.md)
 
 ## Related
 

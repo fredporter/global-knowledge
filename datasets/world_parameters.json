@@ -3,6 +3,14 @@
   "title": "Universal World, Planetary, and Metric Parameters",
   "version": "1.0.0",
   "description": "Standard offline reference parameters for world coordinates, planetary dimensions, and measurement metrics.",
+  "source": {
+    "audited": "2026-12-25",
+    "audit": "research/world-parameters.md",
+    "earth_metrics": "WGS84 reference ellipsoid radii (equatorial 6378.137 km, polar 6356.752 km rounded); mean radius, circumference, surface area, mass, escape velocity and sidereal rotation are rounded standard reference values; standard gravity 9.80665 m/s2 is exact by convention (3rd CGPM, 1901).",
+    "celestial_parameters": "Astronomical unit exact by definition (IAU 2012: 149597870700 m); light travel time derived and rounded; planetary semi-major axes rounded to three decimals; Milky Way figures are order-of-magnitude estimates, not measurements.",
+    "measurement_standards": "Exact definitions: international inch/foot/yard/mile and pound (1959 agreement), nautical mile 1852 m, kelvin-Celsius offset 273.15, SI prefix factors.",
+    "time_and_reference": "Nominal values: 86400 s day (leap seconds not modelled), Julian year 365.25 d by definition (IAU)."
+  },
   "earth_metrics": {
     "equatorial_radius_km": 6378.137,
     "polar_radius_km": 6356.752,
