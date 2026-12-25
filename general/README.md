@@ -9,18 +9,19 @@ The encyclopedia shelf: general knowledge in the Encarta spirit — broad, reada
 
 ## Entries
 
-- [Science](science.md)
+- [Science](science.md) — method, branches, measurement, consensus
 - [History](history.md) — evidence, the long arc, reading timelines honestly
 - [Arts And Culture](arts-and-culture.md)
 - [Language And Literature](language-and-literature.md)
 - [Mathematics](mathematics.md) — number, algebra, geometry, chance, proof
 - [Earth And Space](earth-and-space.md) — layers, plates, climate, Moon, solar system, stars
 - [Human Body](human-body.md) — cells, systems, development, numbers worth knowing
-- [Inventions And Technology](inventions-and-technology.md)
+- [Inventions And Technology](inventions-and-technology.md) — the long arc, adoption, repair
 
-Mathematics, Earth And Space, History and Human Body are full
-articles; the other four entries are seed articles awaiting the
-same treatment.
+Mathematics, Earth And Space, History, Human Body, Science and
+Inventions And Technology are full articles; Arts And Culture
+and Language And Literature are seed articles awaiting the same
+treatment.
 
 ## Related
 

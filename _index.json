@@ -1055,8 +1055,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 1177,
-      "sha256": "05b88460e63c3ee8a193152ef306c1c67882ae7779a10dd98dd14b635922056a"
+      "bytes": 1315,
+      "sha256": "62786aea4b2bc904e453556b04259ad7df43c76440becdbeb3010cd82fcfb7a9"
     },
     {
       "path": "general/arts-and-culture.md",
@@ -1120,8 +1120,8 @@
         "inventions-and-technology"
       ],
       "personal": false,
-      "bytes": 541,
-      "sha256": "71a97e1312f11f33ae36571a88df301c23b4a56c4a9f41c0d4ac77711af63bff"
+      "bytes": 4988,
+      "sha256": "9a264bf2f3f216ca82137c9e2b8ed4b33b5ab4bd25d69df9f04fbd82b2d6708a"
     },
     {
       "path": "general/language-and-literature.md",
@@ -1159,8 +1159,8 @@
         "science"
       ],
       "personal": false,
-      "bytes": 993,
-      "sha256": "8dc572a003a44b3fb3893b27e94bc0b6eae991eba3f4f177dc170e47955adf05"
+      "bytes": 5438,
+      "sha256": "25b17782796423a6181d98caf3041514b2c592c12d2ee530ae4b5bcfd92dcd3c"
     },
     {
       "path": "learn/README.md",
@@ -2879,8 +2879,8 @@
         "planning"
       ],
       "personal": false,
-      "bytes": 4979,
-      "sha256": "0e971174db58931c933e15c3b0bdc459aa2d7155dbca75d9f20b32cb2d397d8d"
+      "bytes": 4978,
+      "sha256": "e917ff926c09498f515532a1429261eb557d479a503ae9ee1d81d6b6132dd527"
     },
     {
       "path": "research/navigation.md",
