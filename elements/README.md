@@ -31,6 +31,10 @@ groups do, and the everyday chemistry that follows.
   oxide skin, alloys, kitchen and recycling rules.
 - [Lead](lead.md) — dense, soft, poisonous metal,
   batteries and shielding, paint and dust hazards.
+- [Zinc](zinc.md) — sacrificial coating metal,
+  galvanising, brass, fume fever, essential nutrient.
+- [Tin](tin.md) — sealing coating metal, tinplate
+  cans, solder, bronze, tin pest and whiskers.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)

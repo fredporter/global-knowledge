@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 382,
+  "total_entries": 384,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 1948,
-      "sha256": "5acfa1966b822d9856441a934413b09bb68634053de3b61ba25496bf32e9962b"
+      "bytes": 2150,
+      "sha256": "7445db236d89899f3568c0b00267fa52413bc03254689d905a7882a54010336f"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -459,6 +459,34 @@
       "personal": false,
       "bytes": 3935,
       "sha256": "e36cc37eae261548763cac8a37d490011595bb31d3714bef063dfadf678db46d"
+    },
+    {
+      "path": "elements/tin.md",
+      "uid": "",
+      "title": "Tin",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "materials"
+      ],
+      "personal": false,
+      "bytes": 4388,
+      "sha256": "e32f4ad63a35195356e8bd85ba29d0070dd5b599893c1cad86c65c3eae45bf43"
+    },
+    {
+      "path": "elements/zinc.md",
+      "uid": "",
+      "title": "Zinc",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "materials"
+      ],
+      "personal": false,
+      "bytes": 4443,
+      "sha256": "8ec76d3811ca917fc1bca3b72d633ec6c29fffbf0498bbc59ed9d3ded8796847"
     },
     {
       "path": "environment/README.md",
