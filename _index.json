@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 378,
+  "total_entries": 380,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 1637,
-      "sha256": "37b82f15a9a9a2a1d5bfb16cd703e3fc760a388072d38ca385813216a100183a"
+      "bytes": 1825,
+      "sha256": "fc13936bb2632e6e4c65beb28a7c860e629548fe4ab3e6b7e2b0910a1c2dc4cb"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -361,6 +361,20 @@
       "sha256": "12c07fc1eb33067167fff4821cdbe52fea6518392c49c1a7855d84d1ba745102"
     },
     {
+      "path": "elements/copper.md",
+      "uid": "",
+      "title": "Copper",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "materials"
+      ],
+      "personal": false,
+      "bytes": 3919,
+      "sha256": "291093ea5918b5957292b244964402e4b5ff837220ec05b7be447601ef2a5fa3"
+    },
+    {
       "path": "elements/element-groups-and-everyday-chemistry.md",
       "uid": "",
       "title": "Element groups and everyday chemistry",
@@ -373,6 +387,20 @@
       "personal": false,
       "bytes": 4258,
       "sha256": "7a6c3a9b0fe1fca47bbec1f914532138c718b349b9769a08e92828a98138fdb1"
+    },
+    {
+      "path": "elements/iron.md",
+      "uid": "",
+      "title": "Iron",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "materials"
+      ],
+      "personal": false,
+      "bytes": 3700,
+      "sha256": "fd9d8a89a20bba0c720e4f44ea24d8f2dc6f2e4bbb0506829864b6b86a6037e8"
     },
     {
       "path": "elements/isotopes-and-radioactivity-basics.md",

@@ -23,6 +23,11 @@ groups do, and the everyday chemistry that follows.
   — neutron variants, alpha/beta/gamma, half-life,
   dating, tracers, and time-distance-shielding.
 
+- [Iron](iron.md) — cast iron, steel and stainless,
+  rust and its defences, iron in body and soil.
+- [Copper](copper.md) — wiring and plumbing metal,
+  patina, brass and bronze, copper and water.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.
@@ -39,6 +44,6 @@ here so the two meanings stop being mistaken for each
 other.
 
 Expansion queue: per-element entries for the elements
-people handle (iron, copper, aluminium, lead).
+people handle (aluminium, lead).
 
 [Global Knowledge](../README.md)
