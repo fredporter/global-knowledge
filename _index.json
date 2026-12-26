@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 380,
+  "total_entries": 382,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 1825,
-      "sha256": "fc13936bb2632e6e4c65beb28a7c860e629548fe4ab3e6b7e2b0910a1c2dc4cb"
+      "bytes": 1948,
+      "sha256": "5acfa1966b822d9856441a934413b09bb68634053de3b61ba25496bf32e9962b"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -359,6 +359,20 @@
       "personal": false,
       "bytes": 4774,
       "sha256": "12c07fc1eb33067167fff4821cdbe52fea6518392c49c1a7855d84d1ba745102"
+    },
+    {
+      "path": "elements/aluminium.md",
+      "uid": "",
+      "title": "Aluminium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "materials"
+      ],
+      "personal": false,
+      "bytes": 4432,
+      "sha256": "e65fed43cfdb8ea2ea7f75783d80153cfbef4eeb5eb42cadad2140db3b940ff0"
     },
     {
       "path": "elements/copper.md",
@@ -416,6 +430,21 @@
       "personal": false,
       "bytes": 5064,
       "sha256": "3ea9771117952f551fbc2475f3ce6aea3ce7507c44e138cff4fb6e2c9ee3ed19"
+    },
+    {
+      "path": "elements/lead.md",
+      "uid": "",
+      "title": "Lead",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "materials",
+        "safety"
+      ],
+      "personal": false,
+      "bytes": 4450,
+      "sha256": "e01992e3f1e4a72da7e6c99d60141feab57beb2278954d4077ae09a14f1ec6e3"
     },
     {
       "path": "elements/periodic-table-basics.md",

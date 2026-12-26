@@ -27,6 +27,10 @@ groups do, and the everyday chemistry that follows.
   rust and its defences, iron in body and soil.
 - [Copper](copper.md) — wiring and plumbing metal,
   patina, brass and bronze, copper and water.
+- [Aluminium](aluminium.md) — light structural metal,
+  oxide skin, alloys, kitchen and recycling rules.
+- [Lead](lead.md) — dense, soft, poisonous metal,
+  batteries and shielding, paint and dust hazards.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
@@ -43,7 +47,5 @@ renaming or moving it is a maintainer decision, recorded
 here so the two meanings stop being mistaken for each
 other.
 
-Expansion queue: per-element entries for the elements
-people handle (aluminium, lead).
 
 [Global Knowledge](../README.md)
