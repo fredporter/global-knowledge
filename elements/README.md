@@ -53,6 +53,10 @@ groups do, and the everyday chemistry that follows.
   life, fuel and invisible flame.
 - [Helium](helium.md) — noble gas, MRI coolant,
   balloons and permanent loss.
+- [Sodium](sodium.md) — reactive alkali metal,
+  half of salt, bicarb to caustic soda.
+- [Chlorine](chlorine.md) — halogen gas and
+  chloride ion, bleach and safe tap water.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)

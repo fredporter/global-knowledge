@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 393,
+  "total_entries": 395,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 2946,
-      "sha256": "a8e69a6c13a88b73b40af2783078d321bf91faf581e5c47e2625832f5808748e"
+      "bytes": 3124,
+      "sha256": "68a0fae4d5d075281d652966249bcc961ee47f11c377c63d90316db1905a7409"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -387,6 +387,20 @@
       "personal": false,
       "bytes": 4079,
       "sha256": "2e0bcf2b8806156fd7528914aafd8431a6883a94a0e8ecfdf24a833337430e61"
+    },
+    {
+      "path": "elements/chlorine.md",
+      "uid": "",
+      "title": "Chlorine",
+      "tags": [
+        "knowledge",
+        "elements",
+        "halogens",
+        "water"
+      ],
+      "personal": false,
+      "bytes": 2796,
+      "sha256": "fe897352226e73118f4ae514896bf1a544ca7606d96512edd1da5da23a27ab91"
     },
     {
       "path": "elements/copper.md",
@@ -571,6 +585,20 @@
       "personal": false,
       "bytes": 3948,
       "sha256": "3b59b91a48414f465eaa9f4bc7b84ace1c7d77cc19fd290a96f6d4af13e76439"
+    },
+    {
+      "path": "elements/sodium.md",
+      "uid": "",
+      "title": "Sodium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "alkali-metals",
+        "salt"
+      ],
+      "personal": false,
+      "bytes": 2690,
+      "sha256": "46418a11148dd2cad5e61844eccf3e0ebc3c2a2f46a2be6daf157c9e1dbc0200"
     },
     {
       "path": "elements/tin.md",
