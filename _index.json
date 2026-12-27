@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 388,
+  "total_entries": 391,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 2568,
-      "sha256": "982a2dc2b70f96c05b3879dac356111bdd302801ebf1db0a6dc1342118e1daaa"
+      "bytes": 2780,
+      "sha256": "5b8606cc901be01f79a209735e50f71c6c5aa7c25ba909ae94cfcb7b24f1bb77"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -473,6 +473,34 @@
       "personal": false,
       "bytes": 4450,
       "sha256": "e01992e3f1e4a72da7e6c99d60141feab57beb2278954d4077ae09a14f1ec6e3"
+    },
+    {
+      "path": "elements/nitrogen.md",
+      "uid": "",
+      "title": "Nitrogen",
+      "tags": [
+        "knowledge",
+        "elements",
+        "non-metals",
+        "air"
+      ],
+      "personal": false,
+      "bytes": 3311,
+      "sha256": "a4121f12ad49e3f2a64863f150e2534ee7292a9210912370bbffa5f83533b48b"
+    },
+    {
+      "path": "elements/oxygen.md",
+      "uid": "",
+      "title": "Oxygen",
+      "tags": [
+        "knowledge",
+        "elements",
+        "non-metals",
+        "air"
+      ],
+      "personal": false,
+      "bytes": 3183,
+      "sha256": "0638c995a81a198c715f9dc2a62c2fbb3c02f8bb95de38b5b21389004394d35d"
     },
     {
       "path": "elements/periodic-table-basics.md",
@@ -3041,6 +3069,20 @@
       "personal": false,
       "bytes": 5300,
       "sha256": "202a7f78469da3a1ca2ecd50302dd93e2b3fb3c6e488ad5c5614dbfc4153d58d"
+    },
+    {
+      "path": "research/harvest-june-public/contributor-rights-audit-2026-12-27.md",
+      "uid": "",
+      "title": "Contributor corpus rights audit — 2026-12-27",
+      "tags": [
+        "knowledge",
+        "harvest",
+        "submissions",
+        "rights"
+      ],
+      "personal": false,
+      "bytes": 7734,
+      "sha256": "7ae7b46675ea7b98dd605c84648994999f64e6094f245279459803cfbe3816bf"
     },
     {
       "path": "research/harvest-june-public/contributor-submission-manifest.md",

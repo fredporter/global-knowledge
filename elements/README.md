@@ -44,6 +44,11 @@ groups do, and the everyday chemistry that follows.
   monoxide, steel's hardening ingredient.
 - [Silicon](silicon.md) — sand, glass and chips,
   silica dust hazard, silicone spelling trap.
+- [Oxygen](oxygen.md) — reactive fifth of air,
+  burning, rusting, breathing, oxides and ozone.
+- [Nitrogen](nitrogen.md) — inert majority of air,
+  fertiliser, liquid nitrogen, silent-displacement
+  hazard.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
