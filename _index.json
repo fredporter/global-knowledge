@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 409,
+  "total_entries": 411,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 4447,
-      "sha256": "d2397eb1ac907084b58c34a3a847d5b290ea0f25c0f98c7e7e390fff609a81ef"
+      "bytes": 4624,
+      "sha256": "8ce60e946d37877ee729f67e41ebe8979ede8c1e11e9ac884b3ce8e005807568"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -388,6 +388,21 @@
       "personal": false,
       "bytes": 2224,
       "sha256": "f7aee64dc2a495a96d344c2995caab32f5fbe9c06a3dbbf3e39bcee3ced513f4"
+    },
+    {
+      "path": "elements/boron.md",
+      "uid": "",
+      "title": "Boron",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metalloids",
+        "glass",
+        "plants"
+      ],
+      "personal": false,
+      "bytes": 2726,
+      "sha256": "f6a1fbda8d966ce9deab9099bd492948021387b519d17f62780c1c0bdf02cb77"
     },
     {
       "path": "elements/calcium.md",
@@ -821,6 +836,21 @@
       "personal": false,
       "bytes": 3691,
       "sha256": "755501c7650c66f534ceb49bd948ac3aa5677814e9d1c985b315b9d229dd428c"
+    },
+    {
+      "path": "elements/vanadium.md",
+      "uid": "",
+      "title": "Vanadium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "steel",
+        "batteries"
+      ],
+      "personal": false,
+      "bytes": 2852,
+      "sha256": "5fde8cb6ffb0c5900d32fae933f81b77018b9f73244e61d58586c20f206f699d"
     },
     {
       "path": "elements/zinc.md",

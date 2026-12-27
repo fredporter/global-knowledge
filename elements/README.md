@@ -85,6 +85,10 @@ groups do, and the everyday chemistry that follows.
   battery cathode, purple glass and welders' fume.
 - [Titanium](titanium.md) — light, strong and
   corrosion-proof metal, white pigment, implants.
+- [Vanadium](vanadium.md) — steel strengthener,
+  acid catalyst, flow-battery rainbow.
+- [Boron](boron.md) — borax and borosilicate,
+  plant micronutrient, neutron catcher.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
