@@ -57,6 +57,10 @@ groups do, and the everyday chemistry that follows.
   half of salt, bicarb to caustic soda.
 - [Chlorine](chlorine.md) — halogen gas and
   chloride ion, bleach and safe tap water.
+- [Calcium](calcium.md) — bone, limestone and
+  cement, hard water and lime cycle.
+- [Potassium](potassium.md) — reactive alkali
+  metal, fertiliser K, cell ion and potash.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)

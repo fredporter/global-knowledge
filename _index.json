@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 395,
+  "total_entries": 397,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 3124,
-      "sha256": "68a0fae4d5d075281d652966249bcc961ee47f11c377c63d90316db1905a7409"
+      "bytes": 3301,
+      "sha256": "a5f242821006eadd55bb67c169ec455fc02937fa74f6873ed8a7545fbd23dcda"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -373,6 +373,21 @@
       "personal": false,
       "bytes": 4432,
       "sha256": "e65fed43cfdb8ea2ea7f75783d80153cfbef4eeb5eb42cadad2140db3b940ff0"
+    },
+    {
+      "path": "elements/calcium.md",
+      "uid": "",
+      "title": "Calcium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "alkaline-earth",
+        "bone",
+        "limestone"
+      ],
+      "personal": false,
+      "bytes": 2654,
+      "sha256": "0f7e9cadde14f288100b418523142c65465647f4b10a38add19ece984d8d5f50"
     },
     {
       "path": "elements/carbon.md",
@@ -557,6 +572,20 @@
       "personal": false,
       "bytes": 3935,
       "sha256": "e36cc37eae261548763cac8a37d490011595bb31d3714bef063dfadf678db46d"
+    },
+    {
+      "path": "elements/potassium.md",
+      "uid": "",
+      "title": "Potassium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "alkali-metals",
+        "fertiliser"
+      ],
+      "personal": false,
+      "bytes": 3156,
+      "sha256": "d47056c5e703cf7f9d2d33046a51465ee080bb627af40d704ee8ea7a9f9990f0"
     },
     {
       "path": "elements/silicon.md",
