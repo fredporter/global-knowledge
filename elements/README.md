@@ -69,6 +69,10 @@ groups do, and the everyday chemistry that follows.
   and vulcanised rubber, rotten-egg warnings.
 - [Fluorine](fluorine.md) — most reactive element,
   fluoride and enamel, non-stick bonds that last.
+- [Neon](neon.md) — noble gas, orange-red sign
+  glow, scarce trace of air.
+- [Argon](argon.md) — lazy one percent of air,
+  welding shield and silent asphyxiant.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)

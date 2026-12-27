@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 401,
+  "total_entries": 403,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 3696,
-      "sha256": "801b0eac38ec223844533d75984c4f1d74c520a1565838da613881a5f6a7251b"
+      "bytes": 3863,
+      "sha256": "74fd00acad2734ae9a2ce69e62489b9b8eb871fb43466d3250b8e8a6ad3b2823"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -373,6 +373,21 @@
       "personal": false,
       "bytes": 4432,
       "sha256": "e65fed43cfdb8ea2ea7f75783d80153cfbef4eeb5eb42cadad2140db3b940ff0"
+    },
+    {
+      "path": "elements/argon.md",
+      "uid": "",
+      "title": "Argon",
+      "tags": [
+        "knowledge",
+        "elements",
+        "noble-gas",
+        "welding",
+        "air"
+      ],
+      "personal": false,
+      "bytes": 2224,
+      "sha256": "f7aee64dc2a495a96d344c2995caab32f5fbe9c06a3dbbf3e39bcee3ced513f4"
     },
     {
       "path": "elements/calcium.md",
@@ -560,6 +575,20 @@
       "personal": false,
       "bytes": 2380,
       "sha256": "45a26bf3de40f6036e5b008b36215a23f865d4895b98610ff1203d13bcaa95ee"
+    },
+    {
+      "path": "elements/neon.md",
+      "uid": "",
+      "title": "Neon",
+      "tags": [
+        "knowledge",
+        "elements",
+        "noble-gas",
+        "lighting"
+      ],
+      "personal": false,
+      "bytes": 2270,
+      "sha256": "ce8bb2de9c529c67f0fbc3833881a09efde3cfa2062a884765e52429a8cb57ac"
     },
     {
       "path": "elements/nitrogen.md",
@@ -3107,8 +3136,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 924,
-      "sha256": "0107724c20538879ae19a0bbb27f54168bb4c18b7e624b80ae7f52d0e94fb1e2"
+      "bytes": 1048,
+      "sha256": "65c2922b6925fade8f7383d4f31a1ee8908cb8360ed7849570be9aeeae18e810"
     },
     {
       "path": "research/core-scope.md",
