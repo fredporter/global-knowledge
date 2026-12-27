@@ -61,6 +61,10 @@ groups do, and the everyday chemistry that follows.
   cement, hard water and lime cycle.
 - [Potassium](potassium.md) — reactive alkali
   metal, fertiliser K, cell ion and potash.
+- [Magnesium](magnesium.md) — chlorophyll centre,
+  lightest alloys, white flame and Epsom salts.
+- [Phosphorus](phosphorus.md) — light-bearer,
+  bone and ATP, fertiliser P and finite mines.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)

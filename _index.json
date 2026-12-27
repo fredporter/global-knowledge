@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 397,
+  "total_entries": 399,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 3301,
-      "sha256": "a5f242821006eadd55bb67c169ec455fc02937fa74f6873ed8a7545fbd23dcda"
+      "bytes": 3496,
+      "sha256": "a18d69727894221d617816faa2103258aaa45d13a6f01351ab5f68bfc089497e"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -532,6 +532,21 @@
       "sha256": "e01992e3f1e4a72da7e6c99d60141feab57beb2278954d4077ae09a14f1ec6e3"
     },
     {
+      "path": "elements/magnesium.md",
+      "uid": "",
+      "title": "Magnesium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "alkaline-earth",
+        "chlorophyll",
+        "alloy"
+      ],
+      "personal": false,
+      "bytes": 2380,
+      "sha256": "45a26bf3de40f6036e5b008b36215a23f865d4895b98610ff1203d13bcaa95ee"
+    },
+    {
       "path": "elements/nitrogen.md",
       "uid": "",
       "title": "Nitrogen",
@@ -572,6 +587,21 @@
       "personal": false,
       "bytes": 3935,
       "sha256": "e36cc37eae261548763cac8a37d490011595bb31d3714bef063dfadf678db46d"
+    },
+    {
+      "path": "elements/phosphorus.md",
+      "uid": "",
+      "title": "Phosphorus",
+      "tags": [
+        "knowledge",
+        "elements",
+        "non-metal",
+        "fertiliser",
+        "bone"
+      ],
+      "personal": false,
+      "bytes": 2337,
+      "sha256": "de4c23186bf7da54e66f497c00b107c99812ad56a68e26419b77277215bba752"
     },
     {
       "path": "elements/potassium.md",
