@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 391,
+  "total_entries": 393,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 2780,
-      "sha256": "5b8606cc901be01f79a209735e50f71c6c5aa7c25ba909ae94cfcb7b24f1bb77"
+      "bytes": 2946,
+      "sha256": "a8e69a6c13a88b73b40af2783078d321bf91faf581e5c47e2625832f5808748e"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -429,6 +429,34 @@
       "personal": false,
       "bytes": 3989,
       "sha256": "d0da1a34f226c9e2d3bab2d0502b2568deb29c09e72fe3bc7a0442767c8eb235"
+    },
+    {
+      "path": "elements/helium.md",
+      "uid": "",
+      "title": "Helium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "noble-gases",
+        "air"
+      ],
+      "personal": false,
+      "bytes": 2672,
+      "sha256": "4405249ba0710f380aee7e7080137171c1316d3e1f438c36f65f5f7e5581f9c9"
+    },
+    {
+      "path": "elements/hydrogen.md",
+      "uid": "",
+      "title": "Hydrogen",
+      "tags": [
+        "knowledge",
+        "elements",
+        "non-metals",
+        "fuel"
+      ],
+      "personal": false,
+      "bytes": 2688,
+      "sha256": "27aecbc26fb38f733e73e42a0ad850849db643e683df023d86efa1591c296ddc"
     },
     {
       "path": "elements/iron.md",

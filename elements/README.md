@@ -49,6 +49,10 @@ groups do, and the everyday chemistry that follows.
 - [Nitrogen](nitrogen.md) — inert majority of air,
   fertiliser, liquid nitrogen, silent-displacement
   hazard.
+- [Hydrogen](hydrogen.md) — element 1, water and
+  life, fuel and invisible flame.
+- [Helium](helium.md) — noble gas, MRI coolant,
+  balloons and permanent loss.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
