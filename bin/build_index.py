@@ -29,6 +29,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SKIP_TOP = {"bin", ".git", "_site"}
+# Generated agent-shell instruction files are not knowledge entries:
+# no front matter, no personal flag, never indexed or published as canon.
+SKIP_FILES = {"AGENTS.md", "CLAUDE.md", "GEMINI.md"}
 FRONT_MATTER = re.compile(r"^---\n(.*?)\n---\n", re.DOTALL)
 INLINE_LIST = re.compile(r"^\[(.*)\]$")
 SCHEMA_VERSION = 3
@@ -78,6 +81,8 @@ def build() -> dict[str, object]:
         # feed.md is generated from this index (its banner digests this file), so
         # listing it here would make the index its own input and never converge.
         # The publish gate's feed check covers its freshness instead.
+        if relative.as_posix() in SKIP_FILES:
+            continue
         if relative.as_posix() == "feed.md":
             continue
         raw = path.read_bytes()

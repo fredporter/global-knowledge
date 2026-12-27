@@ -20,6 +20,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SKIP_TOP = {"bin", ".git", "_site"}
+# Generated agent-shell instruction files are not knowledge entries:
+# no front matter, no personal flag, never indexed or published as canon.
+SKIP_FILES = {"AGENTS.md", "CLAUDE.md", "GEMINI.md"}
 FRONT_MATTER = re.compile(r"^---\n(.*?)\n---\n", re.DOTALL)
 INLINE_CODE = re.compile(r"`[^`\n]*`")
 PLACEHOLDER = re.compile(r"\{\{?(?:uid|tag|topic):[^\s`}]*\}?\}?")
@@ -88,6 +91,9 @@ def check() -> tuple[list[str], int]:
         documents += 1
         rel = relative.as_posix()
         text = path.read_text(encoding="utf-8", errors="replace")
+        if rel in SKIP_FILES:
+            failures += scan_content(rel, text, is_markdown=True)
+            continue
         match = FRONT_MATTER.match(text)
         if not match:
             failures.append(f"{rel}: no front matter (privacy flag cannot be declared)")

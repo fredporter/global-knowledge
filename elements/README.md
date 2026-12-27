@@ -39,6 +39,11 @@ groups do, and the everyday chemistry that follows.
   sterling, contacts, mirrors and coin.
 - [Gold](gold.md) — inert precious metal, carats,
   alloys, electronics and store of value.
+- [Carbon](carbon.md) — backbone non-metal,
+  graphite/diamond/charcoal, fuels and carbon
+  monoxide, steel's hardening ingredient.
+- [Silicon](silicon.md) — sand, glass and chips,
+  silica dust hazard, silicone spelling trap.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)

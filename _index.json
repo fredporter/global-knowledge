@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 386,
+  "total_entries": 388,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 2337,
-      "sha256": "8473075b719d17013100fe00c9e54e796ece77dc73b38517aaefbedcdb326919"
+      "bytes": 2568,
+      "sha256": "982a2dc2b70f96c05b3879dac356111bdd302801ebf1db0a6dc1342118e1daaa"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -373,6 +373,20 @@
       "personal": false,
       "bytes": 4432,
       "sha256": "e65fed43cfdb8ea2ea7f75783d80153cfbef4eeb5eb42cadad2140db3b940ff0"
+    },
+    {
+      "path": "elements/carbon.md",
+      "uid": "",
+      "title": "Carbon",
+      "tags": [
+        "knowledge",
+        "elements",
+        "non-metals",
+        "materials"
+      ],
+      "personal": false,
+      "bytes": 4079,
+      "sha256": "2e0bcf2b8806156fd7528914aafd8431a6883a94a0e8ecfdf24a833337430e61"
     },
     {
       "path": "elements/copper.md",
@@ -473,6 +487,20 @@
       "personal": false,
       "bytes": 3935,
       "sha256": "e36cc37eae261548763cac8a37d490011595bb31d3714bef063dfadf678db46d"
+    },
+    {
+      "path": "elements/silicon.md",
+      "uid": "",
+      "title": "Silicon",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metalloids",
+        "materials"
+      ],
+      "personal": false,
+      "bytes": 3787,
+      "sha256": "c32ee475ac198e958345e34de5fe3700e182e0e9c3ce2cd716721434d8c166c0"
     },
     {
       "path": "elements/silver.md",
