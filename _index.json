@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 405,
+  "total_entries": 407,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 4048,
-      "sha256": "128e4f7acb8ede11b1d748177a6de363aac65f546a98756ab7ed207750c56217"
+      "bytes": 4244,
+      "sha256": "d66c24665fcaaf29343765f0eac423fcfcd23dfd36402fd3fc10e64a494b66e3"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -431,6 +431,36 @@
       "personal": false,
       "bytes": 2796,
       "sha256": "fe897352226e73118f4ae514896bf1a544ca7606d96512edd1da5da23a27ab91"
+    },
+    {
+      "path": "elements/chromium.md",
+      "uid": "",
+      "title": "Chromium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "alloys",
+        "toxic"
+      ],
+      "personal": false,
+      "bytes": 4015,
+      "sha256": "4c4f6df572b5217f417e6cc0a8425a0a0dc20daf7256b12676c39bb3477cafa9"
+    },
+    {
+      "path": "elements/cobalt.md",
+      "uid": "",
+      "title": "Cobalt",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "alloys",
+        "batteries"
+      ],
+      "personal": false,
+      "bytes": 4258,
+      "sha256": "e7d66997f2a443b44d5181748d9b053c98cef70a8f1af67285a4a6167fb576f3"
     },
     {
       "path": "elements/copper.md",
@@ -617,8 +647,8 @@
         "batteries"
       ],
       "personal": false,
-      "bytes": 3841,
-      "sha256": "f2360b6228b99abd1e776d90715e12441ce9b6fc84cd44bd63b4ba493f6c3ecf"
+      "bytes": 3871,
+      "sha256": "2f7428d1a5b622ed65c796c1503d710d7fe4c263a4cf137c3bc76b08a1babb3e"
     },
     {
       "path": "elements/nitrogen.md",

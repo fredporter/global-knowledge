@@ -77,6 +77,10 @@ groups do, and the everyday chemistry that follows.
   thermometers and lamps retired, spill rules.
 - [Nickel](nickel.md) — stainless ingredient,
   plating, batteries and contact allergy.
+- [Chromium](chromium.md) — stainless oxide skin,
+  chrome plate, pigments and the Cr(VI) hazard.
+- [Cobalt](cobalt.md) — superalloys, carbide binder,
+  battery cathodes, cobalt blue and B12.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)

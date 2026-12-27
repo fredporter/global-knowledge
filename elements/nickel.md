@@ -92,7 +92,8 @@ magnetic, unlike plain steel.
 
 - [Iron](iron.md) — the metal nickel upgrades into
   stainless
-- Chromium (planned) — stainless's other ingredient
+- [Chromium](chromium.md) — stainless's other
+  ingredient, the oxide skin itself
 - [Copper](copper.md) — cupronickel partner and
   plating base
 - [Zinc](zinc.md) — the other common coating metal,
