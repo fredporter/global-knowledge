@@ -81,6 +81,10 @@ groups do, and the everyday chemistry that follows.
   chrome plate, pigments and the Cr(VI) hazard.
 - [Cobalt](cobalt.md) — superalloys, carbide binder,
   battery cathodes, cobalt blue and B12.
+- [Manganese](manganese.md) — the steel ingredient,
+  battery cathode, purple glass and welders' fume.
+- [Titanium](titanium.md) — light, strong and
+  corrosion-proof metal, white pigment, implants.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)

@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 407,
+  "total_entries": 409,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 4244,
-      "sha256": "d66c24665fcaaf29343765f0eac423fcfcd23dfd36402fd3fc10e64a494b66e3"
+      "bytes": 4447,
+      "sha256": "d2397eb1ac907084b58c34a3a847d5b290ea0f25c0f98c7e7e390fff609a81ef"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -607,6 +607,21 @@
       "sha256": "45a26bf3de40f6036e5b008b36215a23f865d4895b98610ff1203d13bcaa95ee"
     },
     {
+      "path": "elements/manganese.md",
+      "uid": "",
+      "title": "Manganese",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "steel",
+        "batteries"
+      ],
+      "personal": false,
+      "bytes": 3686,
+      "sha256": "ceec957ac60010bed5916a6f1c953a1d42078c25cea6a4e8d2787a0b3fca5afe"
+    },
+    {
       "path": "elements/mercury.md",
       "uid": "",
       "title": "Mercury",
@@ -791,6 +806,21 @@
       "personal": false,
       "bytes": 4388,
       "sha256": "e32f4ad63a35195356e8bd85ba29d0070dd5b599893c1cad86c65c3eae45bf43"
+    },
+    {
+      "path": "elements/titanium.md",
+      "uid": "",
+      "title": "Titanium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "alloys",
+        "pigments"
+      ],
+      "personal": false,
+      "bytes": 3691,
+      "sha256": "755501c7650c66f534ceb49bd948ac3aa5677814e9d1c985b315b9d229dd428c"
     },
     {
       "path": "elements/zinc.md",
