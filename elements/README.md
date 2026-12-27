@@ -35,6 +35,10 @@ groups do, and the everyday chemistry that follows.
   galvanising, brass, fume fever, essential nutrient.
 - [Tin](tin.md) — sealing coating metal, tinplate
   cans, solder, bronze, tin pest and whiskers.
+- [Silver](silver.md) — bright conductor, tarnish,
+  sterling, contacts, mirrors and coin.
+- [Gold](gold.md) — inert precious metal, carats,
+  alloys, electronics and store of value.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)

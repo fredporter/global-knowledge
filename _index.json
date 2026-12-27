@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 384,
+  "total_entries": 386,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 2150,
-      "sha256": "7445db236d89899f3568c0b00267fa52413bc03254689d905a7882a54010336f"
+      "bytes": 2337,
+      "sha256": "8473075b719d17013100fe00c9e54e796ece77dc73b38517aaefbedcdb326919"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -403,6 +403,20 @@
       "sha256": "7a6c3a9b0fe1fca47bbec1f914532138c718b349b9769a08e92828a98138fdb1"
     },
     {
+      "path": "elements/gold.md",
+      "uid": "",
+      "title": "Gold",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "materials"
+      ],
+      "personal": false,
+      "bytes": 3989,
+      "sha256": "d0da1a34f226c9e2d3bab2d0502b2568deb29c09e72fe3bc7a0442767c8eb235"
+    },
+    {
       "path": "elements/iron.md",
       "uid": "",
       "title": "Iron",
@@ -459,6 +473,20 @@
       "personal": false,
       "bytes": 3935,
       "sha256": "e36cc37eae261548763cac8a37d490011595bb31d3714bef063dfadf678db46d"
+    },
+    {
+      "path": "elements/silver.md",
+      "uid": "",
+      "title": "Silver",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "materials"
+      ],
+      "personal": false,
+      "bytes": 3948,
+      "sha256": "3b59b91a48414f465eaa9f4bc7b84ace1c7d77cc19fd290a96f6d4af13e76439"
     },
     {
       "path": "elements/tin.md",
