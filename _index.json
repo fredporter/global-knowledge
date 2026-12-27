@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 399,
+  "total_entries": 401,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 3496,
-      "sha256": "a18d69727894221d617816faa2103258aaa45d13a6f01351ab5f68bfc089497e"
+      "bytes": 3696,
+      "sha256": "801b0eac38ec223844533d75984c4f1d74c520a1565838da613881a5f6a7251b"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -444,6 +444,21 @@
       "personal": false,
       "bytes": 4258,
       "sha256": "7a6c3a9b0fe1fca47bbec1f914532138c718b349b9769a08e92828a98138fdb1"
+    },
+    {
+      "path": "elements/fluorine.md",
+      "uid": "",
+      "title": "Fluorine",
+      "tags": [
+        "knowledge",
+        "elements",
+        "halogen",
+        "reactive",
+        "fluoride"
+      ],
+      "personal": false,
+      "bytes": 2545,
+      "sha256": "1497f51f9cad9876d8217c4663e089540155883568725ebc8926b8eb719b43dd"
     },
     {
       "path": "elements/gold.md",
@@ -658,6 +673,21 @@
       "personal": false,
       "bytes": 2690,
       "sha256": "46418a11148dd2cad5e61844eccf3e0ebc3c2a2f46a2be6daf157c9e1dbc0200"
+    },
+    {
+      "path": "elements/sulfur.md",
+      "uid": "",
+      "title": "Sulfur",
+      "tags": [
+        "knowledge",
+        "elements",
+        "non-metal",
+        "acid",
+        "fertiliser"
+      ],
+      "personal": false,
+      "bytes": 2488,
+      "sha256": "5d3c2a5974bca724a470fe295fe1cf8ea70705dc32e3a524494b0f2cd02fb01d"
     },
     {
       "path": "elements/tin.md",

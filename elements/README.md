@@ -65,6 +65,10 @@ groups do, and the everyday chemistry that follows.
   lightest alloys, white flame and Epsom salts.
 - [Phosphorus](phosphorus.md) — light-bearer,
   bone and ATP, fertiliser P and finite mines.
+- [Sulfur](sulfur.md) — brimstone, sulfuric acid
+  and vulcanised rubber, rotten-egg warnings.
+- [Fluorine](fluorine.md) — most reactive element,
+  fluoride and enamel, non-stick bonds that last.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
