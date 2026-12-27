@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 403,
+  "total_entries": 405,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 3863,
-      "sha256": "74fd00acad2734ae9a2ce69e62489b9b8eb871fb43466d3250b8e8a6ad3b2823"
+      "bytes": 4048,
+      "sha256": "128e4f7acb8ede11b1d748177a6de363aac65f546a98756ab7ed207750c56217"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -577,6 +577,21 @@
       "sha256": "45a26bf3de40f6036e5b008b36215a23f865d4895b98610ff1203d13bcaa95ee"
     },
     {
+      "path": "elements/mercury.md",
+      "uid": "",
+      "title": "Mercury",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "toxic",
+        "liquid"
+      ],
+      "personal": false,
+      "bytes": 3898,
+      "sha256": "5e6ee27f823b30eba59daf0f0339ef9dff0e36dbbc7988448d0a8aeabb7ea4f7"
+    },
+    {
       "path": "elements/neon.md",
       "uid": "",
       "title": "Neon",
@@ -589,6 +604,21 @@
       "personal": false,
       "bytes": 2270,
       "sha256": "ce8bb2de9c529c67f0fbc3833881a09efde3cfa2062a884765e52429a8cb57ac"
+    },
+    {
+      "path": "elements/nickel.md",
+      "uid": "",
+      "title": "Nickel",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "alloys",
+        "batteries"
+      ],
+      "personal": false,
+      "bytes": 3841,
+      "sha256": "f2360b6228b99abd1e776d90715e12441ce9b6fc84cd44bd63b4ba493f6c3ecf"
     },
     {
       "path": "elements/nitrogen.md",

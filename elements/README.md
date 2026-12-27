@@ -73,6 +73,10 @@ groups do, and the everyday chemistry that follows.
   glow, scarce trace of air.
 - [Argon](argon.md) — lazy one percent of air,
   welding shield and silent asphyxiant.
+- [Mercury](mercury.md) — liquid toxic metal,
+  thermometers and lamps retired, spill rules.
+- [Nickel](nickel.md) — stainless ingredient,
+  plating, batteries and contact allergy.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
