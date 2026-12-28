@@ -141,6 +141,13 @@ groups do, and the everyday chemistry that follows.
 - [Bismuth](bismuth.md) — rainbow hopper crystals,
   lead without the poison, pink stomach remedy.
 
+- [Arsenic](arsenic.md) — group-15 metalloid,
+  poison and pigment past, gallium arsenide
+  chips, groundwater hazard.
+- [Germanium](germanium.md) — predicted
+  eka-silicon, first transistors, infrared
+  lenses and fibre cores.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.

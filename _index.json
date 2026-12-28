@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 429,
+  "total_entries": 431,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 6359,
-      "sha256": "f778f927e370289cbc88b2505633487d5c7889dea0b089c9fa2745d9c92b1f3f"
+      "bytes": 6592,
+      "sha256": "8b385660a66ba29e37515bebfa8cc15b7336000b3de8c8aa9048e898d114ca5e"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -426,6 +426,20 @@
       "personal": false,
       "bytes": 2224,
       "sha256": "f7aee64dc2a495a96d344c2995caab32f5fbe9c06a3dbbf3e39bcee3ced513f4"
+    },
+    {
+      "path": "elements/arsenic.md",
+      "uid": "",
+      "title": "Arsenic",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metalloids",
+        "pnictogens"
+      ],
+      "personal": false,
+      "bytes": 1937,
+      "sha256": "50fc806408d5941124cd5153826fc71b324251b14f4449d42542aae40792e006"
     },
     {
       "path": "elements/barium.md",
@@ -614,6 +628,20 @@
       "personal": false,
       "bytes": 2545,
       "sha256": "1497f51f9cad9876d8217c4663e089540155883568725ebc8926b8eb719b43dd"
+    },
+    {
+      "path": "elements/germanium.md",
+      "uid": "",
+      "title": "Germanium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metalloids",
+        "semiconductors"
+      ],
+      "personal": false,
+      "bytes": 1799,
+      "sha256": "d77f7fc001c2f7fc7f9c441bc4944f0f7ce4edfb3a43dd637bf3fa443061fa7a"
     },
     {
       "path": "elements/gold.md",
