@@ -122,6 +122,13 @@ groups do, and the everyday chemistry that follows.
   calcium mimic in bone, Sr-90 fallout
   history.
 
+- [Caesium](caesium.md) — the atom that defines
+  the second, melts in a warm room, Cs-137
+  source hazard.
+- [Rubidium](rubidium.md) — ruby-line alkali,
+  compact clocks, cold atoms, Rb-Sr rock
+  dating.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.

@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 421,
+  "total_entries": 423,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 5707,
-      "sha256": "dd29a70df3fe82a27afdc414d82e488edb2bd549fdf4f8b64dc1c73042d2bf38"
+      "bytes": 5917,
+      "sha256": "4928aad97e95a5133e39212def6e71556791544c8d006431191c69d8be0aa0a7"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -432,6 +432,20 @@
       "personal": false,
       "bytes": 1954,
       "sha256": "ffdeca6c4f11954b4337b797aac30a9e1356108ca2dc590f8a11f1441af1741e"
+    },
+    {
+      "path": "elements/caesium.md",
+      "uid": "",
+      "title": "Caesium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "alkali-metals",
+        "metals"
+      ],
+      "personal": false,
+      "bytes": 2766,
+      "sha256": "3aea4422a1d099998e1bb8c97a12060523435a9e62899af4ba1ed84df55c7e16"
     },
     {
       "path": "elements/calcium.md",
@@ -837,6 +851,20 @@
       "personal": false,
       "bytes": 3156,
       "sha256": "d47056c5e703cf7f9d2d33046a51465ee080bb627af40d704ee8ea7a9f9990f0"
+    },
+    {
+      "path": "elements/rubidium.md",
+      "uid": "",
+      "title": "Rubidium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "alkali-metals",
+        "metals"
+      ],
+      "personal": false,
+      "bytes": 2645,
+      "sha256": "e4ccc4eeb04b2d66aa282dcbaf9bead262672aef0c7df80bdfddf1eeb9bdd9b3"
     },
     {
       "path": "elements/silicon.md",
