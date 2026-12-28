@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 435,
+  "total_entries": 437,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 7045,
-      "sha256": "26120c468f8a967782e3b28494d1aa2248ec87b2bf3a1619691d5bc1979e9d83"
+      "bytes": 7261,
+      "sha256": "46d91fa31f97c5636a7598d29d5b0e598039b007c4eb7e7fba8537019baf230f"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -684,6 +684,19 @@
       "personal": false,
       "bytes": 3989,
       "sha256": "d0da1a34f226c9e2d3bab2d0502b2568deb29c09e72fe3bc7a0442767c8eb235"
+    },
+    {
+      "path": "elements/hafnium.md",
+      "uid": "",
+      "title": "Hafnium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals"
+      ],
+      "personal": false,
+      "bytes": 2441,
+      "sha256": "f41275a317656bb1b769cd7613084b5f9ec5b6506ba2a1d31c72569355646f45"
     },
     {
       "path": "elements/helium.md",
@@ -1201,6 +1214,20 @@
       "personal": false,
       "bytes": 4443,
       "sha256": "8ec76d3811ca917fc1bca3b72d633ec6c29fffbf0498bbc59ed9d3ded8796847"
+    },
+    {
+      "path": "elements/zirconium.md",
+      "uid": "",
+      "title": "Zirconium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "ceramics"
+      ],
+      "personal": false,
+      "bytes": 2469,
+      "sha256": "8444361afd8d3ef7d30c98d8897daabbcb4ee8473dee70836210364dd3d8ad4e"
     },
     {
       "path": "environment/README.md",

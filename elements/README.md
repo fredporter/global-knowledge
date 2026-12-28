@@ -162,6 +162,13 @@ groups do, and the everyday chemistry that follows.
   vivid pigments, CdTe solar, slow
   kidney-and-bone poison.
 
+- [Zirconium](zirconium.md) — zircon gem and
+  zirconia ceramic, neutron-transparent
+  reactor cladding metal.
+- [Hafnium](hafnium.md) — zirconium twin,
+  neutron-hungry control rods, hafnia
+  transistor gates.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.
