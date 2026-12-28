@@ -115,6 +115,13 @@ groups do, and the everyday chemistry that follows.
   daylight arc and ion thrusters,
   anaesthetic at a price.
 
+- [Barium](barium.md) — dense white barite,
+  barium meal and green fireworks, soluble
+  salts poisonous.
+- [Strontium](strontium.md) — red fireworks,
+  calcium mimic in bone, Sr-90 fallout
+  history.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.

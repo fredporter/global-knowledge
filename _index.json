@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 419,
+  "total_entries": 421,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 5501,
-      "sha256": "44c504489397510935a71b56be8972e38ea7f31965fe53aa3a790ab9cc7f34f8"
+      "bytes": 5707,
+      "sha256": "dd29a70df3fe82a27afdc414d82e488edb2bd549fdf4f8b64dc1c73042d2bf38"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -388,6 +388,20 @@
       "personal": false,
       "bytes": 2224,
       "sha256": "f7aee64dc2a495a96d344c2995caab32f5fbe9c06a3dbbf3e39bcee3ced513f4"
+    },
+    {
+      "path": "elements/barium.md",
+      "uid": "",
+      "title": "Barium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "alkaline-earth",
+        "metals"
+      ],
+      "personal": false,
+      "bytes": 2429,
+      "sha256": "c47b0ccde80745f7998365ba00704aa0b964bbaac14a502db3a097335ae1a373"
     },
     {
       "path": "elements/boron.md",
@@ -865,6 +879,20 @@
       "personal": false,
       "bytes": 2690,
       "sha256": "46418a11148dd2cad5e61844eccf3e0ebc3c2a2f46a2be6daf157c9e1dbc0200"
+    },
+    {
+      "path": "elements/strontium.md",
+      "uid": "",
+      "title": "Strontium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "alkaline-earth",
+        "metals"
+      ],
+      "personal": false,
+      "bytes": 2606,
+      "sha256": "71495349e71c694932fffc28eff0cca255cbecc638efd0ee34eeac32cdf68141"
     },
     {
       "path": "elements/sulfur.md",
