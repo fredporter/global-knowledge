@@ -129,6 +129,13 @@ groups do, and the everyday chemistry that follows.
   compact clocks, cold atoms, Rb-Sr rock
   dating.
 
+- [Selenium](selenium.md) — moon-named group-16
+  metalloid, light sensor and solar film,
+  essential trace with a narrow margin.
+- [Tellurium](tellurium.md) — earth-named rare
+  metalloid, gold telluride ore, CdTe solar
+  and Peltier cooling.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.
