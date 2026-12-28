@@ -108,6 +108,12 @@ groups do, and the everyday chemistry that follows.
 - [Platinum](platinum.md) — catalyst metal,
   converters and fuel cells, dense white
   jewellery, cisplatin.
+- [Krypton](krypton.md) — hidden noble gas,
+  flash and runway light, glazing fill,
+  metre-defining line.
+- [Xenon](xenon.md) — heavy stranger gas,
+  daylight arc and ion thrusters,
+  anaesthetic at a price.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)

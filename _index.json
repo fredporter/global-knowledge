@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 417,
+  "total_entries": 419,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 5288,
-      "sha256": "19649b02b8c2c7bf28907ed95f144088e75ce3f5557e263ea95ab79f2c74be3b"
+      "bytes": 5501,
+      "sha256": "44c504489397510935a71b56be8972e38ea7f31965fe53aa3a790ab9cc7f34f8"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -620,6 +620,20 @@
       "personal": false,
       "bytes": 5064,
       "sha256": "3ea9771117952f551fbc2475f3ce6aea3ce7507c44e138cff4fb6e2c9ee3ed19"
+    },
+    {
+      "path": "elements/krypton.md",
+      "uid": "",
+      "title": "Krypton",
+      "tags": [
+        "knowledge",
+        "elements",
+        "noble-gases",
+        "gases"
+      ],
+      "personal": false,
+      "bytes": 2273,
+      "sha256": "59a3c622ea5e6c6dea768eeeda15f665f803cc7185c0ce483596f377cb08b044"
     },
     {
       "path": "elements/lead.md",
@@ -939,6 +953,20 @@
       "personal": false,
       "bytes": 2852,
       "sha256": "5fde8cb6ffb0c5900d32fae933f81b77018b9f73244e61d58586c20f206f699d"
+    },
+    {
+      "path": "elements/xenon.md",
+      "uid": "",
+      "title": "Xenon",
+      "tags": [
+        "knowledge",
+        "elements",
+        "noble-gases",
+        "gases"
+      ],
+      "personal": false,
+      "bytes": 2220,
+      "sha256": "453ef05b972452d6dedf71fb03eb42060e3faba9988a89a090ebba10bb2b1bae"
     },
     {
       "path": "elements/zinc.md",
