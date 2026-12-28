@@ -148,6 +148,13 @@ groups do, and the everyday chemistry that follows.
   eka-silicon, first transistors, infrared
   lenses and fibre cores.
 
+- [Gallium](gallium.md) — melts in a warm
+  hand, embrittles aluminium, gallium
+  nitride LEDs and power switches.
+- [Indium](indium.md) — soft crying metal,
+  transparent conductor in every
+  touchscreen, low-melting solders.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.

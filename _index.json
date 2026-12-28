@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 431,
+  "total_entries": 433,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 6592,
-      "sha256": "8b385660a66ba29e37515bebfa8cc15b7336000b3de8c8aa9048e898d114ca5e"
+      "bytes": 6824,
+      "sha256": "54e16e8bbf68df9ac5b5732f6159f4a4391d050961bafbb9f0a7058fcb6a2bcd"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -630,6 +630,20 @@
       "sha256": "1497f51f9cad9876d8217c4663e089540155883568725ebc8926b8eb719b43dd"
     },
     {
+      "path": "elements/gallium.md",
+      "uid": "",
+      "title": "Gallium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "semiconductors"
+      ],
+      "personal": false,
+      "bytes": 2324,
+      "sha256": "f3bdffbe2edfd43b9e25f7a2d56d67dcc002b26d8e844e89b3e1de8567fdb44a"
+    },
+    {
       "path": "elements/germanium.md",
       "uid": "",
       "title": "Germanium",
@@ -684,6 +698,20 @@
       "personal": false,
       "bytes": 2688,
       "sha256": "27aecbc26fb38f733e73e42a0ad850849db643e683df023d86efa1591c296ddc"
+    },
+    {
+      "path": "elements/indium.md",
+      "uid": "",
+      "title": "Indium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "semiconductors"
+      ],
+      "personal": false,
+      "bytes": 2253,
+      "sha256": "c8f9a256112c6deab6d2b702a8cc19af1691f1edbf87d8448a400993fa2810ee"
     },
     {
       "path": "elements/iodine.md",
