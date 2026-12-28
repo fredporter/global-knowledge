@@ -176,6 +176,13 @@ groups do, and the everyday chemistry that follows.
   metal acids cannot touch, coltan
   conflict-mineral audit trail.
 
+- [Molybdenum](molybdenum.md) — hot-
+  strength steel alloy, sulfur-stripping
+  catalyst, trace enzyme cofactor.
+- [Technetium](technetium.md) — first
+  artificial element, six-hour medical
+  tracer, long-lived fission product.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.

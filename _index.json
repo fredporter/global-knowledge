@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 439,
+  "total_entries": 441,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 7471,
-      "sha256": "cb51d0b649c2e931097b40cefb39551e8985d0b51e80b8cdf3d8640ee8118bac"
+      "bytes": 7704,
+      "sha256": "df294f3df4fe822881dc31cf91176e0063a4fe371375df8736286a3064f35f3b"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -874,6 +874,19 @@
       "sha256": "5e6ee27f823b30eba59daf0f0339ef9dff0e36dbbc7988448d0a8aeabb7ea4f7"
     },
     {
+      "path": "elements/molybdenum.md",
+      "uid": "",
+      "title": "Molybdenum",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals"
+      ],
+      "personal": false,
+      "bytes": 2205,
+      "sha256": "356494a32704ddf681b5670c70fc4f96f59dd48e91c40dccb5443252ef626ce8"
+    },
+    {
       "path": "elements/neon.md",
       "uid": "",
       "title": "Neon",
@@ -1111,6 +1124,19 @@
       "personal": false,
       "bytes": 2196,
       "sha256": "ab20b5cb6134cf161927d49c6c734222ae5df4d9d52d7e28cee8482852dac6b3"
+    },
+    {
+      "path": "elements/technetium.md",
+      "uid": "",
+      "title": "Technetium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals"
+      ],
+      "personal": false,
+      "bytes": 2460,
+      "sha256": "dfeb34e7aeaa597957231c090917e44177e70e5ac8213d92cb9354c08494ed8a"
     },
     {
       "path": "elements/tellurium.md",
