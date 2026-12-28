@@ -89,6 +89,12 @@ groups do, and the everyday chemistry that follows.
   acid catalyst, flow-battery rainbow.
 - [Boron](boron.md) — borax and borosilicate,
   plant micronutrient, neutron catcher.
+- [Lithium](lithium.md) — lightest metal,
+  battery ion, brine and spodumene, mood
+  medicine with a narrow margin.
+- [Iodine](iodine.md) — violet halogen,
+  thyroid trace, iodised salt, antiseptic
+  and contrast.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)

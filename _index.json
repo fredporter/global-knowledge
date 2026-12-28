@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 411,
+  "total_entries": 413,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 4624,
-      "sha256": "8ce60e946d37877ee729f67e41ebe8979ede8c1e11e9ac884b3ce8e005807568"
+      "bytes": 4842,
+      "sha256": "c6d6946e2a052fe46b233e91dd76fa833a79d8f34ad491d24ac4eea881c94f53"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -563,6 +563,21 @@
       "sha256": "27aecbc26fb38f733e73e42a0ad850849db643e683df023d86efa1591c296ddc"
     },
     {
+      "path": "elements/iodine.md",
+      "uid": "",
+      "title": "Iodine",
+      "tags": [
+        "knowledge",
+        "elements",
+        "halogens",
+        "health",
+        "antiseptic"
+      ],
+      "personal": false,
+      "bytes": 2528,
+      "sha256": "34df4ddf016b9cb2eabeed49b544b02c941acd9cdd716418d82e7f398cedd120"
+    },
+    {
       "path": "elements/iron.md",
       "uid": "",
       "title": "Iron",
@@ -605,6 +620,21 @@
       "personal": false,
       "bytes": 4450,
       "sha256": "e01992e3f1e4a72da7e6c99d60141feab57beb2278954d4077ae09a14f1ec6e3"
+    },
+    {
+      "path": "elements/lithium.md",
+      "uid": "",
+      "title": "Lithium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "batteries",
+        "medicine"
+      ],
+      "personal": false,
+      "bytes": 2576,
+      "sha256": "07a8b3db4679335af31d0cb249a1b1643e6408d7442faf6fd23da1fec5dcb9b5"
     },
     {
       "path": "elements/magnesium.md",
