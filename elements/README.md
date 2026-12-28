@@ -136,6 +136,11 @@ groups do, and the everyday chemistry that follows.
   metalloid, gold telluride ore, CdTe solar
   and Peltier cooling.
 
+- [Antimony](antimony.md) — brittle group-15
+  metalloid, hardens lead, flame retardant.
+- [Bismuth](bismuth.md) — rainbow hopper crystals,
+  lead without the poison, pink stomach remedy.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.

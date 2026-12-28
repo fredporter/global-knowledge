@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 427,
+  "total_entries": 429,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -282,8 +282,8 @@
         "documentation"
       ],
       "personal": false,
-      "bytes": 386,
-      "sha256": "588bba24facdf53e70bcaf551e10967ec4fd8fd10502a6c05bbcad54fa01f0b3"
+      "bytes": 384,
+      "sha256": "7219f8bc9f40ee0497d07b12f1bc850175444df45cb29c80054d32a22100eb83"
     },
     {
       "path": "docs/developer-notes/CANON-RECONCILIATION-2026-11-26.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 6166,
-      "sha256": "e5c2c64cdca5c374b5ee9109de97bde3009c1a206136eff9ac1d4b61a59c7f6b"
+      "bytes": 6359,
+      "sha256": "f778f927e370289cbc88b2505633487d5c7889dea0b089c9fa2745d9c92b1f3f"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -399,6 +399,20 @@
       "sha256": "e65fed43cfdb8ea2ea7f75783d80153cfbef4eeb5eb42cadad2140db3b940ff0"
     },
     {
+      "path": "elements/antimony.md",
+      "uid": "",
+      "title": "Antimony",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metalloids",
+        "pnictogens"
+      ],
+      "personal": false,
+      "bytes": 1952,
+      "sha256": "e485fad091f528264dcad010497a7637551a8a44293b4ed4a3c3b8b11c393cb9"
+    },
+    {
       "path": "elements/argon.md",
       "uid": "",
       "title": "Argon",
@@ -426,6 +440,20 @@
       "personal": false,
       "bytes": 2429,
       "sha256": "c47b0ccde80745f7998365ba00704aa0b964bbaac14a502db3a097335ae1a373"
+    },
+    {
+      "path": "elements/bismuth.md",
+      "uid": "",
+      "title": "Bismuth",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "pnictogens"
+      ],
+      "personal": false,
+      "bytes": 1788,
+      "sha256": "6b6d5a48f414ddac68fd81e2c9b6f90da395a3966820b626a491b50f0c9002fb"
     },
     {
       "path": "elements/boron.md",
