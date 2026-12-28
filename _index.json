@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 441,
+  "total_entries": 443,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 7704,
-      "sha256": "df294f3df4fe822881dc31cf91176e0063a4fe371375df8736286a3064f35f3b"
+      "bytes": 7916,
+      "sha256": "d8a6ce7e7ba1c84b1c6d1e400e9a97e1209c5b8d287e6a8fa7fe991c738614ba"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -1014,6 +1014,19 @@
       "sha256": "d47056c5e703cf7f9d2d33046a51465ee080bb627af40d704ee8ea7a9f9990f0"
     },
     {
+      "path": "elements/rhodium.md",
+      "uid": "",
+      "title": "Rhodium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals"
+      ],
+      "personal": false,
+      "bytes": 1764,
+      "sha256": "06fd8490db30fa099056ef5c7af3e4853f3ef4142f2ca19e0ce0a17c850c0a0e"
+    },
+    {
       "path": "elements/rubidium.md",
       "uid": "",
       "title": "Rubidium",
@@ -1026,6 +1039,19 @@
       "personal": false,
       "bytes": 2645,
       "sha256": "e4ccc4eeb04b2d66aa282dcbaf9bead262672aef0c7df80bdfddf1eeb9bdd9b3"
+    },
+    {
+      "path": "elements/ruthenium.md",
+      "uid": "",
+      "title": "Ruthenium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals"
+      ],
+      "personal": false,
+      "bytes": 1878,
+      "sha256": "2ff9e7b4814345f3328148f92ece2f6e6b1e942ddbf0808981b8a4f4a96717a2"
     },
     {
       "path": "elements/selenium.md",

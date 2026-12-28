@@ -183,6 +183,13 @@ groups do, and the everyday chemistry that follows.
   artificial element, six-hour medical
   tracer, long-lived fission product.
 
+- [Ruthenium](ruthenium.md) — brittle
+  platinum-group hardener, resistor
+  film and working catalyst.
+- [Rhodium](rhodium.md) — rarest
+  precious metal, the NOx-reducing
+  third of the catalytic converter.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.
