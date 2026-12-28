@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 413,
+  "total_entries": 415,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 4842,
-      "sha256": "c6d6946e2a052fe46b233e91dd76fa833a79d8f34ad491d24ac4eea881c94f53"
+      "bytes": 5067,
+      "sha256": "3d3a3f6dc41012fec2f9ed9d9db95abff5ccc9f6a250b155039a1450adcfb89f"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -403,6 +403,21 @@
       "personal": false,
       "bytes": 2726,
       "sha256": "f6a1fbda8d966ce9deab9099bd492948021387b519d17f62780c1c0bdf02cb77"
+    },
+    {
+      "path": "elements/bromine.md",
+      "uid": "",
+      "title": "Bromine",
+      "tags": [
+        "knowledge",
+        "elements",
+        "halogens",
+        "water",
+        "fire"
+      ],
+      "personal": false,
+      "bytes": 1954,
+      "sha256": "ffdeca6c4f11954b4337b797aac30a9e1356108ca2dc590f8a11f1441af1741e"
     },
     {
       "path": "elements/calcium.md",
@@ -866,6 +881,21 @@
       "personal": false,
       "bytes": 3691,
       "sha256": "755501c7650c66f534ceb49bd948ac3aa5677814e9d1c985b315b9d229dd428c"
+    },
+    {
+      "path": "elements/tungsten.md",
+      "uid": "",
+      "title": "Tungsten",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "tools",
+        "lighting"
+      ],
+      "personal": false,
+      "bytes": 2042,
+      "sha256": "a18b2fa929cbd8a983101b8474790c92eb67b6e75553b18f583ca8723d65c327"
     },
     {
       "path": "elements/vanadium.md",

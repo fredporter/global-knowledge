@@ -96,6 +96,13 @@ groups do, and the everyday chemistry that follows.
   thyroid trace, iodised salt, antiseptic
   and contrast.
 
+- [Bromine](bromine.md) — red liquid halogen,
+  spa sanitiser, flame retardants retired,
+  bromide sedative past.
+- [Tungsten](tungsten.md) — highest-melting
+  metal, bulb filament, carbide teeth,
+  heavy-stone density.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.
