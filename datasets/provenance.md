@@ -86,7 +86,7 @@ payload. The same describe-do-not-distribute rule covers it.
 ## Related
 
 - [Datasets](README.md)
-- [Edition plan](../EDITION_PLAN.md)
+- [Edition plan](../docs/developer-notes/EDITION_PLAN.md)
 - [Evidence graduation audit — 2026-12-25](../research/evidence-graduation.md)
 - [Link plan — 2026-12-24](../research/link-plan-2026-12-24.md)
 - [Global Knowledge](../README.md)

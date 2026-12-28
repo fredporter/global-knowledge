@@ -57,4 +57,4 @@ a new diff review, not a refresh.
 - [Research](README.md)
 - [Dataset provenance](../datasets/provenance.md)
 - [Link plan — 2026-12-24](link-plan-2026-12-24.md)
-- [Edition plan](../EDITION_PLAN.md)
+- [Edition plan](../docs/developer-notes/EDITION_PLAN.md)

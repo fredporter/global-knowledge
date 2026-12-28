@@ -26,4 +26,4 @@ seed articles left.
 - [Global Knowledge](../README.md)
 - [Places](../places/README.md)
 - [Reference](../reference/README.md)
-- [Edition plan](../EDITION_PLAN.md)
+- [Edition plan](../docs/developer-notes/EDITION_PLAN.md)

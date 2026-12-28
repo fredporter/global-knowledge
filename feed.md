@@ -18,11 +18,11 @@ authoring-rules:
 
 Documents listed: **268**
 
-- [Canon reconciliation decision — 2026-11-26](CANON-RECONCILIATION-2026-11-26.md) — knowledge, canon-reconciliation
-- [Canon curation — tranche 1, 2026-11-26](CURATION-2026-11-26.md) — knowledge, curation
-- [Canon curation — tranche 2, 2026-11-27](CURATION-2026-11-27.md) — knowledge, curation
-- [Offline knowledge editions](EDITION_PLAN.md) — knowledge, edition-plan
-- [Knowledge layering and contribution contract](KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md) — knowledge, knowledge-layering-and-contribution-spec
+- [Canon reconciliation decision — 2026-11-26](docs/developer-notes/CANON-RECONCILIATION-2026-11-26.md) — knowledge, canon-reconciliation
+- [Canon curation — tranche 1, 2026-11-26](docs/developer-notes/CURATION-2026-11-26.md) — knowledge, curation
+- [Canon curation — tranche 2, 2026-11-27](docs/developer-notes/CURATION-2026-11-27.md) — knowledge, curation
+- [Offline knowledge editions](docs/developer-notes/EDITION_PLAN.md) — knowledge, edition-plan
+- [Knowledge layering and contribution contract](docs/specs/KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md) — knowledge, knowledge-layering-and-contribution-spec
 - [Global Knowledge](README.md) — knowledge, readme
 - [Communication & Signaling](communication/README.md) — guide, knowledge, communication
 - [Community Coordination](communication/community_coordination.md) — guide, knowledge, communication

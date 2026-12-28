@@ -1,20 +1,8 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 425,
+  "total_entries": 427,
   "documents": [
-    {
-      "path": "CANON-RECONCILIATION-2026-11-26.md",
-      "uid": "",
-      "title": "Canon reconciliation decision — 2026-11-26",
-      "tags": [
-        "knowledge",
-        "canon-reconciliation"
-      ],
-      "personal": false,
-      "bytes": 2503,
-      "sha256": "ba42c5ae097148b6efff81796b2df906f3b641f48daaf340addd9593ceca57b6"
-    },
     {
       "path": "CHANGELOG.md",
       "uid": "",
@@ -28,54 +16,6 @@
       "sha256": "9ebcb277e2cc598b746ee18cef93c846ce382ea3afb683425c51cfe9fda7343a"
     },
     {
-      "path": "CURATION-2026-11-26.md",
-      "uid": "",
-      "title": "Canon curation — tranche 1, 2026-11-26",
-      "tags": [
-        "knowledge",
-        "curation"
-      ],
-      "personal": false,
-      "bytes": 3128,
-      "sha256": "55bdc07a52e0c8cd67ead8a44a98d3876a121548f8d5f2ae5e1d93de55b103c5"
-    },
-    {
-      "path": "CURATION-2026-11-27.md",
-      "uid": "",
-      "title": "Canon curation — tranche 2, 2026-11-27",
-      "tags": [
-        "knowledge",
-        "curation"
-      ],
-      "personal": false,
-      "bytes": 3373,
-      "sha256": "dceeade6b31b42721b94005035540642d10d4521684788f500831494ab735c1f"
-    },
-    {
-      "path": "EDITION_PLAN.md",
-      "uid": "",
-      "title": "Offline knowledge editions",
-      "tags": [
-        "knowledge",
-        "edition-plan"
-      ],
-      "personal": false,
-      "bytes": 2130,
-      "sha256": "cdacb8e793101a58781585d73d6619cfad2c877bd657d2fc31e9074e3489017d"
-    },
-    {
-      "path": "KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md",
-      "uid": "",
-      "title": "Knowledge layering and contribution contract",
-      "tags": [
-        "knowledge",
-        "knowledge-layering-and-contribution-spec"
-      ],
-      "personal": false,
-      "bytes": 3990,
-      "sha256": "8bc3dc34dfc2bbb9ed86bb673ab7e14fa9e8271eab35ac7f674a0bc75d8450c3"
-    },
-    {
       "path": "README.md",
       "uid": "",
       "title": "Global Knowledge",
@@ -84,8 +24,8 @@
         "readme"
       ],
       "personal": false,
-      "bytes": 2653,
-      "sha256": "1d15c548e78a6f353858e5ddc1449126a2b108b63f7448d31f1fc2168e98b4ea"
+      "bytes": 3547,
+      "sha256": "45b8e3ba6d0226f17b61e0c62b18d638ea5c2d2070c951a95c0fec1545d15dd0"
     },
     {
       "path": "communication/README.md",
@@ -304,8 +244,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 942,
-      "sha256": "f7b35d5e1d633431bce60bbd92aee42b2b80a6d3fbef9e5c3c6d4bfa7e66bad9"
+      "bytes": 974,
+      "sha256": "cd7fe930de3284412cc59b314146b4ff93333dafaf491c4f6f8a1a74429e8c9b"
     },
     {
       "path": "datasets/SOVEREIGN_HOST_REFERENCE.md",
@@ -330,8 +270,92 @@
         "licence"
       ],
       "personal": false,
-      "bytes": 7604,
-      "sha256": "66fc1d89b5773e9157c82fb6ab0720c8711d2685b365ebef2094e33d4e60961f"
+      "bytes": 7625,
+      "sha256": "e50fda6a6191d76fcd3dcc23cf3c47a51206ef33273bbd2aa4513f9280851f7c"
+    },
+    {
+      "path": "docs/README.md",
+      "uid": "",
+      "title": "Documentation layout",
+      "tags": [
+        "knowledge",
+        "documentation"
+      ],
+      "personal": false,
+      "bytes": 386,
+      "sha256": "588bba24facdf53e70bcaf551e10967ec4fd8fd10502a6c05bbcad54fa01f0b3"
+    },
+    {
+      "path": "docs/developer-notes/CANON-RECONCILIATION-2026-11-26.md",
+      "uid": "",
+      "title": "Canon reconciliation decision — 2026-11-26",
+      "tags": [
+        "knowledge",
+        "canon-reconciliation"
+      ],
+      "personal": false,
+      "bytes": 2503,
+      "sha256": "ba42c5ae097148b6efff81796b2df906f3b641f48daaf340addd9593ceca57b6"
+    },
+    {
+      "path": "docs/developer-notes/CURATION-2026-11-26.md",
+      "uid": "",
+      "title": "Canon curation — tranche 1, 2026-11-26",
+      "tags": [
+        "knowledge",
+        "curation"
+      ],
+      "personal": false,
+      "bytes": 3128,
+      "sha256": "55bdc07a52e0c8cd67ead8a44a98d3876a121548f8d5f2ae5e1d93de55b103c5"
+    },
+    {
+      "path": "docs/developer-notes/CURATION-2026-11-27.md",
+      "uid": "",
+      "title": "Canon curation — tranche 2, 2026-11-27",
+      "tags": [
+        "knowledge",
+        "curation"
+      ],
+      "personal": false,
+      "bytes": 3373,
+      "sha256": "dceeade6b31b42721b94005035540642d10d4521684788f500831494ab735c1f"
+    },
+    {
+      "path": "docs/developer-notes/EDITION_PLAN.md",
+      "uid": "",
+      "title": "Offline knowledge editions",
+      "tags": [
+        "knowledge",
+        "edition-plan"
+      ],
+      "personal": false,
+      "bytes": 2130,
+      "sha256": "cdacb8e793101a58781585d73d6619cfad2c877bd657d2fc31e9074e3489017d"
+    },
+    {
+      "path": "docs/developer-notes/README.md",
+      "uid": "",
+      "title": "Developer notes",
+      "tags": [
+        "knowledge",
+        "developer-notes"
+      ],
+      "personal": false,
+      "bytes": 500,
+      "sha256": "3b7d96bb8fbd19c0d674fc55d96e7a07de3c2172e2eff39c4774e97939dfa6c5"
+    },
+    {
+      "path": "docs/specs/KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md",
+      "uid": "",
+      "title": "Knowledge layering and contribution contract",
+      "tags": [
+        "knowledge",
+        "knowledge-layering-and-contribution-spec"
+      ],
+      "personal": false,
+      "bytes": 3990,
+      "sha256": "8bc3dc34dfc2bbb9ed86bb673ab7e14fa9e8271eab35ac7f674a0bc75d8450c3"
     },
     {
       "path": "elements/README.md",
@@ -1747,8 +1771,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 1289,
-      "sha256": "04d82a6458df5d9080385d6d10e343047f40f38c64e53b82556af9561d436d09"
+      "bytes": 1310,
+      "sha256": "a81ea79da9edd24dff641c6835cc6f483bd674b2d3e6d55796b0cd901cac79be"
     },
     {
       "path": "general/arts-and-culture.md",
@@ -1864,8 +1888,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 1043,
-      "sha256": "22343edf4926c13817b18b319beaea6a478597b65c6e4b57a33636971b3fce85"
+      "bytes": 1075,
+      "sha256": "21ad5843c673c85e76118c3f3791b4d8cef2bba99589b365651eb7b8d1d74d7d"
     },
     {
       "path": "learn/deliberate-practice-and-feedback-basics.md",
@@ -3456,8 +3480,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 1048,
-      "sha256": "65c2922b6925fade8f7383d4f31a1ee8908cb8360ed7849570be9aeeae18e810"
+      "bytes": 1080,
+      "sha256": "a065f8936f983208011d89d0127cd0cd347c53dcd37e2bfec8c17e6b3995d192"
     },
     {
       "path": "research/core-scope.md",
@@ -3482,8 +3506,8 @@
         "evidence"
       ],
       "personal": false,
-      "bytes": 3928,
-      "sha256": "a2fde4123308342d5027530f5ba9c743060d3f6a58973e16d42d9332da915ac0"
+      "bytes": 3981,
+      "sha256": "e121d2b194ff24cd6c596c6e79d84e21b79b1e0abc81b522c3390bdcc13ce77a"
     },
     {
       "path": "research/evidence-graduation.md",
@@ -3496,8 +3520,8 @@
         "provenance"
       ],
       "personal": false,
-      "bytes": 2777,
-      "sha256": "44995c4475e96dcb304633b1f1d55495ca73aa0a893340ac8a7e1990632f9cc9"
+      "bytes": 2798,
+      "sha256": "cc08b2079d97d250b44328c14e8f554e9ad70028731c58b15e42d8a7c719ba00"
     },
     {
       "path": "research/harvest-june-public/GEOGRAPHY-KNOWLEDGE-SPEC.md",
@@ -3929,8 +3953,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 787,
-      "sha256": "5c71864d5d8dcc1f538199e693abc90cafec2a5193294d9d7b122c88837f3206"
+      "bytes": 819,
+      "sha256": "d3e066a4727f7891c3944aa3c3754d6d639c4979883bd009134f8749412ed798"
     },
     {
       "path": "skills/bicycle-maintenance-basics.md",
@@ -4105,8 +4129,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 1076,
-      "sha256": "5e555e689196835394603943ef9d50c8ffb4adf90f51a5bc8eef3db6242a5f2f"
+      "bytes": 1108,
+      "sha256": "b19b344b819c5b37a7ac44747d7fb7afb972ab330b99e52bde72f790bea3638e"
     },
     {
       "path": "standards/UPLACE-GEOGRAPHY-STANDARD.md",

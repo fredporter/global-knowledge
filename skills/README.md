@@ -20,5 +20,5 @@ Skills — practical capability guides: campfire, sewing, tool and bicycle maint
 ## Related
 
 - [Global Knowledge](../README.md)
-- [Edition plan](../EDITION_PLAN.md)
-- [Layering and contribution contract](../KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md)
+- [Edition plan](../docs/developer-notes/EDITION_PLAN.md)
+- [Layering and contribution contract](../docs/specs/KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md)

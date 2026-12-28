@@ -39,12 +39,12 @@ accepted commit. Record open questions alongside the corresponding proposal.
 
 ## Existing decisions and evidence
 
-- [Offline edition plan](../EDITION_PLAN.md)
-- [Layering and contribution contract](../KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md)
+- [Offline edition plan](../docs/developer-notes/EDITION_PLAN.md)
+- [Layering and contribution contract](../docs/specs/KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md)
 - [Core edition candidate scope](core-scope.md)
 - [Navigation curation proposal](navigation.md)
 - [Exact length conversion research](length-conversions.md)
-- [Tranche 2 curation and deferred standards](../CURATION-2026-11-27.md)
+- [Tranche 2 curation and deferred standards](../docs/developer-notes/CURATION-2026-11-27.md)
 - [Prose standards](../standards/PROSE-STANDARDS.md)
 - [World parameters](../datasets/world_parameters.json)
 - [Distribution catalogue](../datasets/distribution_catalogue.json)
