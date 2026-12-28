@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 415,
+  "total_entries": 417,
   "documents": [
     {
       "path": "CANON-RECONCILIATION-2026-11-26.md",
@@ -343,8 +343,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 5067,
-      "sha256": "3d3a3f6dc41012fec2f9ed9d9db95abff5ccc9f6a250b155039a1450adcfb89f"
+      "bytes": 5288,
+      "sha256": "19649b02b8c2c7bf28907ed95f144088e75ce3f5557e263ea95ab79f2c74be3b"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -783,6 +783,20 @@
       "sha256": "de4c23186bf7da54e66f497c00b107c99812ad56a68e26419b77277215bba752"
     },
     {
+      "path": "elements/platinum.md",
+      "uid": "",
+      "title": "Platinum",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "catalysts"
+      ],
+      "personal": false,
+      "bytes": 1873,
+      "sha256": "b0b9c0627667decf9e0582a82074860da90447d7552e5dd69c218dfad1207cd2"
+    },
+    {
       "path": "elements/potassium.md",
       "uid": "",
       "title": "Potassium",
@@ -896,6 +910,20 @@
       "personal": false,
       "bytes": 2042,
       "sha256": "a18b2fa929cbd8a983101b8474790c92eb67b6e75553b18f583ca8723d65c327"
+    },
+    {
+      "path": "elements/uranium.md",
+      "uid": "",
+      "title": "Uranium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "energy",
+        "radioactivity"
+      ],
+      "personal": false,
+      "bytes": 2164,
+      "sha256": "5e31e21648480e559d75fcbd70c7d93b5c2baa1369433738237f5b562eb8875a"
     },
     {
       "path": "elements/vanadium.md",

@@ -102,6 +102,12 @@ groups do, and the everyday chemistry that follows.
 - [Tungsten](tungsten.md) — highest-melting
   metal, bulb filament, carbide teeth,
   heavy-stone density.
+- [Uranium](uranium.md) — element 92, fission
+  fuel and enrichment, waste and radon,
+  uranium glass past.
+- [Platinum](platinum.md) — catalyst metal,
+  converters and fuel cells, dense white
+  jewellery, cisplatin.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
