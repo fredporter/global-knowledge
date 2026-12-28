@@ -155,6 +155,13 @@ groups do, and the everyday chemistry that follows.
   transparent conductor in every
   touchscreen, low-melting solders.
 
+- [Thallium](thallium.md) — group-13
+  poison that mimics potassium, rat
+  poison past, infrared optics present.
+- [Cadmium](cadmium.md) — NiCd batteries,
+  vivid pigments, CdTe solar, slow
+  kidney-and-bone poison.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.

@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 433,
+  "total_entries": 435,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 6824,
-      "sha256": "54e16e8bbf68df9ac5b5732f6159f4a4391d050961bafbb9f0a7058fcb6a2bcd"
+      "bytes": 7045,
+      "sha256": "26120c468f8a967782e3b28494d1aa2248ec87b2bf3a1619691d5bc1979e9d83"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -498,6 +498,20 @@
       "personal": false,
       "bytes": 1954,
       "sha256": "ffdeca6c4f11954b4337b797aac30a9e1356108ca2dc590f8a11f1441af1741e"
+    },
+    {
+      "path": "elements/cadmium.md",
+      "uid": "",
+      "title": "Cadmium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "hazards"
+      ],
+      "personal": false,
+      "bytes": 2470,
+      "sha256": "421d6e7a1823019f40497c45450a29037d1c4a703e0a4b78e3557dfea91c986b"
     },
     {
       "path": "elements/caesium.md",
@@ -1072,6 +1086,20 @@
       "personal": false,
       "bytes": 2735,
       "sha256": "3f92b506af4e135ee24e3451c30f8426c420e67820e650cee55cb483aea76218"
+    },
+    {
+      "path": "elements/thallium.md",
+      "uid": "",
+      "title": "Thallium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "hazards"
+      ],
+      "personal": false,
+      "bytes": 2357,
+      "sha256": "62bdc90e9c5fe342f51ad7d7e315f65c1357215e2444063e1336be2cc792931e"
     },
     {
       "path": "elements/tin.md",
