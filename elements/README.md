@@ -169,6 +169,13 @@ groups do, and the everyday chemistry that follows.
   neutron-hungry control rods, hafnia
   transistor gates.
 
+- [Niobium](niobium.md) — steel
+  microalloy pinch, niobium-titanium
+  superconductor in every MRI.
+- [Tantalum](tantalum.md) — capacitor
+  metal acids cannot touch, coltan
+  conflict-mineral audit trail.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.

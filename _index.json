@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 437,
+  "total_entries": 439,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 7261,
-      "sha256": "46d91fa31f97c5636a7598d29d5b0e598039b007c4eb7e7fba8537019baf230f"
+      "bytes": 7471,
+      "sha256": "cb51d0b649c2e931097b40cefb39551e8985d0b51e80b8cdf3d8640ee8118bac"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -903,6 +903,19 @@
       "sha256": "2f7428d1a5b622ed65c796c1503d710d7fe4c263a4cf137c3bc76b08a1babb3e"
     },
     {
+      "path": "elements/niobium.md",
+      "uid": "",
+      "title": "Niobium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals"
+      ],
+      "personal": false,
+      "bytes": 2263,
+      "sha256": "bb7a2a7b7111f85bc854f11760fd584ec4d46503098808ca625559f6068c11a2"
+    },
+    {
       "path": "elements/nitrogen.md",
       "uid": "",
       "title": "Nitrogen",
@@ -1085,6 +1098,19 @@
       "personal": false,
       "bytes": 2488,
       "sha256": "5d3c2a5974bca724a470fe295fe1cf8ea70705dc32e3a524494b0f2cd02fb01d"
+    },
+    {
+      "path": "elements/tantalum.md",
+      "uid": "",
+      "title": "Tantalum",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals"
+      ],
+      "personal": false,
+      "bytes": 2196,
+      "sha256": "ab20b5cb6134cf161927d49c6c734222ae5df4d9d52d7e28cee8482852dac6b3"
     },
     {
       "path": "elements/tellurium.md",
