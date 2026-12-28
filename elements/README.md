@@ -190,6 +190,13 @@ groups do, and the everyday chemistry that follows.
   precious metal, the NOx-reducing
   third of the catalytic converter.
 
+- [Palladium](palladium.md) — hydrogen-
+  sponge converter metal, white gold
+  and capacitor alloy.
+- [Osmium](osmium.md) — densest natural
+  element, pen-nib alloy, tetroxide
+  stain handled sealed.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.
