@@ -69,4 +69,6 @@ last.
   from
 - [Berkelium](berkelium.md) — element
   97, the other target element
+- [Nobelium](nobelium.md) — element
+  102, the disputed discovery
 - [Elements](README.md) — the shelf index

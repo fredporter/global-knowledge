@@ -269,6 +269,12 @@ groups do, and the everyday chemistry that follows.
 - [Mendelevium](mendelevium.md) — element 101,
   Mendeleev namesake, first element
   made one atom at a time.
+- [Nobelium](nobelium.md) — element 102,
+  Nobel namesake, discovery claimed
+  three times, credited to Dubna.
+- [Lawrencium](lawrencium.md) — element 103,
+  Lawrence namesake, last actinide,
+  cyclotron inventor honoured.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)

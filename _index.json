@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 467,
+  "total_entries": 469,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 10619,
-      "sha256": "3264aa8cb81f7f296ff05abed915dd380e07705202e662a260da1ed9a5d06fc5"
+      "bytes": 10846,
+      "sha256": "efa7c98b34d7e561532014c7fc51f3b5f95f295f954b4dbe4159ff2a89c33b22"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -721,8 +721,8 @@
         "radioactive"
       ],
       "personal": false,
-      "bytes": 2357,
-      "sha256": "0628116a07454d21d9f12be834d42760abe342a8c3c4a2473ccdc06592d1f0a3"
+      "bytes": 2356,
+      "sha256": "971ba21850adbd17b9e0eda1bc2508ff1aeed4f5d7d7ea34546c92bc3e102de7"
     },
     {
       "path": "elements/element-groups-and-everyday-chemistry.md",
@@ -949,6 +949,20 @@
       "sha256": "59a3c622ea5e6c6dea768eeeda15f665f803cc7185c0ce483596f377cb08b044"
     },
     {
+      "path": "elements/lawrencium.md",
+      "uid": "",
+      "title": "Lawrencium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 1947,
+      "sha256": "1860595873081181f21de6e1fdc11d26821c64099a4fef68872a52cde30a2cc8"
+    },
+    {
       "path": "elements/lead.md",
       "uid": "",
       "title": "Lead",
@@ -1019,8 +1033,8 @@
         "radioactive"
       ],
       "personal": false,
-      "bytes": 1985,
-      "sha256": "b3ba46aa1c60706f990ec3d233bc517175455907b646eed240dc5defe2a2a188"
+      "bytes": 2053,
+      "sha256": "04823e3101f170e527ec89f621003e30d1e7ba793726820123b06baf9cf5786a"
     },
     {
       "path": "elements/mercury.md",
@@ -1119,6 +1133,20 @@
       "personal": false,
       "bytes": 3311,
       "sha256": "a4121f12ad49e3f2a64863f150e2534ee7292a9210912370bbffa5f83533b48b"
+    },
+    {
+      "path": "elements/nobelium.md",
+      "uid": "",
+      "title": "Nobelium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 1917,
+      "sha256": "8ede47ee93126c418ad0eeefed6fbfd6b137241ebc8dfdae569e2422c68ed851"
     },
     {
       "path": "elements/osmium.md",
