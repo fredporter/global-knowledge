@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 455,
+  "total_entries": 457,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 9240,
-      "sha256": "4f4e4afb3c89c1cf9b79cba5c0d094d4ee2d4472f88f66a1248d44626f021863"
+      "bytes": 9465,
+      "sha256": "f9bb68defa14db008e57ce68a6a27f36a5db5fa4b83f6fc68988993df0b08468"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -383,6 +383,19 @@
       "personal": false,
       "bytes": 4774,
       "sha256": "12c07fc1eb33067167fff4821cdbe52fea6518392c49c1a7855d84d1ba745102"
+    },
+    {
+      "path": "elements/actinium.md",
+      "uid": "",
+      "title": "Actinium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 2725,
+      "sha256": "38270947f8e7b6273f7f47dcb27a45c625bade44223e25cefe3fd28b5a925cfd"
     },
     {
       "path": "elements/aluminium.md",
@@ -452,8 +465,8 @@
         "radioactive"
       ],
       "personal": false,
-      "bytes": 2573,
-      "sha256": "f89f33c2777ebd974f76c45e9110c7dca2ab45a9555d1407dd891c455212ead7"
+      "bytes": 2587,
+      "sha256": "bb96d8ecdcf2deb8bec5514b4a3d42563350b576fc1b5a95a6b9ba31c57f1151"
     },
     {
       "path": "elements/barium.md",
@@ -680,8 +693,8 @@
         "metals"
       ],
       "personal": false,
-      "bytes": 1925,
-      "sha256": "81ec6d951a553edbb06de316d50689d4a889ba578b62ec3455abbcc485d58a71"
+      "bytes": 1940,
+      "sha256": "e4542a5648d1c213b3e847b0d9809e5a515032bf63d3f0e98b92bb225ed682c0"
     },
     {
       "path": "elements/gallium.md",
@@ -1335,6 +1348,20 @@
       "personal": false,
       "bytes": 2357,
       "sha256": "62bdc90e9c5fe342f51ad7d7e315f65c1357215e2444063e1336be2cc792931e"
+    },
+    {
+      "path": "elements/thorium.md",
+      "uid": "",
+      "title": "Thorium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 2991,
+      "sha256": "e2510d00367d7ad1618fa660135c15b340c9ca574040943585540e8c5f9e50e8"
     },
     {
       "path": "elements/tin.md",

@@ -9,7 +9,7 @@ Francium is element 87, an alkali metal
 in group 1 with the symbol Fr, below
 [Caesium](caesium.md). Marguerite Perey
 identified it in Paris in 1939, in the
-decay products of actinium, and named
+decay products of [Actinium](actinium.md), and named
 it for France. It completes group 1 on
 this shelf — lithium to francium — but
 only on paper: no one has ever held a

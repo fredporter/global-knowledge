@@ -21,7 +21,7 @@ chemistry](element-groups-and-everyday-chemistry.md).
 ## The rarest natural element on Earth
 
 Astatine occurs naturally only as a fleeting
-step in uranium and thorium decay chains.
+step in uranium and [Thorium](thorium.md) decay chains.
 Estimates put the whole Earth's crust at
 well under a gram of it at any moment —
 [Francium](francium.md), its neighbour two

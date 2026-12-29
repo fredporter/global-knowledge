@@ -232,6 +232,13 @@ groups do, and the everyday chemistry that follows.
   natural element, 22-minute half-life;
   completes group 1 on paper.
 
+- [Actinium](actinium.md) — element 89,
+  first actinide, Debierne 1899, blue
+  glow and Ac-225 alpha therapy.
+- [Thorium](thorium.md) — element 90,
+  14-billion-year half-life, fertile
+  fuel, gas mantles and monazite.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.
