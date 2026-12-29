@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 457,
+  "total_entries": 459,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 9465,
-      "sha256": "f9bb68defa14db008e57ce68a6a27f36a5db5fa4b83f6fc68988993df0b08468"
+      "bytes": 9711,
+      "sha256": "c679d2c4f567612f85ba1ea59bc2ca8abd8cc2163cc7a5880ef4ab030015b207"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -967,6 +967,20 @@
       "sha256": "ce8bb2de9c529c67f0fbc3833881a09efde3cfa2062a884765e52429a8cb57ac"
     },
     {
+      "path": "elements/neptunium.md",
+      "uid": "",
+      "title": "Neptunium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 2716,
+      "sha256": "209c1a99370483192c1c68c59c684848c46d4577b1b2dcda95e688ca01e0f525"
+    },
+    {
       "path": "elements/nickel.md",
       "uid": "",
       "title": "Nickel",
@@ -1117,6 +1131,20 @@
       "personal": false,
       "bytes": 3156,
       "sha256": "d47056c5e703cf7f9d2d33046a51465ee080bb627af40d704ee8ea7a9f9990f0"
+    },
+    {
+      "path": "elements/protactinium.md",
+      "uid": "",
+      "title": "Protactinium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 2788,
+      "sha256": "4b5774ace8749c7ee6af946cb2f757dc777735be6c5d31e7d7786e5ee9a15da5"
     },
     {
       "path": "elements/radium.md",
@@ -1360,8 +1388,8 @@
         "radioactive"
       ],
       "personal": false,
-      "bytes": 2991,
-      "sha256": "e2510d00367d7ad1618fa660135c15b340c9ca574040943585540e8c5f9e50e8"
+      "bytes": 3029,
+      "sha256": "fc563bb5c690724b6bbccf3377beb1869233adf7b0d670933950ce8bcf985970"
     },
     {
       "path": "elements/tin.md",

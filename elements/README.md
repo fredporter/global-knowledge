@@ -239,6 +239,13 @@ groups do, and the everyday chemistry that follows.
   14-billion-year half-life, fertile
   fuel, gas mantles and monazite.
 
+- [Protactinium](protactinium.md) — element 91,
+  parent of actinium, thorium cycle
+  bottleneck, Pa-231 dating clock.
+- [Neptunium](neptunium.md) — element 93,
+  first transuranic, reactor by-product,
+  target for plutonium-238 space heat.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.

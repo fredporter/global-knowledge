@@ -44,7 +44,7 @@ and radioactivity basics](isotopes-and-radioactivity-basics.md).
 Thorium-232 will not sustain a chain
 reaction by itself. Absorb a neutron,
 though, and it transmutes through
-protactinium-233 into uranium-233,
+[Protactinium](protactinium.md)-233 into uranium-233,
 which is fissile — thorium is fertile
 fuel, convertible rather than ready.
 That makes a thorium fuel cycle
@@ -54,7 +54,7 @@ like molten-salt reactors that run at
 atmospheric pressure. India, rich in
 monazite and poor in uranium, has
 pursued it for decades. The catch is
-the same conversion step: protactinium
+the same conversion step: [protactinium](protactinium.md)
 must be managed carefully, and no
 country has yet run thorium power at
 commercial scale.
