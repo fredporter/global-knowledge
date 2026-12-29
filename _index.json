@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 463,
+  "total_entries": 465,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 10147,
-      "sha256": "17d7c6bf33ca4cf580d375a7f0dcf36e36f6db45332b225024e293051ea5172a"
+      "bytes": 10393,
+      "sha256": "5490f50d15650daa00c902658ec4764d5a61a0aa7b3474cea73fe542f4865f04"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -507,8 +507,8 @@
         "radioactive"
       ],
       "personal": false,
-      "bytes": 2336,
-      "sha256": "7d5367ee2b55a0039c59d5402db42efdf717404a3bfb1111be738c0575e493f9"
+      "bytes": 2354,
+      "sha256": "02c72fc1e9355df9f7644a75191333297627fff5167ab8a3b2615042567f2266"
     },
     {
       "path": "elements/beryllium.md",
@@ -611,6 +611,20 @@
       "sha256": "0f7e9cadde14f288100b418523142c65465647f4b10a38add19ece984d8d5f50"
     },
     {
+      "path": "elements/californium.md",
+      "uid": "",
+      "title": "Californium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 2518,
+      "sha256": "75a2def9363a5c301f2af98c8f37ac9a951659d72df3fa3ba3bc6b03d22ba507"
+    },
+    {
       "path": "elements/carbon.md",
       "uid": "",
       "title": "Carbon",
@@ -695,6 +709,20 @@
       "personal": false,
       "bytes": 2536,
       "sha256": "cce24806756fd7ca59f5950bd19c190c0168bf62eb7f3edfcb7c4e28742562c6"
+    },
+    {
+      "path": "elements/einsteinium.md",
+      "uid": "",
+      "title": "Einsteinium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 2324,
+      "sha256": "0e1e5e9407af8d0c63ca75df3392b4d8f56d27ce482f9d03d84c3f6174d0ab70"
     },
     {
       "path": "elements/element-groups-and-everyday-chemistry.md",

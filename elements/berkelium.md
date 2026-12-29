@@ -32,7 +32,8 @@ of berkelium-249, which was shipped to
 Dubna and bombarded before it could
 decay away — berkelium-249's half-life
 is about 330 days, and it decays into
-californium-249, spoiling the target
+[Californium](californium.md)-249,
+spoiling the target
 as it goes. The same trick has been
 tried toward element 119, so far
 without a confirmed atom. See

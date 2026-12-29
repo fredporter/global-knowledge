@@ -257,6 +257,12 @@ groups do, and the everyday chemistry that follows.
 - [Berkelium](berkelium.md) — element 97,
   Berkeley namesake, milligram target
   that made tennessine.
+- [Californium](californium.md) — element 98,
+  Cf-252 portable neutron source for
+  scanners and reactor start-up.
+- [Einsteinium](einsteinium.md) — element 99,
+  Einstein namesake, found in Ivy Mike
+  fallout, target that made mendelevium.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
