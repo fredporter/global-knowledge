@@ -197,6 +197,13 @@ groups do, and the everyday chemistry that follows.
   element, pen-nib alloy, tetroxide
   stain handled sealed.
 
+- [Rhenium](rhenium.md) — last stable
+  element found, turbine-blade superalloy
+  pinch, melts second-hottest.
+- [Iridium](iridium.md) — most corrosion-
+  resistant metal, dinosaur-layer clue,
+  completes the platinum group.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.

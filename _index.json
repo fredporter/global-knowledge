@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 445,
+  "total_entries": 447,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 8121,
-      "sha256": "59ef07211a1588a4d6c99fa0532d9147659c991cddb243e35184c30e95de617c"
+      "bytes": 8351,
+      "sha256": "34af9e462cdfef7de66e70a22055c081df14b16924efb17072f1100d435e8bb1"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -756,6 +756,19 @@
       "sha256": "34df4ddf016b9cb2eabeed49b544b02c941acd9cdd716418d82e7f398cedd120"
     },
     {
+      "path": "elements/iridium.md",
+      "uid": "",
+      "title": "Iridium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals"
+      ],
+      "personal": false,
+      "bytes": 2003,
+      "sha256": "200ee350bb9030e6922778405edd081de157cd31cc945b7864e73299f0f12400"
+    },
+    {
       "path": "elements/iron.md",
       "uid": "",
       "title": "Iron",
@@ -1038,6 +1051,19 @@
       "personal": false,
       "bytes": 3156,
       "sha256": "d47056c5e703cf7f9d2d33046a51465ee080bb627af40d704ee8ea7a9f9990f0"
+    },
+    {
+      "path": "elements/rhenium.md",
+      "uid": "",
+      "title": "Rhenium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals"
+      ],
+      "personal": false,
+      "bytes": 1770,
+      "sha256": "d916e0e23b9f5b5543568681d6e4957919b61091f857f492c8d36efd52480d10"
     },
     {
       "path": "elements/rhodium.md",
