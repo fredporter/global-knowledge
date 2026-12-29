@@ -204,6 +204,13 @@ groups do, and the everyday chemistry that follows.
   resistant metal, dinosaur-layer clue,
   completes the platinum group.
 
+- [Scandium](scandium.md) — predicted
+  eka-boron, aluminium pinch that pins
+  grains, scarce by-product supply.
+- [Yttrium](yttrium.md) — Ytterby namesake,
+  YAG lasers and LED phosphor, YBCO
+  superconductor host.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.
