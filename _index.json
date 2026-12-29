@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 461,
+  "total_entries": 463,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 9943,
-      "sha256": "b12dc012887b919f3afe86d7efb2115d738430d5e3b4706cdf76556657ae64e0"
+      "bytes": 10147,
+      "sha256": "17d7c6bf33ca4cf580d375a7f0dcf36e36f6db45332b225024e293051ea5172a"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -422,8 +422,8 @@
         "radioactive"
       ],
       "personal": false,
-      "bytes": 2535,
-      "sha256": "b256c6b6f256131021430580b6f248f824bf76daade08c210da2ca8b86aaa2f6"
+      "bytes": 2597,
+      "sha256": "edc6eee92a6d0a639a6984e523a6ac4aa1de1ef6f7de094dc3f57100f4ea1e21"
     },
     {
       "path": "elements/antimony.md",
@@ -495,6 +495,20 @@
       "personal": false,
       "bytes": 2429,
       "sha256": "c47b0ccde80745f7998365ba00704aa0b964bbaac14a502db3a097335ae1a373"
+    },
+    {
+      "path": "elements/berkelium.md",
+      "uid": "",
+      "title": "Berkelium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 2336,
+      "sha256": "7d5367ee2b55a0039c59d5402db42efdf717404a3bfb1111be738c0575e493f9"
     },
     {
       "path": "elements/beryllium.md",
@@ -667,6 +681,20 @@
       "personal": false,
       "bytes": 3919,
       "sha256": "291093ea5918b5957292b244964402e4b5ff837220ec05b7be447601ef2a5fa3"
+    },
+    {
+      "path": "elements/curium.md",
+      "uid": "",
+      "title": "Curium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 2536,
+      "sha256": "cce24806756fd7ca59f5950bd19c190c0168bf62eb7f3edfcb7c4e28742562c6"
     },
     {
       "path": "elements/element-groups-and-everyday-chemistry.md",

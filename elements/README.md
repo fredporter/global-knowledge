@@ -251,6 +251,12 @@ groups do, and the everyday chemistry that follows.
 - [Americium](americium.md) — element 95,
   smoke-detector foil, grows in from
   plutonium-241 in spent fuel.
+- [Curium](curium.md) — element 96,
+  Curie namesake, alpha-heat source
+  that read Mars rocks.
+- [Berkelium](berkelium.md) — element 97,
+  Berkeley namesake, milligram target
+  that made tennessine.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)

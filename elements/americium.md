@@ -74,6 +74,9 @@ than the general bin where rules say so.
 
 ## See also
 
+- [Curium](curium.md) — element 96,
+  the next actinide up
+
 - [Plutonium](plutonium.md) — element
   94, which decays into americium-241
 - [Neptunium](neptunium.md) — element
