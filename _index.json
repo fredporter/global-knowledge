@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 465,
+  "total_entries": 467,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 10393,
-      "sha256": "5490f50d15650daa00c902658ec4764d5a61a0aa7b3474cea73fe542f4865f04"
+      "bytes": 10619,
+      "sha256": "3264aa8cb81f7f296ff05abed915dd380e07705202e662a260da1ed9a5d06fc5"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -721,8 +721,8 @@
         "radioactive"
       ],
       "personal": false,
-      "bytes": 2324,
-      "sha256": "0e1e5e9407af8d0c63ca75df3392b4d8f56d27ce482f9d03d84c3f6174d0ab70"
+      "bytes": 2357,
+      "sha256": "0628116a07454d21d9f12be834d42760abe342a8c3c4a2473ccdc06592d1f0a3"
     },
     {
       "path": "elements/element-groups-and-everyday-chemistry.md",
@@ -737,6 +737,20 @@
       "personal": false,
       "bytes": 4258,
       "sha256": "7a6c3a9b0fe1fca47bbec1f914532138c718b349b9769a08e92828a98138fdb1"
+    },
+    {
+      "path": "elements/fermium.md",
+      "uid": "",
+      "title": "Fermium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 2159,
+      "sha256": "9b7029b0c5b876bf02ee6f27782df95c2cd78a0c0d7bc3d72fff166217a460a8"
     },
     {
       "path": "elements/fluorine.md",
@@ -993,6 +1007,20 @@
       "personal": false,
       "bytes": 3686,
       "sha256": "ceec957ac60010bed5916a6f1c953a1d42078c25cea6a4e8d2787a0b3fca5afe"
+    },
+    {
+      "path": "elements/mendelevium.md",
+      "uid": "",
+      "title": "Mendelevium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 1985,
+      "sha256": "b3ba46aa1c60706f990ec3d233bc517175455907b646eed240dc5defe2a2a188"
     },
     {
       "path": "elements/mercury.md",

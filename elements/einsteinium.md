@@ -28,7 +28,8 @@ The bomb did in a microsecond what
 reactors do slowly: intense neutron
 capture built heavy nuclei atom by
 atom, and the same debris held
-element 100, fermium, as well. That
+element 100, [Fermium](fermium.md),
+as well. That
 made the fallout a proof that
 successive neutron capture could reach
 far beyond uranium — the same ladder
@@ -54,7 +55,8 @@ against the clock on samples too small
 to see, and its one famous use was as
 a target: bombarding einsteinium-253
 with alpha particles made element 101,
-mendelevium, in 1955 — the first
+[Mendelevium](mendelevium.md), in
+1955 — the first
 element made one atom at a time.
 
 ## Handling

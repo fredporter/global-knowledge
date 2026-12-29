@@ -263,6 +263,12 @@ groups do, and the everyday chemistry that follows.
 - [Einsteinium](einsteinium.md) — element 99,
   Einstein namesake, found in Ivy Mike
   fallout, target that made mendelevium.
+- [Fermium](fermium.md) — element 100,
+  Fermi namesake, Ivy Mike fallout,
+  end of the neutron-capture ladder.
+- [Mendelevium](mendelevium.md) — element 101,
+  Mendeleev namesake, first element
+  made one atom at a time.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
