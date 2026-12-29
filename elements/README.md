@@ -245,6 +245,12 @@ groups do, and the everyday chemistry that follows.
 - [Neptunium](neptunium.md) — element 93,
   first transuranic, reactor by-product,
   target for plutonium-238 space heat.
+- [Plutonium](plutonium.md) — element 94,
+  Pu-239 fissile fuel, Pu-238 space
+  heat, safeguards and waste long game.
+- [Americium](americium.md) — element 95,
+  smoke-detector foil, grows in from
+  plutonium-241 in spent fuel.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)

@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 459,
+  "total_entries": 461,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 9711,
-      "sha256": "c679d2c4f567612f85ba1ea59bc2ca8abd8cc2163cc7a5880ef4ab030015b207"
+      "bytes": 9943,
+      "sha256": "b12dc012887b919f3afe86d7efb2115d738430d5e3b4706cdf76556657ae64e0"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -410,6 +410,20 @@
       "personal": false,
       "bytes": 4432,
       "sha256": "e65fed43cfdb8ea2ea7f75783d80153cfbef4eeb5eb42cadad2140db3b940ff0"
+    },
+    {
+      "path": "elements/americium.md",
+      "uid": "",
+      "title": "Americium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 2535,
+      "sha256": "b256c6b6f256131021430580b6f248f824bf76daade08c210da2ca8b86aaa2f6"
     },
     {
       "path": "elements/antimony.md",
@@ -977,8 +991,8 @@
         "radioactive"
       ],
       "personal": false,
-      "bytes": 2716,
-      "sha256": "209c1a99370483192c1c68c59c684848c46d4577b1b2dcda95e688ca01e0f525"
+      "bytes": 2732,
+      "sha256": "c6930d9bf1cf176d6fbaf31f83c7bc0f530fbb7950e9bda7a97c72339c77daba"
     },
     {
       "path": "elements/nickel.md",
@@ -1104,6 +1118,20 @@
       "personal": false,
       "bytes": 1873,
       "sha256": "b0b9c0627667decf9e0582a82074860da90447d7552e5dd69c218dfad1207cd2"
+    },
+    {
+      "path": "elements/plutonium.md",
+      "uid": "",
+      "title": "Plutonium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 2454,
+      "sha256": "a7c09e2c7f5068b5cba8488e18be049e87aa89667b651a2b0b5020d07056ee91"
     },
     {
       "path": "elements/polonium.md",

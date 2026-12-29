@@ -14,7 +14,7 @@ McMillan and Philip Abelson produced
 and identified it at Berkeley in 1940,
 bombarding uranium with neutrons; the
 neptunium-239 they made beta-decayed
-into element 94, plutonium, which is
+into element 94, [Plutonium](plutonium.md), which is
 why neptunium's discovery sits at the
 head of the whole synthetic-element
 story. It is a silvery, dense actinide
