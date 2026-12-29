@@ -211,6 +211,13 @@ groups do, and the everyday chemistry that follows.
   YAG lasers and LED phosphor, YBCO
   superconductor host.
 
+- [Beryllium](beryllium.md) — lightest
+  stiff structural metal, X-ray windows,
+  dust that must never be breathed.
+- [Radium](radium.md) — Curie glow,
+  luminous-dial lessons, radon legacy;
+  completes group 2.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.

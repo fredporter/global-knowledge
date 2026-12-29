@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 449,
+  "total_entries": 451,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 8572,
-      "sha256": "404dd7b12ddfda47d281380ccff9f193de739e1057a4b16e34e317bd50bcb9f4"
+      "bytes": 8789,
+      "sha256": "90cf337974180be6f23d82f54182794dbd32a3afc5ee626f9868d580a4e36bd4"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -454,6 +454,19 @@
       "personal": false,
       "bytes": 2429,
       "sha256": "c47b0ccde80745f7998365ba00704aa0b964bbaac14a502db3a097335ae1a373"
+    },
+    {
+      "path": "elements/beryllium.md",
+      "uid": "",
+      "title": "Beryllium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals"
+      ],
+      "personal": false,
+      "bytes": 1880,
+      "sha256": "1ecd1c31bc1d666f233cab8c90c6910e53f0cdedc985861b4b77f0b83b70a347"
     },
     {
       "path": "elements/bismuth.md",
@@ -1051,6 +1064,19 @@
       "personal": false,
       "bytes": 3156,
       "sha256": "d47056c5e703cf7f9d2d33046a51465ee080bb627af40d704ee8ea7a9f9990f0"
+    },
+    {
+      "path": "elements/radium.md",
+      "uid": "",
+      "title": "Radium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals"
+      ],
+      "personal": false,
+      "bytes": 2147,
+      "sha256": "40a979edb467e6da9e0d80d5329208713f09d76e7a7e486e9a710705ad8ad3bb"
     },
     {
       "path": "elements/rhenium.md",
