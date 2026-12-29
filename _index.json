@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 453,
+  "total_entries": 455,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 9001,
-      "sha256": "838f7aee439ed0b2e8b02f3a390e8d0e7bbd7e885984fbaee37d418e501232f6"
+      "bytes": 9240,
+      "sha256": "4f4e4afb3c89c1cf9b79cba5c0d094d4ee2d4472f88f66a1248d44626f021863"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -440,6 +440,20 @@
       "personal": false,
       "bytes": 1937,
       "sha256": "50fc806408d5941124cd5153826fc71b324251b14f4449d42542aae40792e006"
+    },
+    {
+      "path": "elements/astatine.md",
+      "uid": "",
+      "title": "Astatine",
+      "tags": [
+        "knowledge",
+        "elements",
+        "halogens",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 2573,
+      "sha256": "f89f33c2777ebd974f76c45e9110c7dca2ab45a9555d1407dd891c455212ead7"
     },
     {
       "path": "elements/barium.md",
@@ -1063,6 +1077,19 @@
       "personal": false,
       "bytes": 1873,
       "sha256": "b0b9c0627667decf9e0582a82074860da90447d7552e5dd69c218dfad1207cd2"
+    },
+    {
+      "path": "elements/polonium.md",
+      "uid": "",
+      "title": "Polonium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 2458,
+      "sha256": "a8a4801c4816880be30692d7e3f251f103012535614718ad36a90fd34861cfa2"
     },
     {
       "path": "elements/potassium.md",

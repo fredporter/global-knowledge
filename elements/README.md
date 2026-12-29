@@ -218,6 +218,13 @@ groups do, and the everyday chemistry that follows.
   luminous-dial lessons, radon legacy;
   completes group 2.
 
+- [Polonium](polonium.md) — Curies 1898
+  alpha-heat metal, sealed-source useful,
+  internal hazard; decays to lead.
+- [Astatine](astatine.md) — heaviest halogen,
+  under a gram in the whole crust, same-day
+  alpha-therapy candidate.
+
 - [Radon](radon.md) — noble gas from
   uranium ground, collects indoors,
   test-and-vent lung hazard.
