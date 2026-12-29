@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 451,
+  "total_entries": 453,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 8789,
-      "sha256": "90cf337974180be6f23d82f54182794dbd32a3afc5ee626f9868d580a4e36bd4"
+      "bytes": 9001,
+      "sha256": "838f7aee439ed0b2e8b02f3a390e8d0e7bbd7e885984fbaee37d418e501232f6"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -655,6 +655,19 @@
       "personal": false,
       "bytes": 2545,
       "sha256": "1497f51f9cad9876d8217c4663e089540155883568725ebc8926b8eb719b43dd"
+    },
+    {
+      "path": "elements/francium.md",
+      "uid": "",
+      "title": "Francium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals"
+      ],
+      "personal": false,
+      "bytes": 1925,
+      "sha256": "81ec6d951a553edbb06de316d50689d4a889ba578b62ec3455abbcc485d58a71"
     },
     {
       "path": "elements/gallium.md",
@@ -1077,6 +1090,19 @@
       "personal": false,
       "bytes": 2147,
       "sha256": "40a979edb467e6da9e0d80d5329208713f09d76e7a7e486e9a710705ad8ad3bb"
+    },
+    {
+      "path": "elements/radon.md",
+      "uid": "",
+      "title": "Radon",
+      "tags": [
+        "knowledge",
+        "elements",
+        "gases"
+      ],
+      "personal": false,
+      "bytes": 2037,
+      "sha256": "36607b52e32c968a7426732e15063548a6c2d113d29a97e527cd3ee3823d5b57"
     },
     {
       "path": "elements/rhenium.md",

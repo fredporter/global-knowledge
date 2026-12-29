@@ -218,6 +218,13 @@ groups do, and the everyday chemistry that follows.
   luminous-dial lessons, radon legacy;
   completes group 2.
 
+- [Radon](radon.md) — noble gas from
+  uranium ground, collects indoors,
+  test-and-vent lung hazard.
+- [Francium](francium.md) — rarest
+  natural element, 22-minute half-life;
+  completes group 1 on paper.
+
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
 for poisoning and first-aid entries.
