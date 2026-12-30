@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 475,
+  "total_entries": 477,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 11530,
-      "sha256": "d2f5f18d8906fe2d399d0ad6c7363f0957ab5b3e956408c942db48346f450e95"
+      "bytes": 11765,
+      "sha256": "01840001a4bc39bf6007a9574a6d8f69ad5e0e36f3a0b179d6c431d72a8dae62"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -723,6 +723,20 @@
       "personal": false,
       "bytes": 2536,
       "sha256": "cce24806756fd7ca59f5950bd19c190c0168bf62eb7f3edfcb7c4e28742562c6"
+    },
+    {
+      "path": "elements/darmstadtium.md",
+      "uid": "",
+      "title": "Darmstadtium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 1836,
+      "sha256": "5a6ad4a5bdf4fc41102033de92e96e0870b40d901bcdbd1955b95b5c30f7bf91"
     },
     {
       "path": "elements/dubnium.md",
@@ -1393,6 +1407,20 @@
       "personal": false,
       "bytes": 1764,
       "sha256": "06fd8490db30fa099056ef5c7af3e4853f3ef4142f2ca19e0ce0a17c850c0a0e"
+    },
+    {
+      "path": "elements/roentgenium.md",
+      "uid": "",
+      "title": "Roentgenium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 1743,
+      "sha256": "50e02e83a2eeac42590daab32d53eba4140a6a15db764fa27f057ff80d925191"
     },
     {
       "path": "elements/rubidium.md",

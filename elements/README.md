@@ -293,6 +293,12 @@ groups do, and the everyday chemistry that follows.
 - [Meitnerium](meitnerium.md) — element
   109, Meitner namesake, group 9 below
   iridium, one atom in 1982.
+- [Darmstadtium](darmstadtium.md) — element
+  110, Darmstadt namesake, group 10 below
+  platinum, cold fusion in 1994.
+- [Roentgenium](roentgenium.md) — element
+  111, Röntgen namesake, group 11 below
+  gold, three atoms in 1994.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
