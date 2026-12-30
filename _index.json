@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 473,
+  "total_entries": 475,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 11311,
-      "sha256": "f16831682f94cb9b85427d58bc3a4f3cd562085a1e11462a2f2b52b20745d7b5"
+      "bytes": 11530,
+      "sha256": "d2f5f18d8906fe2d399d0ad6c7363f0957ab5b3e956408c942db48346f450e95"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -864,6 +864,20 @@
       "sha256": "f41275a317656bb1b769cd7613084b5f9ec5b6506ba2a1d31c72569355646f45"
     },
     {
+      "path": "elements/hassium.md",
+      "uid": "",
+      "title": "Hassium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 1934,
+      "sha256": "aa69d599724520acd39c2afe9b7a6dce1b7178b80842121f0294e1310ffc0282"
+    },
+    {
       "path": "elements/helium.md",
       "uid": "",
       "title": "Helium",
@@ -1049,6 +1063,20 @@
       "personal": false,
       "bytes": 3686,
       "sha256": "ceec957ac60010bed5916a6f1c953a1d42078c25cea6a4e8d2787a0b3fca5afe"
+    },
+    {
+      "path": "elements/meitnerium.md",
+      "uid": "",
+      "title": "Meitnerium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 1876,
+      "sha256": "a6f9cfb878ba8f6b6c406740f4140e8ac9a625e06726fb3349660ea6a41927eb"
     },
     {
       "path": "elements/mendelevium.md",

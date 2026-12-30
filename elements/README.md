@@ -287,6 +287,12 @@ groups do, and the everyday chemistry that follows.
 - [Bohrium](bohrium.md) — element 107,
   Bohr namesake, group 7 below rhenium,
   cold fusion at Darmstadt.
+- [Hassium](hassium.md) — element 108,
+  Hesse namesake, group 8 below osmium,
+  cold fusion at Darmstadt.
+- [Meitnerium](meitnerium.md) — element
+  109, Meitner namesake, group 9 below
+  iridium, one atom in 1982.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
