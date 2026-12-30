@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 479,
+  "total_entries": 481,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 12004,
-      "sha256": "b1fb1a9fa0aa0cb2f57c7c83d19849bc68002e880006cecb3a95abb8babd01a8"
+      "bytes": 12253,
+      "sha256": "d8ad3f04fb0bb4a373ef3d8e6765f60c59a98bf66673dfc99e9c48e61ea4e3d7"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -809,6 +809,20 @@
       "sha256": "9b7029b0c5b876bf02ee6f27782df95c2cd78a0c0d7bc3d72fff166217a460a8"
     },
     {
+      "path": "elements/flerovium.md",
+      "uid": "",
+      "title": "Flerovium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 1796,
+      "sha256": "8a7145fc34270edf3963add0b60674de76ddca7fe65902321b4b34529c48efb9"
+    },
+    {
       "path": "elements/fluorine.md",
       "uid": "",
       "title": "Fluorine",
@@ -1147,6 +1161,20 @@
       "personal": false,
       "bytes": 2205,
       "sha256": "356494a32704ddf681b5670c70fc4f96f59dd48e91c40dccb5443252ef626ce8"
+    },
+    {
+      "path": "elements/moscovium.md",
+      "uid": "",
+      "title": "Moscovium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 1600,
+      "sha256": "948fe39d5c0bbb579e0684a3e7108f24fc9145c90f7f7301f5e06234c7f0a88f"
     },
     {
       "path": "elements/neon.md",

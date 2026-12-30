@@ -305,6 +305,13 @@ groups do, and the everyday chemistry that follows.
 - [Nihonium](nihonium.md) — element 113,
   Nihon namesake, group 13 below thallium,
   first element found in Asia, 2004.
+- [Flerovium](flerovium.md) — element
+  114, Flerov Laboratory namesake, group
+  14 below lead, island-of-stability
+  edge, 1998.
+- [Moscovium](moscovium.md) — element
+  115, Moscow Oblast namesake, group 15
+  below bismuth, four atoms in 2003.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
