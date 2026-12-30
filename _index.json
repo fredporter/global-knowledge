@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 496,
+  "total_entries": 498,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -2910,8 +2910,8 @@
         "making"
       ],
       "personal": false,
-      "bytes": 5218,
-      "sha256": "12cac93d8f714a4cffd6e67ddcccc59ba9816516988fbdbaae74e6fb3bda458c"
+      "bytes": 5390,
+      "sha256": "28ad55102e3968ebeb6d5e77b2f75995d4917f19bedadce03f117f0c57b24cd7"
     },
     {
       "path": "making/basic-woodworking.md",
@@ -2925,6 +2925,21 @@
       "personal": false,
       "bytes": 26825,
       "sha256": "eb65fa05e7dbcdeec304097956ed8b2988619364df90997961a598af3a18d095"
+    },
+    {
+      "path": "making/concrete-and-mortar-basics.md",
+      "uid": "",
+      "title": "Concrete and mortar basics",
+      "tags": [
+        "knowledge",
+        "making",
+        "concrete",
+        "mortar",
+        "masonry"
+      ],
+      "personal": false,
+      "bytes": 4489,
+      "sha256": "5643bcd1881937b68067923e02339ab099c17602e6890180ade220b17c71376c"
     },
     {
       "path": "making/fasteners-and-adhesives-basics.md",
@@ -2970,6 +2985,21 @@
       "personal": false,
       "bytes": 5494,
       "sha256": "3e5be38934fa2ccf86f200d6967be055cdb9dc776163a6e4d1f7b969280f5478"
+    },
+    {
+      "path": "making/plumbing-basics.md",
+      "uid": "",
+      "title": "Plumbing basics",
+      "tags": [
+        "knowledge",
+        "making",
+        "plumbing",
+        "water",
+        "home"
+      ],
+      "personal": false,
+      "bytes": 4197,
+      "sha256": "266318b8ee81078877082f22436e2291afb6120d87771e0722fcecce1cac179b"
     },
     {
       "path": "making/rope-making-cordage.md",

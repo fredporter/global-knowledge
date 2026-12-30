@@ -98,6 +98,8 @@ Sustainable design systems:
 - [Fasteners and adhesives basics](fasteners-and-adhesives-basics.md) - Choosing screws, nails, bolts and glue
 - [Sharpening and edge tools basics](sharpening-and-edge-tools-basics.md) - Edges, angles, stones and stropping
 - [Painting and finishing basics](painting-and-finishing-basics.md) - Preparation, primer and coating systems
+- [Plumbing basics](plumbing-basics.md) - Shutoffs, traps, washers and blockages
+- [Concrete and mortar basics](concrete-and-mortar-basics.md) - Ratios, placing and curing
 
 Everyday environmental practice — composting, waste, repair —
 lives on the [Environment](../environment/README.md) shelf.
