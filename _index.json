@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 494,
+  "total_entries": 496,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -4850,8 +4850,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 819,
-      "sha256": "d3e066a4727f7891c3944aa3c3754d6d639c4979883bd009134f8749412ed798"
+      "bytes": 953,
+      "sha256": "178fd53f8fb1c208ceefdb7b42056ca56707ef8d7bb21459ab5ee847297d6097"
     },
     {
       "path": "skills/bicycle-maintenance-basics.md",
@@ -4894,6 +4894,21 @@
       "sha256": "e8e9d7e19f95923ea6c1453cedb48c4ea3713e351e81f571c927202cd7253f6d"
     },
     {
+      "path": "skills/drawing-and-sketching-basics.md",
+      "uid": "",
+      "title": "Drawing and sketching basics",
+      "tags": [
+        "knowledge",
+        "skills",
+        "drawing",
+        "sketching",
+        "observation"
+      ],
+      "personal": false,
+      "bytes": 4365,
+      "sha256": "5913480546fa5b3f39c2a16f82236dd73ef6174919ea992f91af9f88420a7aab"
+    },
+    {
       "path": "skills/map-reading-basics.md",
       "uid": "udos-guide-skills-20260130171500-UTC-L300AB21",
       "title": "Map Reading Basics",
@@ -4905,6 +4920,21 @@
       "personal": false,
       "bytes": 2091,
       "sha256": "c423b38244acaeebce0f01edcd03022648b9d9b8f106e6235c6f1ca0e0a721d7"
+    },
+    {
+      "path": "skills/photography-basics.md",
+      "uid": "",
+      "title": "Photography basics",
+      "tags": [
+        "knowledge",
+        "skills",
+        "photography",
+        "camera",
+        "composition"
+      ],
+      "personal": false,
+      "bytes": 4096,
+      "sha256": "4303236eba8ec2e2eb9f50e7e20900bb79264f34a776939e26bebb38fcc7b8d0"
     },
     {
       "path": "skills/sewing-mending-basics.md",
