@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 486,
+  "total_entries": 488,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -2850,8 +2850,8 @@
         "making"
       ],
       "personal": false,
-      "bytes": 4996,
-      "sha256": "0174901706c0ac15ed899f71be90801843c15bc8251e1482df67ce6a0881e610"
+      "bytes": 5218,
+      "sha256": "12cac93d8f714a4cffd6e67ddcccc59ba9816516988fbdbaae74e6fb3bda458c"
     },
     {
       "path": "making/basic-woodworking.md",
@@ -2897,6 +2897,21 @@
       "sha256": "5be4a4fa16d9752f31e2a6f75858fe4a82bfdcd227c835ab597d64f8c756ddcd"
     },
     {
+      "path": "making/painting-and-finishing-basics.md",
+      "uid": "",
+      "title": "Painting and finishing basics",
+      "tags": [
+        "knowledge",
+        "making",
+        "painting",
+        "finishing",
+        "surfaces"
+      ],
+      "personal": false,
+      "bytes": 5494,
+      "sha256": "3e5be38934fa2ccf86f200d6967be055cdb9dc776163a6e4d1f7b969280f5478"
+    },
+    {
       "path": "making/rope-making-cordage.md",
       "uid": "udos-guide-making-20260129190100-UTC-L300AB87",
       "title": "Rope Making & Natural Cordage",
@@ -2908,6 +2923,21 @@
       "personal": false,
       "bytes": 16247,
       "sha256": "b619d101551c6f48b62fad75a1932b2886ca1cb7fed0327f996ea65bc7cd8823"
+    },
+    {
+      "path": "making/sharpening-and-edge-tools-basics.md",
+      "uid": "",
+      "title": "Sharpening and edge tools basics",
+      "tags": [
+        "knowledge",
+        "making",
+        "tools",
+        "sharpening",
+        "maintenance"
+      ],
+      "personal": false,
+      "bytes": 4533,
+      "sha256": "10f7bd7861de37e3dbc5692179e87e06a7f13d68433c0e58a42a93f24e6dc64f"
     },
     {
       "path": "making/solar-power-basics.md",

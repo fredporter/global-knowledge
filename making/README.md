@@ -96,6 +96,8 @@ Sustainable design systems:
 - [Water collection systems](water-collection-systems.md) - Catchment and storage
 - [Measuring and marking basics](measuring-and-marking-basics.md) - Layout accuracy before the cut
 - [Fasteners and adhesives basics](fasteners-and-adhesives-basics.md) - Choosing screws, nails, bolts and glue
+- [Sharpening and edge tools basics](sharpening-and-edge-tools-basics.md) - Edges, angles, stones and stropping
+- [Painting and finishing basics](painting-and-finishing-basics.md) - Preparation, primer and coating systems
 
 Everyday environmental practice — composting, waste, repair —
 lives on the [Environment](../environment/README.md) shelf.
