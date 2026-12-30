@@ -275,6 +275,12 @@ groups do, and the everyday chemistry that follows.
 - [Lawrencium](lawrencium.md) — element 103,
   Lawrence namesake, last actinide,
   cyclotron inventor honoured.
+- [Rutherfordium](rutherfordium.md) — element
+  104, Rutherford namesake, first past the
+  actinides, discovery shared Dubna/Berkeley.
+- [Dubnium](dubnium.md) — element 105,
+  Dubna namesake, group 5 below tantalum,
+  name settled 1997.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)

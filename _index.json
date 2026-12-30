@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 469,
+  "total_entries": 471,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 10846,
-      "sha256": "efa7c98b34d7e561532014c7fc51f3b5f95f295f954b4dbe4159ff2a89c33b22"
+      "bytes": 11087,
+      "sha256": "abdb651917e4973a93a8870f0a755dfc2db09ccb959352d269836e55ad7c736b"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -709,6 +709,20 @@
       "personal": false,
       "bytes": 2536,
       "sha256": "cce24806756fd7ca59f5950bd19c190c0168bf62eb7f3edfcb7c4e28742562c6"
+    },
+    {
+      "path": "elements/dubnium.md",
+      "uid": "",
+      "title": "Dubnium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 1797,
+      "sha256": "1408dd359fb6b7d1c45f1fb7c279436bb7d9878c8df2012c090802681817cb2d"
     },
     {
       "path": "elements/einsteinium.md",
@@ -1364,6 +1378,20 @@
       "personal": false,
       "bytes": 1878,
       "sha256": "2ff9e7b4814345f3328148f92ece2f6e6b1e942ddbf0808981b8a4f4a96717a2"
+    },
+    {
+      "path": "elements/rutherfordium.md",
+      "uid": "",
+      "title": "Rutherfordium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 1805,
+      "sha256": "0b6419bb14b1e2e3ee05abc800c925fb831cd156261184eecf3504c5943a9595"
     },
     {
       "path": "elements/scandium.md",
