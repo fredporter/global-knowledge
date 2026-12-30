@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 481,
+  "total_entries": 483,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 12253,
-      "sha256": "d8ad3f04fb0bb4a373ef3d8e6765f60c59a98bf66673dfc99e9c48e61ea4e3d7"
+      "bytes": 12497,
+      "sha256": "0f46881a5d8258ebda56ae4514ad69d1903491f2cfd8331b60a40a8cfa58ad49"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -1077,6 +1077,20 @@
       "sha256": "07a8b3db4679335af31d0cb249a1b1643e6408d7442faf6fd23da1fec5dcb9b5"
     },
     {
+      "path": "elements/livermorium.md",
+      "uid": "",
+      "title": "Livermorium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 1648,
+      "sha256": "7118fcb885ed7cb3cf8051e69ade5ea80527a31e294fb97e5e7de689c58c9704"
+    },
+    {
       "path": "elements/magnesium.md",
       "uid": "",
       "title": "Magnesium",
@@ -1670,6 +1684,20 @@
       "personal": false,
       "bytes": 2735,
       "sha256": "3f92b506af4e135ee24e3451c30f8426c420e67820e650cee55cb483aea76218"
+    },
+    {
+      "path": "elements/tennessine.md",
+      "uid": "",
+      "title": "Tennessine",
+      "tags": [
+        "knowledge",
+        "elements",
+        "halogens",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 1599,
+      "sha256": "aeb75fe9dd1b29d9cac26ffa333e771f2111e4a3e023d1d750264ccc37fc35f4"
     },
     {
       "path": "elements/thallium.md",

@@ -312,6 +312,13 @@ groups do, and the everyday chemistry that follows.
 - [Moscovium](moscovium.md) — element
   115, Moscow Oblast namesake, group 15
   below bismuth, four atoms in 2003.
+- [Livermorium](livermorium.md) —
+  element 116, Livermore Laboratory
+  namesake, group 16 below polonium,
+  one atom in 2000.
+- [Tennessine](tennessine.md) — element
+  117, Tennessee namesake, group 17
+  below astatine, six atoms in 2010.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
