@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 492,
+  "total_entries": 494,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -6509,8 +6509,38 @@
         "wellbeing"
       ],
       "personal": false,
-      "bytes": 4811,
-      "sha256": "c95e1c75ee59169d648eac67c003ac58f997567856995f85911b9942cf3955b4"
+      "bytes": 5064,
+      "sha256": "4f0a03e1db3973ad7e25948e037a6e79aa6ead2ad4266d14ed67b01de9c8816b"
+    },
+    {
+      "path": "wellbeing/boundaries-and-communication-basics.md",
+      "uid": "",
+      "title": "Boundaries and communication basics",
+      "tags": [
+        "knowledge",
+        "wellbeing",
+        "relationships",
+        "boundaries",
+        "communication"
+      ],
+      "personal": false,
+      "bytes": 4325,
+      "sha256": "3fac51150fc807de366bc4978a63281edb03f37efd2c08bb8db194a76c8563df"
+    },
+    {
+      "path": "wellbeing/breathing-and-grounding-basics.md",
+      "uid": "",
+      "title": "Breathing and grounding basics",
+      "tags": [
+        "knowledge",
+        "wellbeing",
+        "mindfulness",
+        "breathing",
+        "grounding"
+      ],
+      "personal": false,
+      "bytes": 3985,
+      "sha256": "2237f84c644bf96c2da94ec2bf3bf36c9c38b078b2f2fa56c6b6a7a706a12915"
     },
     {
       "path": "wellbeing/circadian-rhythms.md",

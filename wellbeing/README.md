@@ -98,6 +98,8 @@ Present awareness:
 - [Community and social connection](community.md) - Close ties, regulars and shared tasks
 - [Movement and exercise basics](movement-and-exercise-basics.md) - Aerobic, strength, balance and mobility, made repeatable
 - [Ergonomics and posture](ergonomics-and-posture.md) - Fitting the task to the body, variation over perfection
+- [Breathing and grounding basics](breathing-and-grounding-basics.md) - Lowering the alarm: slow out-breath, senses countdown
+- [Boundaries and communication basics](boundaries-and-communication-basics.md) - What you will do, said early and held kindly
 
 ## Well-Being Philosophy
 
