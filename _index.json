@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 477,
+  "total_entries": 479,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 11765,
-      "sha256": "01840001a4bc39bf6007a9574a6d8f69ad5e0e36f3a0b179d6c431d72a8dae62"
+      "bytes": 12004,
+      "sha256": "b1fb1a9fa0aa0cb2f57c7c83d19849bc68002e880006cecb3a95abb8babd01a8"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -695,6 +695,20 @@
       "personal": false,
       "bytes": 4258,
       "sha256": "e7d66997f2a443b44d5181748d9b053c98cef70a8f1af67285a4a6167fb576f3"
+    },
+    {
+      "path": "elements/copernicium.md",
+      "uid": "",
+      "title": "Copernicium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 1756,
+      "sha256": "796b44e817583591c485fe96b6960c591092886feaac36cc238e5efca860ab5c"
     },
     {
       "path": "elements/copper.md",
@@ -1176,6 +1190,20 @@
       "personal": false,
       "bytes": 3871,
       "sha256": "2f7428d1a5b622ed65c796c1503d710d7fe4c263a4cf137c3bc76b08a1babb3e"
+    },
+    {
+      "path": "elements/nihonium.md",
+      "uid": "",
+      "title": "Nihonium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 1744,
+      "sha256": "c9757f30f9a509a9ebfe55877ec1a871ed3acfd38b18c069a5c23265f3de0d00"
     },
     {
       "path": "elements/niobium.md",

@@ -299,6 +299,12 @@ groups do, and the everyday chemistry that follows.
 - [Roentgenium](roentgenium.md) — element
   111, Röntgen namesake, group 11 below
   gold, three atoms in 1994.
+- [Copernicium](copernicium.md) — element
+  112, Copernicus namesake, group 12 below
+  mercury, one atom in 1996.
+- [Nihonium](nihonium.md) — element 113,
+  Nihon namesake, group 13 below thallium,
+  first element found in Asia, 2004.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
