@@ -32,6 +32,10 @@ resources cycling.
   The permission checklist: collection, use, installation, rebates
 - [Native planting for pollinators](native-planting-for-pollinators.md) -
   Flowering sequence, nesting sites and local provenance
+- [Home energy audit basics](home-energy-audit-basics.md) -
+  Measuring before spending: bills, baseline load, ranked fixes
+- [Shade and passive cooling basics](shade-and-passive-cooling-basics.md) -
+  Heat that never gets in: external shade, trees, night purging
 
 ## Cross-shelf systems
 
@@ -60,5 +64,6 @@ resources cycling.
 
 ## Expansion queue
 
-- Empty at 2026-12-24: rainwater rules and native planting
-  landed, retiring the last planned markers on this shelf.
+- Energy audit and passive cooling landed 2026-12-31;
+  next candidates: food-waste reduction, household water
+  audit, repair-cafe and tool-library patterns.

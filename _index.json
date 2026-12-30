@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 488,
+  "total_entries": 490,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -1879,8 +1879,8 @@
         "sustainability"
       ],
       "personal": false,
-      "bytes": 2577,
-      "sha256": "3def876d68ece8bba631c21c97df1577621e4ef6432d88c11e320e51a4fc4bd9"
+      "bytes": 2882,
+      "sha256": "41b6f1ab1c2c3a383bad201affc6b4fa49fe45e64327837d2af0b95af55bc48b"
     },
     {
       "path": "environment/composting-and-soil.md",
@@ -1909,6 +1909,21 @@
       "personal": false,
       "bytes": 3687,
       "sha256": "8ee9584db1e28cc7f6f20f430b48104e2f57d6aff778071029cce1ab03d7f7c1"
+    },
+    {
+      "path": "environment/home-energy-audit-basics.md",
+      "uid": "",
+      "title": "Home energy audit basics",
+      "tags": [
+        "knowledge",
+        "environment",
+        "energy",
+        "audit",
+        "household"
+      ],
+      "personal": false,
+      "bytes": 4263,
+      "sha256": "b604433127a5de3308934562903c65b61a12f0ba46ab227373de975e9cc78b87"
     },
     {
       "path": "environment/native-planting-for-pollinators.md",
@@ -1951,6 +1966,21 @@
       "personal": false,
       "bytes": 3055,
       "sha256": "2754d2a445b9b9823181a9d97cfb3bde2a3d2b72aa4c5ddf0de4f36c779f9fbd"
+    },
+    {
+      "path": "environment/shade-and-passive-cooling-basics.md",
+      "uid": "",
+      "title": "Shade and passive cooling basics",
+      "tags": [
+        "knowledge",
+        "environment",
+        "shade",
+        "cooling",
+        "buildings"
+      ],
+      "personal": false,
+      "bytes": 4332,
+      "sha256": "d0be3719d5eeb8d3e321e391a61975de28776a2df3859dbf09b74f7c3c90e07e"
     },
     {
       "path": "environment/waste-reuse-repair.md",
