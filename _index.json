@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 483,
+  "total_entries": 484,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 12497,
-      "sha256": "0f46881a5d8258ebda56ae4514ad69d1903491f2cfd8331b60a40a8cfa58ad49"
+      "bytes": 12633,
+      "sha256": "5913789ad0ab126a2ea766d63495ccbe67a66782b35bfcec26bd9e8955dc86f8"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -1287,6 +1287,20 @@
       "personal": false,
       "bytes": 1917,
       "sha256": "8ede47ee93126c418ad0eeefed6fbfd6b137241ebc8dfdae569e2422c68ed851"
+    },
+    {
+      "path": "elements/oganesson.md",
+      "uid": "",
+      "title": "Oganesson",
+      "tags": [
+        "knowledge",
+        "elements",
+        "noble-gases",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 1749,
+      "sha256": "2a710326a9eb7c919625590beb923353550f0f8751bcabf4748f96be02cc4ac4"
     },
     {
       "path": "elements/osmium.md",

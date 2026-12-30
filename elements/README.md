@@ -319,6 +319,10 @@ groups do, and the everyday chemistry that follows.
 - [Tennessine](tennessine.md) — element
   117, Tennessee namesake, group 17
   below astatine, six atoms in 2010.
+- [Oganesson](oganesson.md) — element
+  118, Oganessian namesake, group 18
+  below radon, closes period seven,
+  a few atoms in 2002.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
