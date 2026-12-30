@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 484,
+  "total_entries": 486,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -2667,8 +2667,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 1075,
-      "sha256": "21ad5843c673c85e76118c3f3791b4d8cef2bba99589b365651eb7b8d1d74d7d"
+      "bytes": 1203,
+      "sha256": "8096a1bcc4a83e1a0e20729ffc0e9eaa1c3311ecc540a6303f8b41fba94c0e64"
     },
     {
       "path": "learn/deliberate-practice-and-feedback-basics.md",
@@ -2699,6 +2699,34 @@
       "personal": false,
       "bytes": 4203,
       "sha256": "4c4b570676e500aea381f87ef2eff765b545ee7b2d035cd692cfdd8ae336c099"
+    },
+    {
+      "path": "learn/problem-solving-basics.md",
+      "uid": "",
+      "title": "Problem-solving basics",
+      "tags": [
+        "knowledge",
+        "learn",
+        "problem-solving",
+        "debugging"
+      ],
+      "personal": false,
+      "bytes": 3889,
+      "sha256": "8928985c9396d57e4ad02b7bd6b3dcfcb2d6068d6ff52ca5b5f4c34a63eeb1ef"
+    },
+    {
+      "path": "learn/reading-for-understanding-basics.md",
+      "uid": "",
+      "title": "Reading for understanding basics",
+      "tags": [
+        "knowledge",
+        "learn",
+        "reading",
+        "comprehension"
+      ],
+      "personal": false,
+      "bytes": 3715,
+      "sha256": "74f557ef5c800976c4a485269a95cadaa1a0b1f8ba69183cb577982c867900a5"
     },
     {
       "path": "learn/revival/01-choose-what-to-revive.md",
