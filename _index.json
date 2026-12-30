@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 471,
+  "total_entries": 473,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -367,8 +367,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 11087,
-      "sha256": "abdb651917e4973a93a8870f0a755dfc2db09ccb959352d269836e55ad7c736b"
+      "bytes": 11311,
+      "sha256": "f16831682f94cb9b85427d58bc3a4f3cd562085a1e11462a2f2b52b20745d7b5"
     },
     {
       "path": "elements/acids-and-alkalis-basics.md",
@@ -536,6 +536,20 @@
       "personal": false,
       "bytes": 1788,
       "sha256": "6b6d5a48f414ddac68fd81e2c9b6f90da395a3966820b626a491b50f0c9002fb"
+    },
+    {
+      "path": "elements/bohrium.md",
+      "uid": "",
+      "title": "Bohrium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 1833,
+      "sha256": "9212aaa7844629f9a85b041efec892cb234ba8d46814c41c1fcb80328054c268"
     },
     {
       "path": "elements/boron.md",
@@ -1405,6 +1419,20 @@
       "personal": false,
       "bytes": 2075,
       "sha256": "7a71682868ee2761f60070c122554e49fb6b9ad036d3baa2443388610f04c355"
+    },
+    {
+      "path": "elements/seaborgium.md",
+      "uid": "",
+      "title": "Seaborgium",
+      "tags": [
+        "knowledge",
+        "elements",
+        "metals",
+        "radioactive"
+      ],
+      "personal": false,
+      "bytes": 1908,
+      "sha256": "f3b9c9b647cabaa4dbb4a90096f8925c108df0b0122d5edce8d622a11b2e5df1"
     },
     {
       "path": "elements/selenium.md",

@@ -281,6 +281,12 @@ groups do, and the everyday chemistry that follows.
 - [Dubnium](dubnium.md) — element 105,
   Dubna namesake, group 5 below tantalum,
   name settled 1997.
+- [Seaborgium](seaborgium.md) — element
+  106, Seaborg namesake, group 6 below
+  tungsten, named while he lived.
+- [Bohrium](bohrium.md) — element 107,
+  Bohr namesake, group 7 below rhenium,
+  cold fusion at Darmstadt.
 
 Cross-links: [General Knowledge](../general/README.md) for
 chemistry among the sciences, [Medical](../medical/README.md)
