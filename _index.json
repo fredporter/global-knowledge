@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "canon_version": "0.1.0-dev",
-  "total_entries": 490,
+  "total_entries": 492,
   "documents": [
     {
       "path": "CHANGELOG.md",
@@ -2697,8 +2697,8 @@
         "index"
       ],
       "personal": false,
-      "bytes": 1203,
-      "sha256": "8096a1bcc4a83e1a0e20729ffc0e9eaa1c3311ecc540a6303f8b41fba94c0e64"
+      "bytes": 1353,
+      "sha256": "7ae98d979a05626e218378c00318151991a7a4871ed178c7b637af64d2ca9ada"
     },
     {
       "path": "learn/deliberate-practice-and-feedback-basics.md",
@@ -2714,6 +2714,21 @@
       "personal": false,
       "bytes": 4410,
       "sha256": "56a1e510418674300e92d0023e00822ff92e7d4b451c8cd8e7d03be856888c64"
+    },
+    {
+      "path": "learn/error-log-and-review-basics.md",
+      "uid": "",
+      "title": "Error log and review basics",
+      "tags": [
+        "knowledge",
+        "learn",
+        "errors",
+        "review",
+        "feedback"
+      ],
+      "personal": false,
+      "bytes": 3519,
+      "sha256": "e8bea233ffb63c972e23c0a611c91e8a3a8112551a4cf50c80efde472de31167"
     },
     {
       "path": "learn/note-taking-and-summarising-basics.md",
@@ -2869,6 +2884,21 @@
       "personal": false,
       "bytes": 3934,
       "sha256": "9f3cee5a65758ecc20d97a34f27bfbb9802f15b38789c92971ea0212787e2fdc"
+    },
+    {
+      "path": "learn/worked-examples-and-scaffolding-basics.md",
+      "uid": "",
+      "title": "Worked examples and scaffolding basics",
+      "tags": [
+        "knowledge",
+        "learn",
+        "examples",
+        "scaffolding",
+        "teaching"
+      ],
+      "personal": false,
+      "bytes": 3420,
+      "sha256": "6217e5c5ba22f24574b54b80ffb6ebe5299f8d9e6b676765efc21bec24df9334"
     },
     {
       "path": "making/README.md",

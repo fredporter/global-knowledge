@@ -23,6 +23,8 @@ Learn — revival and learning pathways that turn library entries into practice.
 - [Deliberate practice and feedback basics](deliberate-practice-and-feedback-basics.md)
 - [Reading for understanding basics](reading-for-understanding-basics.md)
 - [Problem-solving basics](problem-solving-basics.md)
+- [Error log and review basics](error-log-and-review-basics.md)
+- [Worked examples and scaffolding basics](worked-examples-and-scaffolding-basics.md)
 
 ## Related
 
