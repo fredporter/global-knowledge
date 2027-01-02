@@ -1,0 +1,144 @@
+{
+  "schema": "udos.knowledge.catalogue/1",
+  "pack_count": 8,
+  "packs_digest": "23ef9f179f4e80bf5e01fde656db33875e8862072ad4f45b3d52f38a8460a171",
+  "packs": [
+    {
+      "slug": "core",
+      "title": "Core",
+      "version": "0.1.0",
+      "path": "packs/core",
+      "file_count": 8,
+      "size_bytes": 13094,
+      "files_digest": "ded494c77d17546bf3b3f5c6023722fd6529d87e29410978874a7f18c7beba7a",
+      "licence": "MIT",
+      "rights": "cleared-canon",
+      "dependencies": [],
+      "audiences": [
+        "marksmith",
+        "macro",
+        "ucode",
+        "sonic",
+        "offline-usb"
+      ]
+    },
+    {
+      "slug": "survival-offline",
+      "title": "Survival & Offline",
+      "version": "0.1.0",
+      "path": "packs/survival-offline",
+      "file_count": 174,
+      "size_bytes": 1668029,
+      "files_digest": "c69c749a56e54422acb0881097e51d3960e1da19a0a08aadac202ec17fd37b23",
+      "licence": "MIT",
+      "rights": "cleared-canon",
+      "dependencies": [],
+      "audiences": [
+        "offline-usb",
+        "marksmith",
+        "macro"
+      ]
+    },
+    {
+      "slug": "food-cooking",
+      "title": "Food & Cooking",
+      "version": "0.1.0",
+      "path": "packs/food-cooking",
+      "file_count": 28,
+      "size_bytes": 235083,
+      "files_digest": "9e1d1eb530c706f450e90cf75d2a9ab7f93bd506c3e38fb0bc4bf0ad4ff362d8",
+      "licence": "MIT",
+      "rights": "cleared-canon",
+      "dependencies": [],
+      "audiences": [
+        "marksmith",
+        "macro",
+        "offline-usb"
+      ]
+    },
+    {
+      "slug": "making-home",
+      "title": "Making & Home",
+      "version": "0.1.0",
+      "path": "packs/making-home",
+      "file_count": 37,
+      "size_bytes": 261252,
+      "files_digest": "859610379b1b9ea1771079786652ee93ace16100aa5fc8aecd0751be322c739e",
+      "licence": "MIT",
+      "rights": "cleared-canon",
+      "dependencies": [],
+      "audiences": [
+        "marksmith",
+        "macro"
+      ]
+    },
+    {
+      "slug": "general-knowledge",
+      "title": "General Knowledge",
+      "version": "0.1.0",
+      "path": "packs/general-knowledge",
+      "file_count": 99,
+      "size_bytes": 499281,
+      "files_digest": "0212a87ac2adfb7a5c1cf9a6fa6bbdbe19a6e8aa77e682293aee065c55cb5904",
+      "licence": "MIT",
+      "rights": "cleared-canon",
+      "dependencies": [],
+      "audiences": [
+        "marksmith",
+        "macro",
+        "ucode"
+      ]
+    },
+    {
+      "slug": "science-elements",
+      "title": "Science / Elements",
+      "version": "0.1.0",
+      "path": "packs/science-elements",
+      "file_count": 114,
+      "size_bytes": 335878,
+      "files_digest": "397c9022158725438a0d44305f57aedf5a79d92018d53beb9450457efd3f5994",
+      "licence": "MIT",
+      "rights": "cleared-canon",
+      "dependencies": [],
+      "audiences": [
+        "marksmith",
+        "macro",
+        "ucode",
+        "offline-usb"
+      ]
+    },
+    {
+      "slug": "ucode-teletext",
+      "title": "uCode & Teletext",
+      "version": "0.1.0",
+      "path": "packs/ucode-teletext",
+      "file_count": 30,
+      "size_bytes": 74191,
+      "files_digest": "59cf9cb4b2ce4b7b0897fdf1310b5e5799d158b0c89a8805f870846e89dc284e",
+      "licence": "MIT",
+      "rights": "cleared-canon",
+      "dependencies": [],
+      "audiences": [
+        "ucode",
+        "marksmith"
+      ]
+    },
+    {
+      "slug": "sonic-engineering",
+      "title": "Sonic / Engineering",
+      "version": "0.1.0",
+      "path": "packs/sonic-engineering",
+      "file_count": 61,
+      "size_bytes": 328329,
+      "files_digest": "0fd42a72b54498cf82e7aac46c542e9939aab0349e3eaac2f9e4e5b99125995c",
+      "licence": "MIT",
+      "rights": "cleared-canon",
+      "dependencies": [],
+      "audiences": [
+        "sonic",
+        "marksmith",
+        "offline-usb"
+      ]
+    }
+  ]
+}

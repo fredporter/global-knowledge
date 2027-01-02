@@ -1,0 +1,592 @@
+{
+  "schema": "udos.knowledge.pack/1",
+  "slug": "science-elements",
+  "title": "Science / Elements",
+  "summary": "Periodic table and everyday chemistry.",
+  "version": "0.1.0",
+  "licence": "MIT",
+  "rights": "cleared-canon",
+  "personal": false,
+  "dependencies": [],
+  "audiences": [
+    "marksmith",
+    "macro",
+    "ucode",
+    "offline-usb"
+  ],
+  "file_count": 114,
+  "size_bytes": 335878,
+  "files_digest": "397c9022158725438a0d44305f57aedf5a79d92018d53beb9450457efd3f5994",
+  "files": [
+    {
+      "path": "CONTRACT.md",
+      "bytes": 1310,
+      "sha256": "a76dad5097b3f4a60f9966d32e6607aba9fb7814334206bdd8208064cd4f5295"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1068,
+      "sha256": "a52219b3d9969441326565944165a5ffca33ea869150f128ba24131bc0202055"
+    },
+    {
+      "path": "README.md",
+      "bytes": 424,
+      "sha256": "27182afe6e4e68bf04706cdf341bfa10ae80c2c30c8a6adfe7e58b888bfbb743"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 6,
+      "sha256": "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67"
+    },
+    {
+      "path": "_index.json",
+      "bytes": 36424,
+      "sha256": "566f02eea0272d967f49821e84fa1a218e3d46fac0e665e1396a91076a58b004"
+    },
+    {
+      "path": "elements/README.md",
+      "bytes": 12686,
+      "sha256": "aed5e718008432dd68a707c0d908326274ea33aab76c7d7b3c3886c15af045cf"
+    },
+    {
+      "path": "elements/acids-and-alkalis-basics.md",
+      "bytes": 4801,
+      "sha256": "28d96715b7644729f87d89b383d2330d2aa608d2d1699f7e17b139bc59efb0f7"
+    },
+    {
+      "path": "elements/actinium.md",
+      "bytes": 2725,
+      "sha256": "38270947f8e7b6273f7f47dcb27a45c625bade44223e25cefe3fd28b5a925cfd"
+    },
+    {
+      "path": "elements/aluminium.md",
+      "bytes": 4459,
+      "sha256": "7b19f663d55f7c8fb709009d6d26eae02701cb3fac50a46613c6e1bbc79fcbaa"
+    },
+    {
+      "path": "elements/americium.md",
+      "bytes": 2597,
+      "sha256": "edc6eee92a6d0a639a6984e523a6ac4aa1de1ef6f7de094dc3f57100f4ea1e21"
+    },
+    {
+      "path": "elements/antimony.md",
+      "bytes": 1952,
+      "sha256": "e485fad091f528264dcad010497a7637551a8a44293b4ed4a3c3b8b11c393cb9"
+    },
+    {
+      "path": "elements/argon.md",
+      "bytes": 2224,
+      "sha256": "f7aee64dc2a495a96d344c2995caab32f5fbe9c06a3dbbf3e39bcee3ced513f4"
+    },
+    {
+      "path": "elements/arsenic.md",
+      "bytes": 1937,
+      "sha256": "50fc806408d5941124cd5153826fc71b324251b14f4449d42542aae40792e006"
+    },
+    {
+      "path": "elements/astatine.md",
+      "bytes": 2587,
+      "sha256": "bb96d8ecdcf2deb8bec5514b4a3d42563350b576fc1b5a95a6b9ba31c57f1151"
+    },
+    {
+      "path": "elements/barium.md",
+      "bytes": 2456,
+      "sha256": "a7045de0caa75546c4b00a10c55bbfe0c19023f57f4b49ca9b0f06a317c38f2e"
+    },
+    {
+      "path": "elements/berkelium.md",
+      "bytes": 2354,
+      "sha256": "02c72fc1e9355df9f7644a75191333297627fff5167ab8a3b2615042567f2266"
+    },
+    {
+      "path": "elements/beryllium.md",
+      "bytes": 1880,
+      "sha256": "1ecd1c31bc1d666f233cab8c90c6910e53f0cdedc985861b4b77f0b83b70a347"
+    },
+    {
+      "path": "elements/bismuth.md",
+      "bytes": 1788,
+      "sha256": "6b6d5a48f414ddac68fd81e2c9b6f90da395a3966820b626a491b50f0c9002fb"
+    },
+    {
+      "path": "elements/bohrium.md",
+      "bytes": 1833,
+      "sha256": "9212aaa7844629f9a85b041efec892cb234ba8d46814c41c1fcb80328054c268"
+    },
+    {
+      "path": "elements/boron.md",
+      "bytes": 2726,
+      "sha256": "f6a1fbda8d966ce9deab9099bd492948021387b519d17f62780c1c0bdf02cb77"
+    },
+    {
+      "path": "elements/bromine.md",
+      "bytes": 1954,
+      "sha256": "ffdeca6c4f11954b4337b797aac30a9e1356108ca2dc590f8a11f1441af1741e"
+    },
+    {
+      "path": "elements/cadmium.md",
+      "bytes": 2470,
+      "sha256": "421d6e7a1823019f40497c45450a29037d1c4a703e0a4b78e3557dfea91c986b"
+    },
+    {
+      "path": "elements/caesium.md",
+      "bytes": 2793,
+      "sha256": "d28d4a8cf4d955cf212c2c67f7192297bcfa003a0e680d7e3520f0d21fb3af55"
+    },
+    {
+      "path": "elements/calcium.md",
+      "bytes": 2753,
+      "sha256": "7d6958ddbdb7839b1f0937422240abeefbc97a75656bd757cd78baf598cfd993"
+    },
+    {
+      "path": "elements/californium.md",
+      "bytes": 2518,
+      "sha256": "75a2def9363a5c301f2af98c8f37ac9a951659d72df3fa3ba3bc6b03d22ba507"
+    },
+    {
+      "path": "elements/carbon.md",
+      "bytes": 4169,
+      "sha256": "da9102d178eedd5d4b3e7900900f68d8a001a7eb68a287f112d155daa8ad21b6"
+    },
+    {
+      "path": "elements/catalog.json",
+      "bytes": 3648,
+      "sha256": "955d94749b47802168410d87c2084a21c4858b36779d68ed65ce17018469c1be"
+    },
+    {
+      "path": "elements/chlorine.md",
+      "bytes": 2823,
+      "sha256": "ba401dcf6c0b73e5bc00e5bcef4bcc18e1801bf5baf520e21e0c9034b80c3ba9"
+    },
+    {
+      "path": "elements/chromium.md",
+      "bytes": 4042,
+      "sha256": "f13495a15f488fdbb53e887f61bf28f62a8349e6cb899904f8d5f95ce2e51cc7"
+    },
+    {
+      "path": "elements/cobalt.md",
+      "bytes": 4285,
+      "sha256": "00e59cc90f855af3a5158f031a284e608bfd2e6628731bc2d6cf5e34ac1e4b50"
+    },
+    {
+      "path": "elements/copernicium.md",
+      "bytes": 1756,
+      "sha256": "796b44e817583591c485fe96b6960c591092886feaac36cc238e5efca860ab5c"
+    },
+    {
+      "path": "elements/copper.md",
+      "bytes": 3946,
+      "sha256": "62586aa1a7a2142721da96bff089d733c191c0536df4627d21001058829cc85f"
+    },
+    {
+      "path": "elements/curium.md",
+      "bytes": 2536,
+      "sha256": "cce24806756fd7ca59f5950bd19c190c0168bf62eb7f3edfcb7c4e28742562c6"
+    },
+    {
+      "path": "elements/darmstadtium.md",
+      "bytes": 1836,
+      "sha256": "5a6ad4a5bdf4fc41102033de92e96e0870b40d901bcdbd1955b95b5c30f7bf91"
+    },
+    {
+      "path": "elements/dubnium.md",
+      "bytes": 1797,
+      "sha256": "1408dd359fb6b7d1c45f1fb7c279436bb7d9878c8df2012c090802681817cb2d"
+    },
+    {
+      "path": "elements/einsteinium.md",
+      "bytes": 2356,
+      "sha256": "971ba21850adbd17b9e0eda1bc2508ff1aeed4f5d7d7ea34546c92bc3e102de7"
+    },
+    {
+      "path": "elements/element-groups-and-everyday-chemistry.md",
+      "bytes": 4304,
+      "sha256": "15eb0179e7b4758b2ca4a37da0601c2a7fbe4e6c897f18934394d9ec98bed6bd"
+    },
+    {
+      "path": "elements/fermium.md",
+      "bytes": 2159,
+      "sha256": "9b7029b0c5b876bf02ee6f27782df95c2cd78a0c0d7bc3d72fff166217a460a8"
+    },
+    {
+      "path": "elements/flerovium.md",
+      "bytes": 1796,
+      "sha256": "8a7145fc34270edf3963add0b60674de76ddca7fe65902321b4b34529c48efb9"
+    },
+    {
+      "path": "elements/fluorine.md",
+      "bytes": 2545,
+      "sha256": "1497f51f9cad9876d8217c4663e089540155883568725ebc8926b8eb719b43dd"
+    },
+    {
+      "path": "elements/francium.md",
+      "bytes": 1940,
+      "sha256": "e4542a5648d1c213b3e847b0d9809e5a515032bf63d3f0e98b92bb225ed682c0"
+    },
+    {
+      "path": "elements/gallium.md",
+      "bytes": 2324,
+      "sha256": "f3bdffbe2edfd43b9e25f7a2d56d67dcc002b26d8e844e89b3e1de8567fdb44a"
+    },
+    {
+      "path": "elements/germanium.md",
+      "bytes": 1799,
+      "sha256": "d77f7fc001c2f7fc7f9c441bc4944f0f7ce4edfb3a43dd637bf3fa443061fa7a"
+    },
+    {
+      "path": "elements/gold.md",
+      "bytes": 4016,
+      "sha256": "292ff7e4415ccf8d54237c2755cfceed1059a11f3f1be4acb8b8afecba732e74"
+    },
+    {
+      "path": "elements/hafnium.md",
+      "bytes": 2441,
+      "sha256": "f41275a317656bb1b769cd7613084b5f9ec5b6506ba2a1d31c72569355646f45"
+    },
+    {
+      "path": "elements/hassium.md",
+      "bytes": 1934,
+      "sha256": "aa69d599724520acd39c2afe9b7a6dce1b7178b80842121f0294e1310ffc0282"
+    },
+    {
+      "path": "elements/helium.md",
+      "bytes": 2699,
+      "sha256": "e86677cd44557d39fa67ebc8d63a06737c0eab2dad154bd14b838c36c6ddd195"
+    },
+    {
+      "path": "elements/hydrogen.md",
+      "bytes": 2715,
+      "sha256": "b913a3a597e17d8ce2bcfca0e5507c60299635a4e64f68ebd6ae7c5f7fc20c82"
+    },
+    {
+      "path": "elements/indium.md",
+      "bytes": 2253,
+      "sha256": "c8f9a256112c6deab6d2b702a8cc19af1691f1edbf87d8448a400993fa2810ee"
+    },
+    {
+      "path": "elements/iodine.md",
+      "bytes": 2528,
+      "sha256": "34df4ddf016b9cb2eabeed49b544b02c941acd9cdd716418d82e7f398cedd120"
+    },
+    {
+      "path": "elements/iridium.md",
+      "bytes": 2003,
+      "sha256": "200ee350bb9030e6922778405edd081de157cd31cc945b7864e73299f0f12400"
+    },
+    {
+      "path": "elements/iron.md",
+      "bytes": 3727,
+      "sha256": "076cd435f0e0f0ccaf1e7f7a27820f5a6a693f63fdddcfaf99d62c9972e3301a"
+    },
+    {
+      "path": "elements/isotopes-and-radioactivity-basics.md",
+      "bytes": 5110,
+      "sha256": "ab5f1d7225ecf4855d2abf8fd791f16e1a76a6078db1a37319c0f2317059d7ae"
+    },
+    {
+      "path": "elements/krypton.md",
+      "bytes": 2273,
+      "sha256": "59a3c622ea5e6c6dea768eeeda15f665f803cc7185c0ce483596f377cb08b044"
+    },
+    {
+      "path": "elements/lawrencium.md",
+      "bytes": 1947,
+      "sha256": "1860595873081181f21de6e1fdc11d26821c64099a4fef68872a52cde30a2cc8"
+    },
+    {
+      "path": "elements/lead.md",
+      "bytes": 4477,
+      "sha256": "3bd073bb7838ba61655fa352b9af0a2c16a2d8e1c77f046773843ec96ba53a30"
+    },
+    {
+      "path": "elements/lithium.md",
+      "bytes": 2576,
+      "sha256": "07a8b3db4679335af31d0cb249a1b1643e6408d7442faf6fd23da1fec5dcb9b5"
+    },
+    {
+      "path": "elements/livermorium.md",
+      "bytes": 1648,
+      "sha256": "7118fcb885ed7cb3cf8051e69ade5ea80527a31e294fb97e5e7de689c58c9704"
+    },
+    {
+      "path": "elements/magnesium.md",
+      "bytes": 2398,
+      "sha256": "5e2bdf5a5f284c493b83551de306aa234189c1bb31fd1f61b8e0fbe87f64cce1"
+    },
+    {
+      "path": "elements/manganese.md",
+      "bytes": 3713,
+      "sha256": "c5785fdbb1e44ac86294ddd252b54d2bd44639e412564cf634a0cc6eb92ee6ca"
+    },
+    {
+      "path": "elements/meitnerium.md",
+      "bytes": 1876,
+      "sha256": "a6f9cfb878ba8f6b6c406740f4140e8ac9a625e06726fb3349660ea6a41927eb"
+    },
+    {
+      "path": "elements/mendelevium.md",
+      "bytes": 2053,
+      "sha256": "04823e3101f170e527ec89f621003e30d1e7ba793726820123b06baf9cf5786a"
+    },
+    {
+      "path": "elements/mercury.md",
+      "bytes": 3925,
+      "sha256": "5ef27ab7ef37423311cbac98f43d220951542042822a095ce66adaa9d38e38cd"
+    },
+    {
+      "path": "elements/molybdenum.md",
+      "bytes": 2205,
+      "sha256": "356494a32704ddf681b5670c70fc4f96f59dd48e91c40dccb5443252ef626ce8"
+    },
+    {
+      "path": "elements/moscovium.md",
+      "bytes": 1600,
+      "sha256": "948fe39d5c0bbb579e0684a3e7108f24fc9145c90f7f7301f5e06234c7f0a88f"
+    },
+    {
+      "path": "elements/neon.md",
+      "bytes": 2270,
+      "sha256": "ce8bb2de9c529c67f0fbc3833881a09efde3cfa2062a884765e52429a8cb57ac"
+    },
+    {
+      "path": "elements/neptunium.md",
+      "bytes": 2732,
+      "sha256": "c6930d9bf1cf176d6fbaf31f83c7bc0f530fbb7950e9bda7a97c72339c77daba"
+    },
+    {
+      "path": "elements/nickel.md",
+      "bytes": 3898,
+      "sha256": "ecb1d7761b83243983d3c47ead918551c2c981a8204c8ef0b47553d8b73627f2"
+    },
+    {
+      "path": "elements/nihonium.md",
+      "bytes": 1744,
+      "sha256": "c9757f30f9a509a9ebfe55877ec1a871ed3acfd38b18c069a5c23265f3de0d00"
+    },
+    {
+      "path": "elements/niobium.md",
+      "bytes": 2263,
+      "sha256": "bb7a2a7b7111f85bc854f11760fd584ec4d46503098808ca625559f6068c11a2"
+    },
+    {
+      "path": "elements/nitrogen.md",
+      "bytes": 3338,
+      "sha256": "c9a515ce75ab8d96707dbb3c6993b7fbccf5caf11e033b5f08f9d38cb30b7054"
+    },
+    {
+      "path": "elements/nobelium.md",
+      "bytes": 1917,
+      "sha256": "8ede47ee93126c418ad0eeefed6fbfd6b137241ebc8dfdae569e2422c68ed851"
+    },
+    {
+      "path": "elements/oganesson.md",
+      "bytes": 1749,
+      "sha256": "2a710326a9eb7c919625590beb923353550f0f8751bcabf4748f96be02cc4ac4"
+    },
+    {
+      "path": "elements/osmium.md",
+      "bytes": 1931,
+      "sha256": "b57b72c9ac00a3b5eae5cd0068516abb070a3948cef9d152dfb96332d7cb5f1a"
+    },
+    {
+      "path": "elements/oxygen.md",
+      "bytes": 3237,
+      "sha256": "bd3db7364d5a3190f2ad42140e6a8eb4ef8bfe531838f500114497f0caf3f4d6"
+    },
+    {
+      "path": "elements/palladium.md",
+      "bytes": 1994,
+      "sha256": "a804c9d77733c2b6d0ed8af227d859dab2f47db5ec8fc467521d46d40769c4e8"
+    },
+    {
+      "path": "elements/periodic-table-basics.md",
+      "bytes": 3954,
+      "sha256": "71a4dc6518be0887710cb25eda4e63a93a75e11f15874cd9137fa0f18bedf6b8"
+    },
+    {
+      "path": "elements/phosphorus.md",
+      "bytes": 2337,
+      "sha256": "de4c23186bf7da54e66f497c00b107c99812ad56a68e26419b77277215bba752"
+    },
+    {
+      "path": "elements/platinum.md",
+      "bytes": 1873,
+      "sha256": "b0b9c0627667decf9e0582a82074860da90447d7552e5dd69c218dfad1207cd2"
+    },
+    {
+      "path": "elements/plutonium.md",
+      "bytes": 2454,
+      "sha256": "a7c09e2c7f5068b5cba8488e18be049e87aa89667b651a2b0b5020d07056ee91"
+    },
+    {
+      "path": "elements/polonium.md",
+      "bytes": 2485,
+      "sha256": "4752ed50a5894954629af226c9a9b7893de53077ffff52063c4965406b596c5a"
+    },
+    {
+      "path": "elements/potassium.md",
+      "bytes": 3201,
+      "sha256": "274e78e864cc2ad8e7c3bd48d05d9fb7b3287c9aa545bde4dc36c113f884e151"
+    },
+    {
+      "path": "elements/protactinium.md",
+      "bytes": 2788,
+      "sha256": "4b5774ace8749c7ee6af946cb2f757dc777735be6c5d31e7d7786e5ee9a15da5"
+    },
+    {
+      "path": "elements/radium.md",
+      "bytes": 2147,
+      "sha256": "40a979edb467e6da9e0d80d5329208713f09d76e7a7e486e9a710705ad8ad3bb"
+    },
+    {
+      "path": "elements/radon.md",
+      "bytes": 2037,
+      "sha256": "36607b52e32c968a7426732e15063548a6c2d113d29a97e527cd3ee3823d5b57"
+    },
+    {
+      "path": "elements/rhenium.md",
+      "bytes": 1770,
+      "sha256": "d916e0e23b9f5b5543568681d6e4957919b61091f857f492c8d36efd52480d10"
+    },
+    {
+      "path": "elements/rhodium.md",
+      "bytes": 1764,
+      "sha256": "06fd8490db30fa099056ef5c7af3e4853f3ef4142f2ca19e0ce0a17c850c0a0e"
+    },
+    {
+      "path": "elements/roentgenium.md",
+      "bytes": 1743,
+      "sha256": "50e02e83a2eeac42590daab32d53eba4140a6a15db764fa27f057ff80d925191"
+    },
+    {
+      "path": "elements/rubidium.md",
+      "bytes": 2645,
+      "sha256": "e4ccc4eeb04b2d66aa282dcbaf9bead262672aef0c7df80bdfddf1eeb9bdd9b3"
+    },
+    {
+      "path": "elements/ruthenium.md",
+      "bytes": 1878,
+      "sha256": "2ff9e7b4814345f3328148f92ece2f6e6b1e942ddbf0808981b8a4f4a96717a2"
+    },
+    {
+      "path": "elements/rutherfordium.md",
+      "bytes": 1805,
+      "sha256": "0b6419bb14b1e2e3ee05abc800c925fb831cd156261184eecf3504c5943a9595"
+    },
+    {
+      "path": "elements/scandium.md",
+      "bytes": 2075,
+      "sha256": "7a71682868ee2761f60070c122554e49fb6b9ad036d3baa2443388610f04c355"
+    },
+    {
+      "path": "elements/seaborgium.md",
+      "bytes": 1908,
+      "sha256": "f3b9c9b647cabaa4dbb4a90096f8925c108df0b0122d5edce8d622a11b2e5df1"
+    },
+    {
+      "path": "elements/selenium.md",
+      "bytes": 2702,
+      "sha256": "f62241d85b215738a98163ee9e4646d7687233a9c7c52d1d51576207fbbc87eb"
+    },
+    {
+      "path": "elements/silicon.md",
+      "bytes": 3859,
+      "sha256": "4c7e196c6e75e77bcb43a681d14622422a57e4962154e7e1a0fa6bae16f91d73"
+    },
+    {
+      "path": "elements/silver.md",
+      "bytes": 3975,
+      "sha256": "a4174bf2e0310e7c70d1be58f459c04622de2e8b74130b62c34d546b3972d947"
+    },
+    {
+      "path": "elements/sodium.md",
+      "bytes": 2744,
+      "sha256": "09075bb37ad70f7b0a1743c4abcf9c60618e736a148f0d95bcca2f53315e2fcc"
+    },
+    {
+      "path": "elements/strontium.md",
+      "bytes": 2606,
+      "sha256": "71495349e71c694932fffc28eff0cca255cbecc638efd0ee34eeac32cdf68141"
+    },
+    {
+      "path": "elements/sulfur.md",
+      "bytes": 2506,
+      "sha256": "f4298c15fc87822fa31cfa0a67258e7001533ff5b0db22e4e6d8c5b9e5aba974"
+    },
+    {
+      "path": "elements/tantalum.md",
+      "bytes": 2196,
+      "sha256": "ab20b5cb6134cf161927d49c6c734222ae5df4d9d52d7e28cee8482852dac6b3"
+    },
+    {
+      "path": "elements/technetium.md",
+      "bytes": 2460,
+      "sha256": "dfeb34e7aeaa597957231c090917e44177e70e5ac8213d92cb9354c08494ed8a"
+    },
+    {
+      "path": "elements/tellurium.md",
+      "bytes": 2735,
+      "sha256": "3f92b506af4e135ee24e3451c30f8426c420e67820e650cee55cb483aea76218"
+    },
+    {
+      "path": "elements/tennessine.md",
+      "bytes": 1599,
+      "sha256": "aeb75fe9dd1b29d9cac26ffa333e771f2111e4a3e023d1d750264ccc37fc35f4"
+    },
+    {
+      "path": "elements/thallium.md",
+      "bytes": 2357,
+      "sha256": "62bdc90e9c5fe342f51ad7d7e315f65c1357215e2444063e1336be2cc792931e"
+    },
+    {
+      "path": "elements/thorium.md",
+      "bytes": 3029,
+      "sha256": "fc563bb5c690724b6bbccf3377beb1869233adf7b0d670933950ce8bcf985970"
+    },
+    {
+      "path": "elements/tin.md",
+      "bytes": 4415,
+      "sha256": "98f5054c23cd33169ad9d988af033fbb85cb546fde1b3819fe25be01964f629c"
+    },
+    {
+      "path": "elements/titanium.md",
+      "bytes": 3718,
+      "sha256": "fe3a4e09873c5cacbc39f7b454995e1c5e0ea28875d220d9814831006eeb7ad3"
+    },
+    {
+      "path": "elements/tungsten.md",
+      "bytes": 2042,
+      "sha256": "a18b2fa929cbd8a983101b8474790c92eb67b6e75553b18f583ca8723d65c327"
+    },
+    {
+      "path": "elements/uranium.md",
+      "bytes": 2164,
+      "sha256": "5e31e21648480e559d75fcbd70c7d93b5c2baa1369433738237f5b562eb8875a"
+    },
+    {
+      "path": "elements/vanadium.md",
+      "bytes": 2852,
+      "sha256": "5fde8cb6ffb0c5900d32fae933f81b77018b9f73244e61d58586c20f206f699d"
+    },
+    {
+      "path": "elements/xenon.md",
+      "bytes": 2220,
+      "sha256": "453ef05b972452d6dedf71fb03eb42060e3faba9988a89a090ebba10bb2b1bae"
+    },
+    {
+      "path": "elements/yttrium.md",
+      "bytes": 1902,
+      "sha256": "d7dc99455e92ae09bf933b29d183a463d25048b11875a82553fe231b85922ea6"
+    },
+    {
+      "path": "elements/zinc.md",
+      "bytes": 4488,
+      "sha256": "6fd85c754498b971cfdea25315f8a8efbe09428ffd2c40fcc715ffba3be1ee4c"
+    },
+    {
+      "path": "elements/zirconium.md",
+      "bytes": 2469,
+      "sha256": "8444361afd8d3ef7d30c98d8897daabbcb4ee8473dee70836210364dd3d8ad4e"
+    }
+  ]
+}

@@ -1,0 +1,1280 @@
+{
+  "schema_version": 1,
+  "slug": "general-knowledge",
+  "title": "General Knowledge",
+  "version": "0.1.0",
+  "total_entries": 93,
+  "documents": [
+    {
+      "path": "CONTRACT.md",
+      "uid": "",
+      "title": "Knowledge pack module contract",
+      "tags": [
+        "knowledge",
+        "packs",
+        "contract"
+      ],
+      "personal": false,
+      "bytes": 1310,
+      "sha256": "a76dad5097b3f4a60f9966d32e6607aba9fb7814334206bdd8208064cd4f5295"
+    },
+    {
+      "path": "README.md",
+      "uid": "",
+      "title": "General Knowledge",
+      "tags": [
+        "knowledge",
+        "packs",
+        "general-knowledge"
+      ],
+      "personal": false,
+      "bytes": 640,
+      "sha256": "849717ff059e0380cf29ebd470ae5bdb6f738cc905992dace5bbe924321eeb10"
+    },
+    {
+      "path": "UPLACE-GEOGRAPHY-STANDARD.md",
+      "uid": "",
+      "title": "uPlace geography standard",
+      "tags": [
+        "knowledge",
+        "standards",
+        "places",
+        "uplace"
+      ],
+      "personal": false,
+      "bytes": 1336,
+      "sha256": "bcb345fbe01c76b09a442f4bb1034c986b32132d133ce49937db9a5a78d91756"
+    },
+    {
+      "path": "general/README.md",
+      "uid": "",
+      "title": "General Knowledge",
+      "tags": [
+        "knowledge",
+        "general",
+        "index"
+      ],
+      "personal": false,
+      "bytes": 1311,
+      "sha256": "bc8791fdbd11c8fef3b61bca834c849d9e626bbc1f8539d24b528744fa2d2734"
+    },
+    {
+      "path": "general/arts-and-culture.md",
+      "uid": "",
+      "title": "Arts And Culture",
+      "tags": [
+        "knowledge",
+        "general",
+        "arts-and-culture"
+      ],
+      "personal": false,
+      "bytes": 6176,
+      "sha256": "e293ea818e96af4fe46b85e4927bba44bcede88e909eaf3a77de83a851528667"
+    },
+    {
+      "path": "general/earth-and-space.md",
+      "uid": "",
+      "title": "Earth And Space",
+      "tags": [
+        "knowledge",
+        "general",
+        "earth-and-space"
+      ],
+      "personal": false,
+      "bytes": 5572,
+      "sha256": "d03a4fb13b1e69995059d701b9fff65eb4d3e97ff4ba0b320ac0d1af5c1b2ff4"
+    },
+    {
+      "path": "general/history.md",
+      "uid": "",
+      "title": "History",
+      "tags": [
+        "knowledge",
+        "general",
+        "history"
+      ],
+      "personal": false,
+      "bytes": 5477,
+      "sha256": "9431c3bc2ac4e2eeea7781aa058f47b410ac7cbc77f6089942c5cd55c508e3b5"
+    },
+    {
+      "path": "general/human-body.md",
+      "uid": "",
+      "title": "Human Body",
+      "tags": [
+        "knowledge",
+        "general",
+        "human-body"
+      ],
+      "personal": false,
+      "bytes": 5836,
+      "sha256": "7f34ec70fce028bf987c90e81943276ee18ddefc94d8ffb6e82f4ffaa7736fd9"
+    },
+    {
+      "path": "general/inventions-and-technology.md",
+      "uid": "",
+      "title": "Inventions And Technology",
+      "tags": [
+        "knowledge",
+        "general",
+        "inventions-and-technology"
+      ],
+      "personal": false,
+      "bytes": 5222,
+      "sha256": "5ed6c79d35b86f31fae3140c5a51441aef905bf66857e20e7e2da7db63039ee6"
+    },
+    {
+      "path": "general/language-and-literature.md",
+      "uid": "",
+      "title": "Language And Literature",
+      "tags": [
+        "knowledge",
+        "general",
+        "language-and-literature"
+      ],
+      "personal": false,
+      "bytes": 6757,
+      "sha256": "7d8a109cd6975a87a31e266cca013437207360babe6dd8c21d8eedbae60bdcda"
+    },
+    {
+      "path": "general/mathematics.md",
+      "uid": "",
+      "title": "Mathematics",
+      "tags": [
+        "knowledge",
+        "general",
+        "mathematics"
+      ],
+      "personal": false,
+      "bytes": 5990,
+      "sha256": "85173a5e595c532fc5bae92a807ea5375bdacb8824e8db5c6c06ec353f97a7b8"
+    },
+    {
+      "path": "general/science.md",
+      "uid": "",
+      "title": "Science",
+      "tags": [
+        "knowledge",
+        "general",
+        "science"
+      ],
+      "personal": false,
+      "bytes": 5573,
+      "sha256": "441a3ff7fbadbd78caef9b20705ac267d48f527b81d2802e2cee2fa2c8cc1a1c"
+    },
+    {
+      "path": "learn/README.md",
+      "uid": "",
+      "title": "Learn",
+      "tags": [
+        "knowledge",
+        "learn",
+        "index"
+      ],
+      "personal": false,
+      "bytes": 1355,
+      "sha256": "cb0bd742edea29af859454f5a8d365a0aeb0e15b0e6465bf89ba664a086f8a84"
+    },
+    {
+      "path": "learn/deliberate-practice-and-feedback-basics.md",
+      "uid": "",
+      "title": "Deliberate practice and feedback basics",
+      "tags": [
+        "knowledge",
+        "learn",
+        "practice",
+        "feedback",
+        "skills"
+      ],
+      "personal": false,
+      "bytes": 4469,
+      "sha256": "8f0c9913c082e365845c90f03839e6722220f821583e2420fba9351acae45613"
+    },
+    {
+      "path": "learn/error-log-and-review-basics.md",
+      "uid": "",
+      "title": "Error log and review basics",
+      "tags": [
+        "knowledge",
+        "learn",
+        "errors",
+        "review",
+        "feedback"
+      ],
+      "personal": false,
+      "bytes": 3519,
+      "sha256": "e8bea233ffb63c972e23c0a611c91e8a3a8112551a4cf50c80efde472de31167"
+    },
+    {
+      "path": "learn/note-taking-and-summarising-basics.md",
+      "uid": "",
+      "title": "Note-taking and summarising basics",
+      "tags": [
+        "knowledge",
+        "learn",
+        "notes",
+        "summarising",
+        "writing"
+      ],
+      "personal": false,
+      "bytes": 4235,
+      "sha256": "f8a7464d89610585e886a360e5c8a03dccacd97639633ec00b965b2ae53e7609"
+    },
+    {
+      "path": "learn/problem-solving-basics.md",
+      "uid": "",
+      "title": "Problem-solving basics",
+      "tags": [
+        "knowledge",
+        "learn",
+        "problem-solving",
+        "debugging"
+      ],
+      "personal": false,
+      "bytes": 3889,
+      "sha256": "8928985c9396d57e4ad02b7bd6b3dcfcb2d6068d6ff52ca5b5f4c34a63eeb1ef"
+    },
+    {
+      "path": "learn/reading-for-understanding-basics.md",
+      "uid": "",
+      "title": "Reading for understanding basics",
+      "tags": [
+        "knowledge",
+        "learn",
+        "reading",
+        "comprehension"
+      ],
+      "personal": false,
+      "bytes": 3734,
+      "sha256": "9589454c79e059779629c128528d731329088059e7cb0a13809204ee1149e18a"
+    },
+    {
+      "path": "learn/revival/01-choose-what-to-revive.md",
+      "uid": "",
+      "title": "Lesson 1 — Choose what to revive",
+      "tags": [
+        "learn",
+        "revival",
+        "devices"
+      ],
+      "personal": false,
+      "bytes": 3994,
+      "sha256": "3a3d0d31daa9c2370b686750eb34d25184d92c18c2211a988d6a015d263de808"
+    },
+    {
+      "path": "learn/revival/02-capture-and-identify.md",
+      "uid": "",
+      "title": "Lesson 2 — Capture and identify",
+      "tags": [
+        "learn",
+        "revival",
+        "devices",
+        "capture"
+      ],
+      "personal": false,
+      "bytes": 4565,
+      "sha256": "950aa28d9a0bea534b9a3b247ddfe6a4e73bc90d7f80ba27699b1595f9e2ee64"
+    },
+    {
+      "path": "learn/revival/03-build-offline-media.md",
+      "uid": "",
+      "title": "Lesson 3 — Build offline media",
+      "tags": [
+        "learn",
+        "revival",
+        "depot",
+        "ventoy"
+      ],
+      "personal": false,
+      "bytes": 5031,
+      "sha256": "780d3b94d098221e4fd0259fb4fac27281a0f4b07d97a9e3d8ee31a3b3b27ac4"
+    },
+    {
+      "path": "learn/revival/04-small-tech-and-routers.md",
+      "uid": "",
+      "title": "Lesson 4 — Small tech and routers",
+      "tags": [
+        "learn",
+        "revival",
+        "esp32",
+        "routers"
+      ],
+      "personal": false,
+      "bytes": 4752,
+      "sha256": "3798cb6166cfc24ef1f3fe8102a261eda3c641f7781e95c1cae024d3fc332538"
+    },
+    {
+      "path": "learn/revival/05-what-it-is-for.md",
+      "uid": "",
+      "title": "Lesson 5 — What it is for",
+      "tags": [
+        "learn",
+        "revival",
+        "ucore"
+      ],
+      "personal": false,
+      "bytes": 4543,
+      "sha256": "05e186ecc2b5052e8173b84d97153d58eedd48676c7ce3167909e362d7b4a0a6"
+    },
+    {
+      "path": "learn/revival/README.md",
+      "uid": "",
+      "title": "Repurpose old tech — the revival pathway",
+      "tags": [
+        "learn",
+        "pathway",
+        "revival",
+        "devices"
+      ],
+      "personal": false,
+      "bytes": 2520,
+      "sha256": "e519e458d664a46e7cbfd94d236292803a671d8ed1a3296f94d10db54ce287a4"
+    },
+    {
+      "path": "learn/spaced-repetition-and-recall-basics.md",
+      "uid": "",
+      "title": "Spaced repetition and recall basics",
+      "tags": [
+        "knowledge",
+        "learn",
+        "memory",
+        "recall",
+        "practice"
+      ],
+      "personal": false,
+      "bytes": 4173,
+      "sha256": "0db79e266f114673090a5b853ecf03b506c58c91cb85938c972f149b291c4a22"
+    },
+    {
+      "path": "learn/teaching-and-explaining-basics.md",
+      "uid": "",
+      "title": "Teaching and explaining basics",
+      "tags": [
+        "knowledge",
+        "learn",
+        "teaching",
+        "explaining",
+        "communication"
+      ],
+      "personal": false,
+      "bytes": 3947,
+      "sha256": "306aa9c024236b165960ec6213672c4fa7847f4559de3544028c98674fead652"
+    },
+    {
+      "path": "learn/worked-examples-and-scaffolding-basics.md",
+      "uid": "",
+      "title": "Worked examples and scaffolding basics",
+      "tags": [
+        "knowledge",
+        "learn",
+        "examples",
+        "scaffolding",
+        "teaching"
+      ],
+      "personal": false,
+      "bytes": 3420,
+      "sha256": "6217e5c5ba22f24574b54b80ffb6ebe5299f8d9e6b676765efc21bec24df9334"
+    },
+    {
+      "path": "places/README.md",
+      "uid": "",
+      "title": "Places",
+      "tags": [
+        "knowledge",
+        "places",
+        "index"
+      ],
+      "personal": false,
+      "bytes": 1590,
+      "sha256": "a45688d35263e2000c3de46ad678c7d6d836d5bce031a9ec11e00fcc2f8f1f88"
+    },
+    {
+      "path": "places/australia.md",
+      "uid": "",
+      "title": "Australia",
+      "tags": [
+        "knowledge",
+        "places",
+        "country",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 635,
+      "sha256": "d5e3624945f6e2583e4ad156054a91b259a76e093262e1171bf529f68e6abb56"
+    },
+    {
+      "path": "places/cities/README.md",
+      "uid": "",
+      "title": "Cities",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "index"
+      ],
+      "personal": false,
+      "bytes": 1116,
+      "sha256": "c1b46a1ecc6ab8cf3ee154ac6e74759c6b23c3396c63ee8d42ab7d94651df5f4"
+    },
+    {
+      "path": "places/cities/adelaide.md",
+      "uid": "",
+      "title": "Adelaide",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 453,
+      "sha256": "c303e45de98c58741ebd03dc97a7dedfee7e13375c954406655de7737ee267d8"
+    },
+    {
+      "path": "places/cities/alice-springs.md",
+      "uid": "",
+      "title": "Alice Springs",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 710,
+      "sha256": "d8ee5e9e9c899dbd8e650ff89ad562cc20926397a2f35f2c8a3d0923e5db06d7"
+    },
+    {
+      "path": "places/cities/auckland.md",
+      "uid": "",
+      "title": "Auckland",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "new-zealand"
+      ],
+      "personal": false,
+      "bytes": 455,
+      "sha256": "c1b957912df3456cc5b4818557bea22a9973e84a0fb6f3d34e8a702a55b03650"
+    },
+    {
+      "path": "places/cities/brisbane.md",
+      "uid": "",
+      "title": "Brisbane",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 448,
+      "sha256": "4dae0eae2f65118391c3939554d089e2f04707208a54e04140f3916172ef6620"
+    },
+    {
+      "path": "places/cities/cairns.md",
+      "uid": "",
+      "title": "Cairns",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 441,
+      "sha256": "8f84dfb0dcc2cad2277df6dab199b3532d287ee0e16486cd86cc824b54a31942"
+    },
+    {
+      "path": "places/cities/canberra.md",
+      "uid": "",
+      "title": "Canberra",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 462,
+      "sha256": "92d9390cc478e29f727100e1ece7925fa4e334bc702441e386b5f2b39f8fce45"
+    },
+    {
+      "path": "places/cities/christchurch.md",
+      "uid": "",
+      "title": "Christchurch",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "new-zealand"
+      ],
+      "personal": false,
+      "bytes": 664,
+      "sha256": "b70fb18e0c0ee0137d5965207c7215db665edbb3c8d0da952a856a25b93c0057"
+    },
+    {
+      "path": "places/cities/darwin.md",
+      "uid": "",
+      "title": "Darwin",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 448,
+      "sha256": "cc880139d5658af2a5eda4cc5941378a72e21df1e4c8926983dd9ee27272b6b2"
+    },
+    {
+      "path": "places/cities/fremantle.md",
+      "uid": "",
+      "title": "Fremantle",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 692,
+      "sha256": "43bde96df091d951a5d2e3f17002c051e27a50c0713cefcbf8ba7716ae5a6eb5"
+    },
+    {
+      "path": "places/cities/geraldton.md",
+      "uid": "",
+      "title": "Geraldton",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 455,
+      "sha256": "948956ce90e952097bba5ec3c4a70b236ef7dbcd95f8fb9739b2b9dbef84a87a"
+    },
+    {
+      "path": "places/cities/hobart.md",
+      "uid": "",
+      "title": "Hobart",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 438,
+      "sha256": "314a5099843f7599f393a9ed95d60cd20725f97c0095df557e283d271a2d31f3"
+    },
+    {
+      "path": "places/cities/london.md",
+      "uid": "",
+      "title": "London",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "united-kingdom"
+      ],
+      "personal": false,
+      "bytes": 442,
+      "sha256": "3105f0bfaa98d49f81247eceb6676896fe60a15bb164d740ca4262be6e5d4e64"
+    },
+    {
+      "path": "places/cities/melbourne.md",
+      "uid": "",
+      "title": "Melbourne",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 450,
+      "sha256": "8c7bd174f1949c7c8a53c2ccab6bba02fd1589165439a87087191de4ddc77859"
+    },
+    {
+      "path": "places/cities/new-york.md",
+      "uid": "",
+      "title": "New York",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "united-states"
+      ],
+      "personal": false,
+      "bytes": 450,
+      "sha256": "04d18bb26874370547fa2c25cdb1385281c75a54b3f7e27c650b8d4f26bb5d59"
+    },
+    {
+      "path": "places/cities/paris.md",
+      "uid": "",
+      "title": "Paris",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "france"
+      ],
+      "personal": false,
+      "bytes": 427,
+      "sha256": "4cd2ac525ea2c445923a9eec82c35b2a057899b773fec3058a8db79825a5a2f4"
+    },
+    {
+      "path": "places/cities/perth.md",
+      "uid": "",
+      "title": "Perth",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 443,
+      "sha256": "d2da3b98a4fdebdc84ae216cb13082a45c1e49786fdbecc62ec12711f0e4e8b3"
+    },
+    {
+      "path": "places/cities/singapore.md",
+      "uid": "",
+      "title": "Singapore (City)",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "singapore"
+      ],
+      "personal": false,
+      "bytes": 522,
+      "sha256": "13d211bc066694629e68b2120fb09123bad3c2cdfa7c29fc4ac5a93c23492f46"
+    },
+    {
+      "path": "places/cities/sydney.md",
+      "uid": "",
+      "title": "Sydney",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "australia"
+      ],
+      "personal": false,
+      "bytes": 445,
+      "sha256": "65378065d86fcaa40471bcdfc1a59f997d96065a4ca6b997976e4cca763b18e9"
+    },
+    {
+      "path": "places/cities/tokyo.md",
+      "uid": "",
+      "title": "Tokyo",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "japan"
+      ],
+      "personal": false,
+      "bytes": 417,
+      "sha256": "d8aabdab2ce0d61afdf3d201ac7a44f58c67c170ff521c0b00c76b98af2a1fd3"
+    },
+    {
+      "path": "places/cities/wellington.md",
+      "uid": "",
+      "title": "Wellington",
+      "tags": [
+        "knowledge",
+        "places",
+        "city",
+        "new-zealand"
+      ],
+      "personal": false,
+      "bytes": 673,
+      "sha256": "1de32619b6aa8ab27fa3353a514df8b7bebeea5b9174c2ebb0e0388376cf50f6"
+    },
+    {
+      "path": "places/france.md",
+      "uid": "",
+      "title": "France",
+      "tags": [
+        "knowledge",
+        "places",
+        "country",
+        "france"
+      ],
+      "personal": false,
+      "bytes": 345,
+      "sha256": "9f8559be7d7d1b8bc9c2ca6e343c06e5155c91a09c58a1d1953eb262d27f7a10"
+    },
+    {
+      "path": "places/japan.md",
+      "uid": "",
+      "title": "Japan",
+      "tags": [
+        "knowledge",
+        "places",
+        "country",
+        "japan"
+      ],
+      "personal": false,
+      "bytes": 340,
+      "sha256": "ee64c9f9cd71c4608fb6572578ab27370d615717683e87c814fc3934ed93bb0b"
+    },
+    {
+      "path": "places/new-zealand.md",
+      "uid": "",
+      "title": "New Zealand",
+      "tags": [
+        "knowledge",
+        "places",
+        "country",
+        "new-zealand"
+      ],
+      "personal": false,
+      "bytes": 372,
+      "sha256": "f751170c417a0be72b8fdc10b9cf35c7fb1027270b6c83718bbfd4e5de8d97c8"
+    },
+    {
+      "path": "places/singapore.md",
+      "uid": "",
+      "title": "Singapore (Country)",
+      "tags": [
+        "knowledge",
+        "places",
+        "country",
+        "singapore"
+      ],
+      "personal": false,
+      "bytes": 384,
+      "sha256": "b2219f7dc21471ec420f2e463af95707a24c224c38be9619a0da011026b0c2a9"
+    },
+    {
+      "path": "places/united-kingdom.md",
+      "uid": "",
+      "title": "United Kingdom",
+      "tags": [
+        "knowledge",
+        "places",
+        "country",
+        "united-kingdom"
+      ],
+      "personal": false,
+      "bytes": 372,
+      "sha256": "6613ede27edf733fc84d35274d0a2066731796e95375757be69a43474cb225c6"
+    },
+    {
+      "path": "places/united-states.md",
+      "uid": "",
+      "title": "United States",
+      "tags": [
+        "knowledge",
+        "places",
+        "country",
+        "united-states"
+      ],
+      "personal": false,
+      "bytes": 390,
+      "sha256": "fb201cbc0f8486452775c1c7381838aa17d78e8c1d4dd89efcc1b2670464e7a8"
+    },
+    {
+      "path": "places/world.md",
+      "uid": "",
+      "title": "World",
+      "tags": [
+        "knowledge",
+        "places",
+        "world"
+      ],
+      "personal": false,
+      "bytes": 408,
+      "sha256": "46bc971a23db2eaf177691ec84aa4f1644bcfed9722092c78be8a1487b29a1e8"
+    },
+    {
+      "path": "reference/README.md",
+      "uid": "udos-guide-reference-20260129220000-UTC-L300AB23",
+      "title": "Reference & Data",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference"
+      ],
+      "personal": false,
+      "bytes": 2293,
+      "sha256": "ba492eb5c4ce8a7b6e0da07190a7d8342e0a48e10f9ae4a19d5bb587ce0fdc28"
+    },
+    {
+      "path": "reference/astrogeography.md",
+      "uid": "udos-guide-reference-20260130110500-UTC-L300AB97",
+      "title": "Astrogeography - Mapping Earth Through the Stars",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference",
+        "astronomy",
+        "cartography",
+        "geography"
+      ],
+      "personal": false,
+      "bytes": 13510,
+      "sha256": "245a33ce9aff0f372f787670edf7c0a43d80d166b4bf2aaa037aa199d93df2ab"
+    },
+    {
+      "path": "reference/astronomy-mapping-system-index.md",
+      "uid": "udos-guide-index-20260130110600-UTC-L300AB98",
+      "title": "Astronomy & World Mapping - Complete System Guide",
+      "tags": [
+        "guide",
+        "knowledge",
+        "index",
+        "astronomy",
+        "cartography"
+      ],
+      "personal": false,
+      "bytes": 14769,
+      "sha256": "3956371f00d3cea76df8926d8b791c5b52544eb10f760238a28fac5e015c5ca1"
+    },
+    {
+      "path": "reference/celestial-coordinate-systems.md",
+      "uid": "udos-guide-reference-20260130110300-UTC-L300AB95",
+      "title": "Celestial Coordinate Systems & Earth Mapping",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference",
+        "astronomy",
+        "cartography"
+      ],
+      "personal": false,
+      "bytes": 12418,
+      "sha256": "53ec96960c9824d37357a0341cc32e312f579977e43e58ea7df1a8cf8c4c99c5"
+    },
+    {
+      "path": "reference/celestial-mechanics.md",
+      "uid": "udos-guide-reference-20260129221000-UTC-L300AB88",
+      "title": "Celestial Mechanics Reference",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference"
+      ],
+      "personal": false,
+      "bytes": 4172,
+      "sha256": "3bd3159d1ecd59eab728c7ef81a2cc9347c95260d5c211d239bad25d96503513"
+    },
+    {
+      "path": "reference/celestial-objects.md",
+      "uid": "udos-guide-reference-20260130110100-UTC-L300AB93",
+      "title": "Celestial Objects Reference",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference",
+        "astronomy"
+      ],
+      "personal": false,
+      "bytes": 8455,
+      "sha256": "1d8ede9bfe43521197e8eeb5cce137cd9fda59eb552c3640b7138a7b00a2a689"
+    },
+    {
+      "path": "reference/chinese-astrology.md",
+      "uid": "udos-guide-reference-20260129221100-UTC-L300AB89",
+      "title": "Chinese Astrology Reference",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference"
+      ],
+      "personal": false,
+      "bytes": 5695,
+      "sha256": "478c9c87f0d987ce4a37f7459864fecf185444bd3fcbf2cf6a325a4aa14d7d47"
+    },
+    {
+      "path": "reference/device-library.md",
+      "uid": "",
+      "title": "Device library",
+      "tags": [
+        "knowledge",
+        "reference",
+        "devices"
+      ],
+      "personal": false,
+      "bytes": 697,
+      "sha256": "27ac2e3401580ccde6e8db01b6cb4c129dd038b4daa3ee045755f2755455e0d5"
+    },
+    {
+      "path": "reference/edible-plants-australia.md",
+      "uid": "udos-guide-reference-20260129221200-UTC-L300AB90",
+      "title": "Australian Edible Plants Quick Reference",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference"
+      ],
+      "personal": false,
+      "bytes": 11140,
+      "sha256": "dffb0f2f714e3ff7159a138934c3c1780c25cac5d50bed8ae3fbbfd578a058df"
+    },
+    {
+      "path": "reference/essential-knots.md",
+      "uid": "udos-guide-reference-20260129221300-UTC-L300AB91",
+      "title": "Essential Knots Reference",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference"
+      ],
+      "personal": false,
+      "bytes": 19257,
+      "sha256": "b6f9aefb8f36b8826d3fcf6412ef666b824b5409e10aa2f92dfcc6ed7ce5fefb"
+    },
+    {
+      "path": "reference/fire-starting-methods-comparison.md",
+      "uid": "udos-guide-reference-20260129221400-UTC-L300AB92",
+      "title": "Fire Starting Methods - Comparison Chart",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference"
+      ],
+      "personal": false,
+      "bytes": 16960,
+      "sha256": "cc1045b995bc8be3d6b1d1196c7fbd940c815b88ee5c831390a6aec2e61107e3"
+    },
+    {
+      "path": "reference/first-aid-quick-reference.md",
+      "uid": "udos-guide-reference-20260129221500-UTC-L300AB93",
+      "title": "First Aid Quick Reference",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference"
+      ],
+      "personal": false,
+      "bytes": 15301,
+      "sha256": "31c439a4e4089a1c85a73d30aefd9c483e0a8e88a968cae521b7a29ff045912a"
+    },
+    {
+      "path": "reference/form-example.md",
+      "uid": "udos-guide-reference-20260129221600-UTC-L300AB94",
+      "title": "Form Example",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference"
+      ],
+      "personal": false,
+      "bytes": 2053,
+      "sha256": "31fb264397893733cdfd4f97cc494f139c2858eadae39c40556dcae7498da12f"
+    },
+    {
+      "path": "reference/knots-quick-reference.md",
+      "uid": "udos-guide-reference-20260129221700-UTC-L300AB95",
+      "title": "Knots Quick Reference Guide",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference"
+      ],
+      "personal": false,
+      "bytes": 14000,
+      "sha256": "2a57856462636d43250dc9bf5983f78947622df845a6a54dcf25fd6a7e75231b"
+    },
+    {
+      "path": "reference/navigation-techniques-field-guide.md",
+      "uid": "udos-guide-reference-20260129221800-UTC-L300AB96",
+      "title": "Navigation Techniques - Field Guide",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference"
+      ],
+      "personal": false,
+      "bytes": 12384,
+      "sha256": "90b50d13069cbdb2f593011a8eb7aed94f6282529bc4322c533f5b577ad2a704"
+    },
+    {
+      "path": "reference/numerology-basics.md",
+      "uid": "udos-guide-reference-20260129221900-UTC-L300AB97",
+      "title": "Numerology Basics",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference"
+      ],
+      "personal": false,
+      "bytes": 5933,
+      "sha256": "c56bace35e737d3ee1ad8704151c26cd449d4888c1f2522e65de4c562f0bc831"
+    },
+    {
+      "path": "reference/planetary-systems-galaxies.md",
+      "uid": "udos-guide-reference-20260130110400-UTC-L300AB96",
+      "title": "Planetary Systems & Galactic Structures",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference",
+        "astronomy",
+        "cosmology"
+      ],
+      "personal": false,
+      "bytes": 12912,
+      "sha256": "151d4bdd38b6969dc9ef0015eca98d78b9e132369ed0c6f37b7b3589f520904a"
+    },
+    {
+      "path": "reference/seasonal-calendar-australia.md",
+      "uid": "udos-guide-reference-20260129222000-UTC-L300AB98",
+      "title": "Australian Seasonal Calendar & Gardening Guide",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference"
+      ],
+      "personal": false,
+      "bytes": 21610,
+      "sha256": "ba38d23fe62678c839b35be9fae3b6db418c1c7bdd77c5561b2866d752712313"
+    },
+    {
+      "path": "reference/survival-priorities-chart.md",
+      "uid": "udos-guide-reference-20260129222100-UTC-L300AB99",
+      "title": "Survival Priorities Reference Chart",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference"
+      ],
+      "personal": false,
+      "bytes": 11351,
+      "sha256": "082a3552af20033355f195bcb11fa925938508135463ad2132321456a0f31591"
+    },
+    {
+      "path": "reference/water-purification-methods-comparison.md",
+      "uid": "udos-guide-reference-20260129222200-UTC-L300AB26",
+      "title": "Water Purification Methods - Comparison Guide",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference"
+      ],
+      "personal": false,
+      "bytes": 19970,
+      "sha256": "9b59416e458bfd83782ca8bae8a95e961f20cc2ea920dc331a195579be43d317"
+    },
+    {
+      "path": "reference/world-map-layers.md",
+      "uid": "udos-guide-reference-20260130110000-UTC-L300AB92",
+      "title": "World Map Layers System",
+      "tags": [
+        "guide",
+        "knowledge",
+        "reference",
+        "mapping"
+      ],
+      "personal": false,
+      "bytes": 7206,
+      "sha256": "1aa4e525f549a1b718ddd7e3cd4b73a5fc2c1b08dc7eab149766f459eda3f632"
+    },
+    {
+      "path": "research/README.md",
+      "uid": "",
+      "title": "Research",
+      "tags": [
+        "knowledge",
+        "research",
+        "index"
+      ],
+      "personal": false,
+      "bytes": 1082,
+      "sha256": "a3fcf7abb52cf991b08317e1a735eafff93e17c6abbcba67f62c932e48765aff"
+    },
+    {
+      "path": "research/core-scope.md",
+      "uid": "",
+      "title": "Core edition candidate scope",
+      "tags": [
+        "knowledge",
+        "research",
+        "core-scope"
+      ],
+      "personal": false,
+      "bytes": 1227,
+      "sha256": "fbea4c8eefe1108affdf927e15c26cddb05affac506668a87f9159d1ac6dd944"
+    },
+    {
+      "path": "research/enhancement-plan.md",
+      "uid": "global-knowledge-enhancement-plan",
+      "title": "Global Knowledge enhancement plan",
+      "tags": [
+        "planning",
+        "curation",
+        "evidence"
+      ],
+      "personal": false,
+      "bytes": 4032,
+      "sha256": "cec18a80f94a34f36181dad3a064d538e915b2c60bd987b888ef3acb6cf0005c"
+    },
+    {
+      "path": "research/evidence-graduation.md",
+      "uid": "",
+      "title": "Evidence graduation audit — 2026-12-25",
+      "tags": [
+        "knowledge",
+        "research",
+        "evidence",
+        "provenance"
+      ],
+      "personal": false,
+      "bytes": 2919,
+      "sha256": "d675cab2c44186d0eeea341a59506556968fb1780bc01f6d9eade226f8dc1bce"
+    },
+    {
+      "path": "research/harvest-june-public/GEOGRAPHY-KNOWLEDGE-SPEC.md",
+      "uid": "udos-guide-geography-20260107080000-UTC-L300AB10",
+      "title": "Geography-Knowledge Linking System",
+      "tags": [
+        "guide",
+        "knowledge",
+        "geography",
+        "spec"
+      ],
+      "personal": false,
+      "bytes": 11982,
+      "sha256": "4aa8a8f2a8e10a67e5fa1f42095d1650c57c1d816cc01249ee6969f14df8bcc3"
+    },
+    {
+      "path": "research/harvest-june-public/KNOWLEDGE-SYSTEM.md",
+      "uid": "udos-guide-knowledge-20260129100000-UTC-L300AB11",
+      "title": "Knowledge Base System",
+      "tags": [
+        "guide",
+        "knowledge",
+        "system"
+      ],
+      "personal": false,
+      "bytes": 4111,
+      "sha256": "a62fe27c134778c643b7ea88564a2e9bb92682104bda8e159ffd22bc1792e153"
+    },
+    {
+      "path": "research/harvest-june-public/README.md",
+      "uid": "",
+      "title": "June Public harvest — 2026-12-25",
+      "tags": [
+        "knowledge",
+        "harvest"
+      ],
+      "personal": false,
+      "bytes": 913,
+      "sha256": "56b2d868e9ccdbb7bb91c5b672ceafa486cdadf6a1d7e26a711d6f5c1bfaf6b9"
+    },
+    {
+      "path": "research/harvest-june-public/bank-README.md",
+      "uid": "udos-wiki-knowledge-20260130120000-UTC-L300AB00",
+      "title": "uDOS Knowledge Bank",
+      "tags": [
+        "wiki",
+        "knowledge",
+        "reference"
+      ],
+      "personal": false,
+      "bytes": 17797,
+      "sha256": "86bb46de3e9574971754bc2635547413c36e13a803088813ce141b3d463ebdd9"
+    },
+    {
+      "path": "research/harvest-june-public/community-README.md",
+      "uid": "udos-guide-community-20260130040000-UTC-L300AB25",
+      "title": "Community Knowledge",
+      "tags": [
+        "guide",
+        "knowledge",
+        "community"
+      ],
+      "personal": false,
+      "bytes": 5407,
+      "sha256": "f75eba1191e56483b386307df1af19be18c86f35df9280f23de924db22b3a427"
+    },
+    {
+      "path": "research/harvest-june-public/contributor-rights-audit-2026-12-27.md",
+      "uid": "",
+      "title": "Contributor corpus rights audit — 2026-12-27",
+      "tags": [
+        "knowledge",
+        "harvest",
+        "submissions",
+        "rights"
+      ],
+      "personal": false,
+      "bytes": 7734,
+      "sha256": "7ae7b46675ea7b98dd605c84648994999f64e6094f245279459803cfbe3816bf"
+    },
+    {
+      "path": "research/harvest-june-public/contributor-submission-manifest.md",
+      "uid": "",
+      "title": "June Public contributor corpus — submission manifest",
+      "tags": [
+        "knowledge",
+        "harvest",
+        "submissions"
+      ],
+      "personal": false,
+      "bytes": 31621,
+      "sha256": "bedf076f10a9cf78343dfb7e1997f2ab6d53535cf9f5671e8408a135a4da63bd"
+    },
+    {
+      "path": "research/length-conversions.md",
+      "uid": "",
+      "title": "Length conversion seed audit",
+      "tags": [
+        "knowledge",
+        "research",
+        "length-conversions"
+      ],
+      "personal": false,
+      "bytes": 1515,
+      "sha256": "8b1b38083c914efabc025a8c4b9410feb243dc1bb92d4146365f455534bf0131"
+    },
+    {
+      "path": "research/link-plan-2026-12-24.md",
+      "uid": "",
+      "title": "Link plan — 2026-12-24",
+      "tags": [
+        "knowledge",
+        "research",
+        "links",
+        "planning"
+      ],
+      "personal": false,
+      "bytes": 4976,
+      "sha256": "c35cae9f214c65affa74bc5249024cff590f0e92ca1ae1b58e4ee7b5a197af04"
+    },
+    {
+      "path": "research/navigation.md",
+      "uid": "",
+      "title": "Navigation curation proposal",
+      "tags": [
+        "knowledge",
+        "research",
+        "navigation"
+      ],
+      "personal": false,
+      "bytes": 2435,
+      "sha256": "e6db4b107abfefa5420157a67e528033345e92de7e6e3634c2f237c43b743304"
+    },
+    {
+      "path": "research/world-parameters.md",
+      "uid": "",
+      "title": "World parameters audit",
+      "tags": [
+        "knowledge",
+        "research",
+        "datasets",
+        "provenance"
+      ],
+      "personal": false,
+      "bytes": 3641,
+      "sha256": "a8511d61518d40d7c3ad6da7ecd6ec1e1c6ee100c0d125954073d2b3a12b35e3"
+    }
+  ]
+}

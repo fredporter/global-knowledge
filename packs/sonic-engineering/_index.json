@@ -1,0 +1,688 @@
+{
+  "schema_version": 1,
+  "slug": "sonic-engineering",
+  "title": "Sonic / Engineering",
+  "version": "0.1.0",
+  "total_entries": 51,
+  "documents": [
+    {
+      "path": "CONTRACT.md",
+      "uid": "",
+      "title": "Knowledge pack module contract",
+      "tags": [
+        "knowledge",
+        "packs",
+        "contract"
+      ],
+      "personal": false,
+      "bytes": 1310,
+      "sha256": "a76dad5097b3f4a60f9966d32e6607aba9fb7814334206bdd8208064cd4f5295"
+    },
+    {
+      "path": "README.md",
+      "uid": "",
+      "title": "Sonic / Engineering",
+      "tags": [
+        "knowledge",
+        "packs",
+        "sonic-engineering"
+      ],
+      "personal": false,
+      "bytes": 531,
+      "sha256": "3c4dd8c9602afca9f93460b980b4e4c0023d3365264cdf8fb91a762206c9715a"
+    },
+    {
+      "path": "datasets/README.md",
+      "uid": "",
+      "title": "Datasets",
+      "tags": [
+        "knowledge",
+        "datasets",
+        "index"
+      ],
+      "personal": false,
+      "bytes": 978,
+      "sha256": "a64e08ad74fbe017e6e57ad5445897c5718afd54e19500ba6a46d336ad2b09ae"
+    },
+    {
+      "path": "datasets/SOVEREIGN_HOST_REFERENCE.md",
+      "uid": "",
+      "title": "Sovereign host reference",
+      "tags": [
+        "knowledge",
+        "sovereign-host-reference"
+      ],
+      "personal": false,
+      "bytes": 1331,
+      "sha256": "f9253980a1c09963ed49412d9a85cdb209cd35c09a9b1c41196384e24f39ce19"
+    },
+    {
+      "path": "datasets/provenance.md",
+      "uid": "",
+      "title": "Dataset provenance",
+      "tags": [
+        "knowledge",
+        "datasets",
+        "provenance",
+        "licence"
+      ],
+      "personal": false,
+      "bytes": 7723,
+      "sha256": "93ae84aa09d723313600701a966122db3c27bd34b39d7e82597959a26bca375a"
+    },
+    {
+      "path": "standards/COMMUNICATIONS-LOOP-SPEC.md",
+      "uid": "",
+      "title": "Sovereign Communications Loop & Tasker Autonomy Specification",
+      "tags": [
+        "knowledge",
+        "standard",
+        "communications-loop-spec"
+      ],
+      "personal": false,
+      "bytes": 3583,
+      "sha256": "15551b2aa27c99135df5800c10eb907b15e4da3e66c666223764cb8a013465f8"
+    },
+    {
+      "path": "standards/CONTAINER-STANDARDS.md",
+      "uid": "",
+      "title": "Container semantics and capacity planning",
+      "tags": [
+        "knowledge",
+        "standard",
+        "container-standards"
+      ],
+      "personal": false,
+      "bytes": 2527,
+      "sha256": "caf49b21b4de7e5ac56733f71b1e8c27f91ccf5e0461909a80417a6e1841477f"
+    },
+    {
+      "path": "standards/README.md",
+      "uid": "",
+      "title": "Sonic engineering standards",
+      "tags": [
+        "knowledge",
+        "standards",
+        "index"
+      ],
+      "personal": false,
+      "bytes": 492,
+      "sha256": "cd6ffd7ca286da6a29800cc6076fb883016a6a369992c61a013fa974697470fc"
+    },
+    {
+      "path": "tech/README.md",
+      "uid": "udos-guide-tech-20260129120000-UTC-L300AB18",
+      "title": "Tech Knowledge",
+      "tags": [
+        "guide",
+        "knowledge",
+        "tech"
+      ],
+      "personal": false,
+      "bytes": 9559,
+      "sha256": "b9c511d5310d6ff3d20a27cd1e961815313f1b3c924044a36876abe7e57f8856"
+    },
+    {
+      "path": "tech/backup-automation.md",
+      "uid": "",
+      "title": "Backup automation",
+      "tags": [
+        "knowledge",
+        "tech",
+        "backup",
+        "automation"
+      ],
+      "personal": false,
+      "bytes": 3198,
+      "sha256": "872e453ee26463929f564224e64c7603e4faf34f6071066a578f69b3920fa3d3"
+    },
+    {
+      "path": "tech/control-flow.md",
+      "uid": "udos-guide-tech-20260129131100-UTC-L300AB75",
+      "title": "Control Flow in uCode",
+      "tags": [
+        "knowledge",
+        "tech",
+        "ucode",
+        "programming"
+      ],
+      "personal": false,
+      "bytes": 7701,
+      "sha256": "76f22e06f12792e2a61827f8587ee0788e87f89ed9f2e601dae9509fdb13cdc2"
+    },
+    {
+      "path": "tech/daily-automation.md",
+      "uid": "udos-guide-tech-20260129131200-UTC-L300AB76",
+      "title": "Daily Automation Script",
+      "tags": [
+        "guide",
+        "knowledge",
+        "tech"
+      ],
+      "personal": false,
+      "bytes": 10825,
+      "sha256": "ffe8dc07aa376a9025b3696f314046440c17574d92a7971dc93ed114cdbf98cd"
+    },
+    {
+      "path": "tech/data-types.md",
+      "uid": "",
+      "title": "Data types in uCode",
+      "tags": [
+        "knowledge",
+        "tech",
+        "ucode",
+        "programming"
+      ],
+      "personal": false,
+      "bytes": 2939,
+      "sha256": "119df4151350594a76223d61f46a5e67b2d723e8dcf3ce4f3b433e65ecd39994"
+    },
+    {
+      "path": "tech/devices/README.md",
+      "uid": "udos-guide-tech-20260129131300-UTC-L300AB77",
+      "title": "uDOS-Compatible Devices - Sonic Screwdriver Library",
+      "tags": [
+        "guide",
+        "knowledge",
+        "tech"
+      ],
+      "personal": false,
+      "bytes": 2278,
+      "sha256": "849ff5b45baaf1492f4022ca3cd1ac79e51a4e1c6467d8684465812762c13428"
+    },
+    {
+      "path": "tech/devices/android-tablet.md",
+      "uid": "",
+      "title": "Procedure: Android tablet",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 1836,
+      "sha256": "e89e38af7a68d648613bb0ac53a4563274165c38a75e38c1ae4607278ce682a8"
+    },
+    {
+      "path": "tech/devices/dell-2020-pc.md",
+      "uid": "",
+      "title": "Procedure: Dell PC (2020)",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 2307,
+      "sha256": "1fc8a592ba16b7a4f8cb11f1b42866b0980ef8c7df9f7c496c40a3cec947fc85"
+    },
+    {
+      "path": "tech/devices/device-capabilities.md",
+      "uid": "",
+      "title": "Device capabilities (generated)",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 5187,
+      "sha256": "71811713f743ee95e82b1f13867b89c55edc6cf108976c76d705823ac7459057"
+    },
+    {
+      "path": "tech/devices/esp32-c3-devkitm-1.md",
+      "uid": "",
+      "title": "Procedure: ESP32-C3-DevKitM-1",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 2083,
+      "sha256": "9f1df0e981e22413632adf6289742f3b8b52ea15ba8e888168ce3599ffd4af1b"
+    },
+    {
+      "path": "tech/devices/esp32-devkitc-v4.md",
+      "uid": "",
+      "title": "Procedure: ESP32-DevKitC V4",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 2077,
+      "sha256": "c18eab895a549d6b77e2328f2aae792d960eef7437f3a803810fe0d4add725ad"
+    },
+    {
+      "path": "tech/devices/esp32-s3-devkitc-1.md",
+      "uid": "",
+      "title": "Procedure: ESP32-S3-DevKitC-1",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 2083,
+      "sha256": "f707b47c7990bfd09bcfb32b03b3dc05296e171681f998c74c37e4aa86238f62"
+    },
+    {
+      "path": "tech/devices/firmware.md",
+      "uid": "udos-guide-tech-20260129131400-UTC-L300AB78",
+      "title": "Firmware Management",
+      "tags": [
+        "guide",
+        "knowledge",
+        "tech"
+      ],
+      "personal": false,
+      "bytes": 7193,
+      "sha256": "bbaa41eb3412fd261a78f04c8f808cda4e6ee4b912b90dfa505a0771d229c703"
+    },
+    {
+      "path": "tech/devices/gl-inet-mt300n-v2.md",
+      "uid": "",
+      "title": "Procedure: GL-MT300N-V2 (Mango)",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 2087,
+      "sha256": "5d24123ca62c1706ce851be2c3464dbf700886b513fe18cd90243b99cf1a9e1d"
+    },
+    {
+      "path": "tech/devices/heltec-wifi-lora-32-v2.md",
+      "uid": "",
+      "title": "Procedure: WiFi LoRa 32 V2",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 2078,
+      "sha256": "bd53d98bf14b3f89e93943d75bc72e9c9e796083fc1d50512785a7dea1dfd7a0"
+    },
+    {
+      "path": "tech/devices/imac-m2.md",
+      "uid": "",
+      "title": "Procedure: iMac (M2)",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 2278,
+      "sha256": "5184b06b3d07d76c3e893dbd8a9d63fd310e3001dc2b0129fa35257c274a8833"
+    },
+    {
+      "path": "tech/devices/ipad-pro.md",
+      "uid": "",
+      "title": "Procedure: iPad Pro",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 1817,
+      "sha256": "318ca82a1e62cdd538412c6b723cda1cb330e79f9ddcd0658b389a85755740f1"
+    },
+    {
+      "path": "tech/devices/ipad.md",
+      "uid": "",
+      "title": "Procedure: iPad",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 1805,
+      "sha256": "0e628eb4e8b45dce903329d0a45e873350f88fb0777b2c0cf15a98e41135e7df"
+    },
+    {
+      "path": "tech/devices/lilygo-ttgo-t-display.md",
+      "uid": "",
+      "title": "Procedure: TTGO T-Display",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 2075,
+      "sha256": "5f066e49f917c8a7ebb4a93503bced7b4e0b1b595524059d9af711c25903cd84"
+    },
+    {
+      "path": "tech/devices/linksys-wrt3200acm.md",
+      "uid": "",
+      "title": "Procedure: WRT3200ACM",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 2068,
+      "sha256": "d2a5191b0bd8eb7b8ea599b862fcb612d24b53498ca8f0111cec56e8d4da90ac"
+    },
+    {
+      "path": "tech/devices/m5stack-stick-c-plus.md",
+      "uid": "",
+      "title": "Procedure: Stick C Plus",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 2071,
+      "sha256": "826a8267f5631d7d0f4b9c035bf2ba36fdda9c3425690240221d73ee96709768"
+    },
+    {
+      "path": "tech/devices/macbook-air.md",
+      "uid": "",
+      "title": "Procedure: MacBook Air (Mac14,15)",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 2304,
+      "sha256": "7ebd686b603cc096754faf6ef5099c1b6272e5c7172f0611333b1a89944e5ad1"
+    },
+    {
+      "path": "tech/devices/mesh-setup.md",
+      "uid": "",
+      "title": "Mesh setup pattern",
+      "tags": [
+        "knowledge",
+        "tech",
+        "devices",
+        "mesh",
+        "networking"
+      ],
+      "personal": false,
+      "bytes": 3802,
+      "sha256": "4ae7dcd8d24feaf5cea6fe72c29742f5c1b3fc95851acf7fd8234502f714fae7"
+    },
+    {
+      "path": "tech/devices/meshcore.md",
+      "uid": "udos-guide-tech-20260129131500-UTC-L300AB79",
+      "title": "MeshCore Devices",
+      "tags": [
+        "guide",
+        "knowledge",
+        "tech"
+      ],
+      "personal": false,
+      "bytes": 7754,
+      "sha256": "2f81bf98a6069188de45ff06f9154c860b2e72807afc0eea3a032990499538a6"
+    },
+    {
+      "path": "tech/devices/netgear-r7800.md",
+      "uid": "",
+      "title": "Procedure: Nighthawk X4S R7800",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 2081,
+      "sha256": "14435d3724531f1c14a18f2fa61a5318b8c4b9d664e222fff51bd18797f341b3"
+    },
+    {
+      "path": "tech/devices/screwdriver.md",
+      "uid": "udos-guide-tech-20260129131600-UTC-L300AB80",
+      "title": "Sonic Screwdriver Device Provisioning",
+      "tags": [
+        "guide",
+        "knowledge",
+        "tech"
+      ],
+      "personal": false,
+      "bytes": 7366,
+      "sha256": "4c6a37e221fa01fb28284e856a3536b905bde65d6ae086028ef964efaf674cfe"
+    },
+    {
+      "path": "tech/devices/sonic-platform.md",
+      "uid": "",
+      "title": "Procedure: Sonic Screwdriver",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 2117,
+      "sha256": "a5c8d2e48925904c589040abd4d00b428f150752dd555eece67579aec7f7b751"
+    },
+    {
+      "path": "tech/devices/tp-link-archer-c7.md",
+      "uid": "",
+      "title": "Procedure: Archer C7 AC1750",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 2079,
+      "sha256": "483374d2a38aeb7fdabc8b0772ae8245d0d24b48bef5a03c18b05d67b16fde7a"
+    },
+    {
+      "path": "tech/devices/transport-policy.md",
+      "uid": "",
+      "title": "Transport policy",
+      "tags": [
+        "knowledge",
+        "tech",
+        "devices",
+        "mesh",
+        "networking",
+        "policy"
+      ],
+      "personal": false,
+      "bytes": 3836,
+      "sha256": "f1bb223b8a00970ff65df5c0b44f8343a0ded7f550dc6c0c37a926e7d42b742c"
+    },
+    {
+      "path": "tech/devices/ubiquiti-edgerouter-x.md",
+      "uid": "",
+      "title": "Procedure: EdgeRouter X",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 2076,
+      "sha256": "9013be7f1a9615c4bcae86f6be148ad03394ea6ab0af5d23eb2a70826e6a86f0"
+    },
+    {
+      "path": "tech/devices/ucode-platform.md",
+      "uid": "",
+      "title": "Procedure: uCode",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 2083,
+      "sha256": "07d4b2feae44fbc698708cbe8cc1460d6a68290c3a139c1b75395b7a86438a52"
+    },
+    {
+      "path": "tech/devices/ucore-platform.md",
+      "uid": "",
+      "title": "Procedure: uCore",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 2044,
+      "sha256": "b0541202ba96051b0c8c9daa1c11e90956a4bbe43e650c3c60c8de5d79851bdf"
+    },
+    {
+      "path": "tech/devices/udos-platform.md",
+      "uid": "",
+      "title": "Procedure: uDos",
+      "tags": [
+        "reference",
+        "devices",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 2051,
+      "sha256": "e1d7118b6180b81a26aa96fe9607b1b859a86b0a9b2d4ee8f6d8d41b69f7f609"
+    },
+    {
+      "path": "tech/functions.md",
+      "uid": "",
+      "title": "Functions and procedures in uCode",
+      "tags": [
+        "knowledge",
+        "tech",
+        "ucode",
+        "programming"
+      ],
+      "personal": false,
+      "bytes": 2743,
+      "sha256": "5b88caea67e81229f12de3ab896369ab2abbb31a9738da1651499d335d854a36"
+    },
+    {
+      "path": "tech/menu-system.md",
+      "uid": "",
+      "title": "Menu system pattern",
+      "tags": [
+        "knowledge",
+        "tech",
+        "automation",
+        "interface"
+      ],
+      "personal": false,
+      "bytes": 3284,
+      "sha256": "02f02563b6ba0aa4546409b3c16e9efc7e7e34c14c63944b5df4ea89ea149c55"
+    },
+    {
+      "path": "tech/pomodoro-guide.md",
+      "uid": "udos-guide-tech-20260129131700-UTC-L300AB81",
+      "title": "Pomodoro Technique Guide",
+      "tags": [
+        "guide",
+        "knowledge",
+        "tech"
+      ],
+      "personal": false,
+      "bytes": 11006,
+      "sha256": "af32e514accdbd5cf3f9211b7c081730565b6ee0c35642f5256f152e3631c58d"
+    },
+    {
+      "path": "tech/report-generator.md",
+      "uid": "",
+      "title": "Report generator pattern",
+      "tags": [
+        "knowledge",
+        "tech",
+        "automation",
+        "reporting"
+      ],
+      "personal": false,
+      "bytes": 3323,
+      "sha256": "283766e5a0d22fcce47d87c3dbd6d00a7bb96a863e75f917fd3ebeadff762dad"
+    },
+    {
+      "path": "tech/scope.md",
+      "uid": "",
+      "title": "Variable scope in uCode",
+      "tags": [
+        "knowledge",
+        "tech",
+        "ucode",
+        "programming"
+      ],
+      "personal": false,
+      "bytes": 2804,
+      "sha256": "7bf48ab90631b49d3a6898d7878016842c12ed1b2697a259b6844b622dcb09ff"
+    },
+    {
+      "path": "tech/software-library.md",
+      "uid": "",
+      "title": "Software library",
+      "tags": [
+        "reference",
+        "software",
+        "library",
+        "generated"
+      ],
+      "personal": false,
+      "bytes": 9537,
+      "sha256": "93db71941e3952a27e62fefa4a1b09daf22564b0b87322b890cd3cfa70b2fcac"
+    },
+    {
+      "path": "tech/task-manager.md",
+      "uid": "",
+      "title": "Task manager pattern",
+      "tags": [
+        "knowledge",
+        "tech",
+        "productivity",
+        "automation"
+      ],
+      "personal": false,
+      "bytes": 2968,
+      "sha256": "85922927af5c68bdcba7eca612a5926bc92f29b1d1122d747e5006712457b5e4"
+    },
+    {
+      "path": "tech/ucode-manual.md",
+      "uid": "",
+      "title": "uCode manual",
+      "tags": [
+        "knowledge",
+        "tech",
+        "ucode",
+        "manual"
+      ],
+      "personal": false,
+      "bytes": 582,
+      "sha256": "b28595acfebacf6089a7f1b896f6958980c16a17efc09daa87e33c04a6ceb5cc"
+    },
+    {
+      "path": "tech/ucode-mini-game.md",
+      "uid": "udos-guide-tech-20260130173000-UTC-L300AB22",
+      "title": "uCODE Mini-Game: Guess the Number",
+      "tags": [
+        "guide",
+        "knowledge",
+        "tech"
+      ],
+      "personal": false,
+      "bytes": 2095,
+      "sha256": "2329b8e19d0afba6302975300391838756ff5df87ff38e019904e41ef5b7fec4"
+    },
+    {
+      "path": "tech/variables.md",
+      "uid": "udos-guide-tech-20260129131800-UTC-L300AB82",
+      "title": "Variables in uCode",
+      "tags": [
+        "knowledge",
+        "tech",
+        "ucode",
+        "programming"
+      ],
+      "personal": false,
+      "bytes": 4473,
+      "sha256": "640d908a6ce601c73a6d1dbc8f4aeee3a98f020d19b055e4613bab5376b406f8"
+    }
+  ]
+}

@@ -23,8 +23,11 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DATASET = ROOT / "datasets" / "software-library.json"
-LIBRARY_DOC = ROOT / "tech" / "software-library.md"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pack_layout import SOFTWARE_LIBRARY, SOFTWARE_LIBRARY_DOC  # noqa: E402
+
+DATASET = SOFTWARE_LIBRARY
+LIBRARY_DOC = SOFTWARE_LIBRARY_DOC
 UNKNOWN_VALUES = {"", "unknown", "NOASSERTION"}
 ALLOWLISTED_KINDS = {
     "model": "managed lane: named, never bound (table-only by doctrine)",

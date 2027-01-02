@@ -25,8 +25,14 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CATALOGUE = ROOT / "datasets" / "distribution_catalogue.json"
-LIBRARY = ROOT / "datasets" / "software-library.json"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pack_layout import SOFTWARE_CATALOGUE, SOFTWARE_LIBRARY  # noqa: E402
+
+CATALOGUE = SOFTWARE_CATALOGUE
+LIBRARY = SOFTWARE_LIBRARY
+TECH_README = "packs/sonic-engineering/tech/README.md"
+TECH_SCREWDRIVER = "packs/sonic-engineering/tech/devices/screwdriver.md"
+TECH_LIBRARY_DOC = "packs/sonic-engineering/tech/software-library.md"
 UCODE_LIBRARY = Path("~/Code/uCode/library/catalogue.json").expanduser()
 
 PLATFORMS = [
@@ -45,7 +51,7 @@ PLATFORMS = [
         "digest": "",
         "bytes": 0,
         "source": {"kind": "doctrine", "ref": "KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md"},
-        "doc": "tech/README.md",
+        "doc": TECH_README,
     },
     {
         "id": "ucore",
@@ -63,7 +69,7 @@ PLATFORMS = [
         "digest": "",
         "bytes": 0,
         "source": {"kind": "repo", "ref": "~/Code/MarkSmith"},
-        "doc": "tech/README.md",
+        "doc": TECH_README,
     },
     {
         "id": "ucode",
@@ -99,7 +105,7 @@ PLATFORMS = [
         "digest": "",
         "bytes": 0,
         "source": {"kind": "repo", "ref": "~/Code/SonicScrewdriver"},
-        "doc": "tech/devices/screwdriver.md",
+        "doc": TECH_SCREWDRIVER,
     },
 ]
 
@@ -121,7 +127,7 @@ def from_catalogue() -> list[dict]:
                     "digest": capsule.get("sha256", ""),
                     "bytes": capsule.get("bytes", capsule.get("size_bytes", 0)),
                     "source": {"kind": "depot-capsule", "ref": capsule["id"]},
-                    "doc": "tech/software-library.md",
+                    "doc": TECH_LIBRARY_DOC,
                 })
     return entries
 
@@ -177,7 +183,7 @@ def from_lanes() -> list[dict]:
                 "digest": reference,
                 "bytes": 0,
                 "source": {"kind": "managed-lane", "ref": lane["id"]},
-                "doc": "tech/software-library.md",
+                "doc": TECH_LIBRARY_DOC,
             })
         for name, digest in (lane.get("digests") or {}).items():
             meta = _lane_metadata(lane, name)
@@ -199,7 +205,7 @@ def from_lanes() -> list[dict]:
                 "digest": digest,
                 "bytes": 0,
                 "source": {"kind": "managed-lane", "ref": lane["id"]},
-                "doc": "tech/software-library.md",
+                "doc": TECH_LIBRARY_DOC,
             })
     return entries
 
@@ -221,7 +227,7 @@ def from_ucode() -> list[dict]:
             "digest": "",
             "bytes": 0,
             "source": {"kind": "ucode-library", "ref": title.get("entry", "")},
-            "doc": "tech/software-library.md",
+            "doc": TECH_LIBRARY_DOC,
         }
         for title in data.get("titles", [])
     ]

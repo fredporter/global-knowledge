@@ -1,0 +1,478 @@
+{
+  "schema_version": 1,
+  "slug": "making-home",
+  "title": "Making & Home",
+  "version": "0.1.0",
+  "total_entries": 34,
+  "documents": [
+    {
+      "path": "CONTRACT.md",
+      "uid": "",
+      "title": "Knowledge pack module contract",
+      "tags": [
+        "knowledge",
+        "packs",
+        "contract"
+      ],
+      "personal": false,
+      "bytes": 1310,
+      "sha256": "a76dad5097b3f4a60f9966d32e6607aba9fb7814334206bdd8208064cd4f5295"
+    },
+    {
+      "path": "README.md",
+      "uid": "",
+      "title": "Making & Home",
+      "tags": [
+        "knowledge",
+        "packs",
+        "making-home"
+      ],
+      "personal": false,
+      "bytes": 481,
+      "sha256": "c543500c575555a809d926c6b3754bbbdfce12ef9784058d420aa33204e92446"
+    },
+    {
+      "path": "making/README.md",
+      "uid": "udos-guide-making-20260129180000-UTC-L300AB21",
+      "title": "Making Knowledge",
+      "tags": [
+        "guide",
+        "knowledge",
+        "making"
+      ],
+      "personal": false,
+      "bytes": 5453,
+      "sha256": "98f3f956c313966a120c74b1e68b962e8719bf6836e22e9671cdef8318ea300b"
+    },
+    {
+      "path": "making/basic-woodworking.md",
+      "uid": "udos-guide-making-20260129190000-UTC-L300AB86",
+      "title": "Basic Woodworking & Timber Projects",
+      "tags": [
+        "guide",
+        "knowledge",
+        "making"
+      ],
+      "personal": false,
+      "bytes": 26825,
+      "sha256": "eb65fa05e7dbcdeec304097956ed8b2988619364df90997961a598af3a18d095"
+    },
+    {
+      "path": "making/concrete-and-mortar-basics.md",
+      "uid": "",
+      "title": "Concrete and mortar basics",
+      "tags": [
+        "knowledge",
+        "making",
+        "concrete",
+        "mortar",
+        "masonry"
+      ],
+      "personal": false,
+      "bytes": 4489,
+      "sha256": "5643bcd1881937b68067923e02339ab099c17602e6890180ade220b17c71376c"
+    },
+    {
+      "path": "making/fasteners-and-adhesives-basics.md",
+      "uid": "",
+      "title": "Fasteners and adhesives basics",
+      "tags": [
+        "knowledge",
+        "making",
+        "fasteners",
+        "adhesives",
+        "joinery"
+      ],
+      "personal": false,
+      "bytes": 4087,
+      "sha256": "2956bb2967978fddfa847f05c946d3228eabfa753350ea691cb90ba2dc748072"
+    },
+    {
+      "path": "making/measuring-and-marking-basics.md",
+      "uid": "",
+      "title": "Measuring and marking basics",
+      "tags": [
+        "knowledge",
+        "making",
+        "measuring",
+        "marking",
+        "layout"
+      ],
+      "personal": false,
+      "bytes": 3929,
+      "sha256": "5be4a4fa16d9752f31e2a6f75858fe4a82bfdcd227c835ab597d64f8c756ddcd"
+    },
+    {
+      "path": "making/painting-and-finishing-basics.md",
+      "uid": "",
+      "title": "Painting and finishing basics",
+      "tags": [
+        "knowledge",
+        "making",
+        "painting",
+        "finishing",
+        "surfaces"
+      ],
+      "personal": false,
+      "bytes": 5512,
+      "sha256": "63c1868d4886a105116d2f14fa5bc3266ac821e3f8176c8c2a72b453af1c3507"
+    },
+    {
+      "path": "making/plumbing-basics.md",
+      "uid": "",
+      "title": "Plumbing basics",
+      "tags": [
+        "knowledge",
+        "making",
+        "plumbing",
+        "water",
+        "home"
+      ],
+      "personal": false,
+      "bytes": 4242,
+      "sha256": "d52596f967ff00d58f31ffaf912a75661878076ab6633174eb94f9a0b5ad6ae7"
+    },
+    {
+      "path": "making/rope-making-cordage.md",
+      "uid": "udos-guide-making-20260129190100-UTC-L300AB87",
+      "title": "Rope Making & Natural Cordage",
+      "tags": [
+        "guide",
+        "knowledge",
+        "making"
+      ],
+      "personal": false,
+      "bytes": 16247,
+      "sha256": "b619d101551c6f48b62fad75a1932b2886ca1cb7fed0327f996ea65bc7cd8823"
+    },
+    {
+      "path": "making/sharpening-and-edge-tools-basics.md",
+      "uid": "",
+      "title": "Sharpening and edge tools basics",
+      "tags": [
+        "knowledge",
+        "making",
+        "tools",
+        "sharpening",
+        "maintenance"
+      ],
+      "personal": false,
+      "bytes": 4533,
+      "sha256": "10f7bd7861de37e3dbc5692179e87e06a7f13d68433c0e58a42a93f24e6dc64f"
+    },
+    {
+      "path": "making/solar-power-basics.md",
+      "uid": "udos-guide-making-20260129190200-UTC-L300AB88",
+      "title": "Solar Power Basics: Off-Grid Systems",
+      "tags": [
+        "guide",
+        "knowledge",
+        "making"
+      ],
+      "personal": false,
+      "bytes": 14467,
+      "sha256": "519e4285fd5f2cd1dc90b417e8705280d97dba5d9b06c078fcdf7ff06d3da69e"
+    },
+    {
+      "path": "making/water-collection-systems.md",
+      "uid": "udos-guide-making-20260129190300-UTC-L300AB89",
+      "title": "Water Collection Systems",
+      "tags": [
+        "guide",
+        "knowledge",
+        "making"
+      ],
+      "personal": false,
+      "bytes": 17290,
+      "sha256": "771e0347c928d210825594febdcae8b3c52e105148b49205cd4de7f368951a7f"
+    },
+    {
+      "path": "skills/README.md",
+      "uid": "",
+      "title": "Skills",
+      "tags": [
+        "knowledge",
+        "skills",
+        "index"
+      ],
+      "personal": false,
+      "bytes": 951,
+      "sha256": "1e8458c9966e1bcac2025891b724856cc4effc034c10dd6ed0a71e66ba0d73a8"
+    },
+    {
+      "path": "skills/bicycle-maintenance-basics.md",
+      "uid": "",
+      "title": "Bicycle maintenance basics",
+      "tags": [
+        "knowledge",
+        "skills",
+        "bicycle",
+        "maintenance"
+      ],
+      "personal": false,
+      "bytes": 3698,
+      "sha256": "48ae16cde583d25f418ba75a20bb2465667703c97877d504dd2f76457ddf3d54"
+    },
+    {
+      "path": "skills/campfire-activities.md",
+      "uid": "udos-guide-skills-20260130174000-UTC-L300AB23",
+      "title": "Campfire Activities & Morale Games",
+      "tags": [
+        "guide",
+        "knowledge",
+        "skills"
+      ],
+      "personal": false,
+      "bytes": 2434,
+      "sha256": "e892f13ade53bc6f82c7550f3d67a86620b7ce916d6c7ca4828121e781d757f3"
+    },
+    {
+      "path": "skills/dice-games.md",
+      "uid": "udos-guide-skills-20260130171000-UTC-L300AB20",
+      "title": "Dice Games & Probability Practice",
+      "tags": [
+        "guide",
+        "knowledge",
+        "skills"
+      ],
+      "personal": false,
+      "bytes": 2815,
+      "sha256": "e8e9d7e19f95923ea6c1453cedb48c4ea3713e351e81f571c927202cd7253f6d"
+    },
+    {
+      "path": "skills/drawing-and-sketching-basics.md",
+      "uid": "",
+      "title": "Drawing and sketching basics",
+      "tags": [
+        "knowledge",
+        "skills",
+        "drawing",
+        "sketching",
+        "observation"
+      ],
+      "personal": false,
+      "bytes": 4403,
+      "sha256": "647b01025a48f5a33c4f410dd5946f78a23fac6c820451fc2442f6419b6a4c2d"
+    },
+    {
+      "path": "skills/map-reading-basics.md",
+      "uid": "udos-guide-skills-20260130171500-UTC-L300AB21",
+      "title": "Map Reading Basics",
+      "tags": [
+        "guide",
+        "knowledge",
+        "skills"
+      ],
+      "personal": false,
+      "bytes": 2157,
+      "sha256": "3bf004472519e15fd905bc89fb31b47b6a3c3b5c49362a7304fe2d14e363e9d6"
+    },
+    {
+      "path": "skills/photography-basics.md",
+      "uid": "",
+      "title": "Photography basics",
+      "tags": [
+        "knowledge",
+        "skills",
+        "photography",
+        "camera",
+        "composition"
+      ],
+      "personal": false,
+      "bytes": 4134,
+      "sha256": "272f07822561eb4f6ebfd016e52d4a6396e39cce422a7a637030721915789ad7"
+    },
+    {
+      "path": "skills/sewing-mending-basics.md",
+      "uid": "udos-guide-skills-20260130180000-UTC-L300AB24",
+      "title": "Basic Sewing & Mending Skills",
+      "tags": [
+        "guide",
+        "knowledge",
+        "skills"
+      ],
+      "personal": false,
+      "bytes": 14371,
+      "sha256": "0752155f4059e1fa68ad620bd663960ab1c24f9df3a0f9a771f105c5f852d135"
+    },
+    {
+      "path": "skills/tool-skills-maintenance.md",
+      "uid": "udos-guide-skills-20260130180000-UTC-L300AB25",
+      "title": "Basic Tool Skills & Maintenance",
+      "tags": [
+        "guide",
+        "knowledge",
+        "skills"
+      ],
+      "personal": false,
+      "bytes": 16842,
+      "sha256": "20ff587478521cea33c93e20d87d70237d4e458e75d71b63ab52a03f6e7f4bce"
+    },
+    {
+      "path": "skills/water-safety-basics.md",
+      "uid": "",
+      "title": "Water safety basics",
+      "tags": [
+        "knowledge",
+        "skills",
+        "water",
+        "safety"
+      ],
+      "personal": false,
+      "bytes": 3767,
+      "sha256": "f5723e4e1acacdbda7d9e06c160c1a29c940cf8a1b4b1f0e656f4a069b7c9bb4"
+    },
+    {
+      "path": "wellbeing/README.md",
+      "uid": "udos-guide-wellbeing-20260130021900-UTC-L300AB49",
+      "title": "Well-Being Knowledge",
+      "tags": [
+        "guide",
+        "knowledge",
+        "wellbeing"
+      ],
+      "personal": false,
+      "bytes": 5091,
+      "sha256": "49160cd9794b12dd4deabf873edd937d3d195939354f7390a37c3828abcc40c5"
+    },
+    {
+      "path": "wellbeing/boundaries-and-communication-basics.md",
+      "uid": "",
+      "title": "Boundaries and communication basics",
+      "tags": [
+        "knowledge",
+        "wellbeing",
+        "relationships",
+        "boundaries",
+        "communication"
+      ],
+      "personal": false,
+      "bytes": 4325,
+      "sha256": "3fac51150fc807de366bc4978a63281edb03f37efd2c08bb8db194a76c8563df"
+    },
+    {
+      "path": "wellbeing/breathing-and-grounding-basics.md",
+      "uid": "",
+      "title": "Breathing and grounding basics",
+      "tags": [
+        "knowledge",
+        "wellbeing",
+        "mindfulness",
+        "breathing",
+        "grounding"
+      ],
+      "personal": false,
+      "bytes": 3985,
+      "sha256": "2237f84c644bf96c2da94ec2bf3bf36c9c38b078b2f2fa56c6b6a7a706a12915"
+    },
+    {
+      "path": "wellbeing/circadian-rhythms.md",
+      "uid": "udos-guide-wellbeing-20260130022000-UTC-L300AB50",
+      "title": "Circadian Rhythms",
+      "tags": [
+        "guide",
+        "knowledge",
+        "wellbeing"
+      ],
+      "personal": false,
+      "bytes": 5832,
+      "sha256": "a498ab3e552d38e7a347c41303b33935fa9bd7a553cdbe96dceaeb98de604d60"
+    },
+    {
+      "path": "wellbeing/community.md",
+      "uid": "",
+      "title": "Community and social connection",
+      "tags": [
+        "knowledge",
+        "wellbeing",
+        "community",
+        "relationships"
+      ],
+      "personal": false,
+      "bytes": 2376,
+      "sha256": "b81e6cffc9d315b91f0034fde102321c07ff4d629289d2d9eba6489791b389a6"
+    },
+    {
+      "path": "wellbeing/ergonomics-and-posture.md",
+      "uid": "",
+      "title": "Ergonomics and posture",
+      "tags": [
+        "knowledge",
+        "wellbeing",
+        "ergonomics",
+        "posture",
+        "work"
+      ],
+      "personal": false,
+      "bytes": 3786,
+      "sha256": "9b32c1e5a67e6721d26213f10a6dd05267475f1fe8a0d88d0faac72dce8cf024"
+    },
+    {
+      "path": "wellbeing/mood-factors.md",
+      "uid": "udos-guide-wellbeing-20260130022100-UTC-L300AB51",
+      "title": "Mood Factors System",
+      "tags": [
+        "guide",
+        "knowledge",
+        "wellbeing"
+      ],
+      "personal": false,
+      "bytes": 5812,
+      "sha256": "b23d76858993c4d874806632071d75cbc62211443a8126e12db509479dcfbf74"
+    },
+    {
+      "path": "wellbeing/movement-and-exercise-basics.md",
+      "uid": "",
+      "title": "Movement and exercise basics",
+      "tags": [
+        "knowledge",
+        "wellbeing",
+        "exercise",
+        "movement"
+      ],
+      "personal": false,
+      "bytes": 3627,
+      "sha256": "349f69ca94f30e172047a69a66002c700b880dd12173d4718c9ee2ececf4576e"
+    },
+    {
+      "path": "wellbeing/productivity.md",
+      "uid": "",
+      "title": "Productivity and sustainable work",
+      "tags": [
+        "knowledge",
+        "wellbeing",
+        "productivity",
+        "work"
+      ],
+      "personal": false,
+      "bytes": 2555,
+      "sha256": "7792efcdd5a85c497ce737e5969b37cc42386fec99bdfd60fe27ee2914ed92cf"
+    },
+    {
+      "path": "wellbeing/sleep-hygiene-optimization.md",
+      "uid": "udos-guide-wellbeing-20260130022200-UTC-L300AB52",
+      "title": "Sleep Hygiene & Rest Optimization",
+      "tags": [
+        "guide",
+        "knowledge",
+        "wellbeing"
+      ],
+      "personal": false,
+      "bytes": 22649,
+      "sha256": "b18b57b5b2dc696f102bf6c8b3db1508086c3dc743048e1237684da9befc2c85"
+    },
+    {
+      "path": "wellbeing/stress-management-resilience.md",
+      "uid": "udos-guide-wellbeing-20260130022300-UTC-L300AB53",
+      "title": "Stress Management & Mental Resilience",
+      "tags": [
+        "guide",
+        "knowledge",
+        "wellbeing"
+      ],
+      "personal": false,
+      "bytes": 22914,
+      "sha256": "be745330dabad0bdda9011969bf02aa6df9c1f6ea2470c51a5a6bebe0924f1ff"
+    }
+  ]
+}

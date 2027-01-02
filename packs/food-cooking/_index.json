@@ -1,0 +1,335 @@
+{
+  "schema_version": 1,
+  "slug": "food-cooking",
+  "title": "Food & Cooking",
+  "version": "0.1.0",
+  "total_entries": 25,
+  "documents": [
+    {
+      "path": "CONTRACT.md",
+      "uid": "",
+      "title": "Knowledge pack module contract",
+      "tags": [
+        "knowledge",
+        "packs",
+        "contract"
+      ],
+      "personal": false,
+      "bytes": 1310,
+      "sha256": "a76dad5097b3f4a60f9966d32e6607aba9fb7814334206bdd8208064cd4f5295"
+    },
+    {
+      "path": "README.md",
+      "uid": "",
+      "title": "Food & Cooking",
+      "tags": [
+        "knowledge",
+        "packs",
+        "food-cooking"
+      ],
+      "personal": false,
+      "bytes": 635,
+      "sha256": "4522a207ca3e6287e6cf22d69e8895c828a74519055bd285c1fa070856d06747"
+    },
+    {
+      "path": "food/README.md",
+      "uid": "udos-guide-food-20251204140000-UTC-L300AB15",
+      "title": "Food & Foraging Knowledge",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food",
+        "survival"
+      ],
+      "personal": false,
+      "bytes": 2273,
+      "sha256": "091a7827ff8b986568cb300b81974bc544044390f137b57f7f20449828db51e5"
+    },
+    {
+      "path": "food/bird_snaring_techniques.md",
+      "uid": "udos-guide-food-20251204143800-UTC-L300AB64",
+      "title": "Bird Snaring Techniques",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 3636,
+      "sha256": "13c459f99499dbbcf391f4fa912c36db691d9e24a15186f53fccbd031fc55997"
+    },
+    {
+      "path": "food/bush-tucker.md",
+      "uid": "udos-guide-food-20251204143900-UTC-L300AB65",
+      "title": "Native Edible Plants (Bush Tucker)",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 4864,
+      "sha256": "985aa6ce796562bfc73649f013328ff61bfffabae1cce962e9be874495b3aa52"
+    },
+    {
+      "path": "food/bushcraft-recipes.md",
+      "uid": "udos-guide-food-20251204144000-UTC-L300AB66",
+      "title": "Bushcraft Recipes",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 2524,
+      "sha256": "bbc5cee7ae9002879673dcd209da5b3ce3f041a5789123703b637534617ac14a"
+    },
+    {
+      "path": "food/composting-basics.md",
+      "uid": "udos-guide-food-20251204144100-UTC-L300AB67",
+      "title": "Composting Basics",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 13031,
+      "sha256": "6539eb88fc0e1dbba422b72d298089a83e750b673ebd95b2b8197c91991592b8"
+    },
+    {
+      "path": "food/cooking_methods.md",
+      "uid": "udos-guide-food-20251204144200-UTC-L300AB68",
+      "title": "Cooking Methods",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 26032,
+      "sha256": "55c3c6111c8c0d96189758c0db275bc9a802aa2614a0b178c2b0eb05e19ad053"
+    },
+    {
+      "path": "food/drying-dehydration.md",
+      "uid": "udos-guide-food-20251204144300-UTC-L300AB69",
+      "title": "Food Preservation: Drying & Dehydration",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 13861,
+      "sha256": "3f5741ca441e2ad4eb502c4710f4b2e21b886556ec3af21de8daf859d2bd3b79"
+    },
+    {
+      "path": "food/drying_foods.md",
+      "uid": "udos-guide-food-20251204144400-UTC-L300AB70",
+      "title": "Drying Foods",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 2700,
+      "sha256": "37516669c2c74b626ea8894669f0ceedabc8add889354eb053bb6bf0d235f975"
+    },
+    {
+      "path": "food/edible_plants_identification.md",
+      "uid": "udos-guide-food-20251204144500-UTC-L300AB71",
+      "title": "Edible Plants Identification",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 4040,
+      "sha256": "e782dc0dd8d11f9ee19d0691354b336279b17181dd0c11fde5ecc24643667632"
+    },
+    {
+      "path": "food/emergency_food_rationing.md",
+      "uid": "udos-guide-food-20251204144600-UTC-L300AB72",
+      "title": "Emergency Food Rationing",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 9375,
+      "sha256": "d6cf5f38d515c527693edefaffc6e0d45b0afc44cef7774361676ba1d8e29188"
+    },
+    {
+      "path": "food/fish_trap_construction.md",
+      "uid": "udos-guide-food-20251204144700-UTC-L300AB73",
+      "title": "Fish Trap Construction",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 10820,
+      "sha256": "5ef58efd688c6aef32def65c86371f8596820f2a20c6fb3ece2d4466c14ee07a"
+    },
+    {
+      "path": "food/fishing_techniques.md",
+      "uid": "udos-guide-food-20251204144800-UTC-L300AB74",
+      "title": "Fishing Techniques",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 21698,
+      "sha256": "c680fdd90a19ab0dc61234f6a759800b136ee12bde6c2cd40fe73cffefd176bb"
+    },
+    {
+      "path": "food/food_preservation.md",
+      "uid": "udos-guide-food-20251204144900-UTC-L300AB75",
+      "title": "Food Preservation",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 5158,
+      "sha256": "a31659b5b309c30a8f4a26cb88fbb8c89c960e45db5209b2f7d3577be2784507"
+    },
+    {
+      "path": "food/foraging_safety.md",
+      "uid": "udos-guide-food-20251204145000-UTC-L300AB76",
+      "title": "Foraging Safety",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 5780,
+      "sha256": "cbfd34c90f07452f83bc01c774ec054162774deb05be9ab7ad27951065540f7f"
+    },
+    {
+      "path": "food/insect_protein_sources.md",
+      "uid": "udos-guide-food-20251204145100-UTC-L300AB77",
+      "title": "Insect Protein Sources",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 10443,
+      "sha256": "4868abdc501e87928d5bdf6fab50bcdc9a85a3efe5337c3bd9627783b1092542"
+    },
+    {
+      "path": "food/nutrition_planning.md",
+      "uid": "udos-guide-food-20251204145200-UTC-L300AB78",
+      "title": "Nutrition Planning",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 3387,
+      "sha256": "3f871438ed6639437bb63bf0588c1b9a0902e1638f0e06f03c5501e4c18ce298"
+    },
+    {
+      "path": "food/preservation-recipes.md",
+      "uid": "udos-guide-food-20251204145300-UTC-L300AB79",
+      "title": "Food Preservation Recipes",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 11119,
+      "sha256": "42a92ddd44f2ec2cf1bc3333b09ca99805257cb6c3d33dd6249a85b90504ae74"
+    },
+    {
+      "path": "food/smoking_meat.md",
+      "uid": "udos-guide-food-20251204145400-UTC-L300AB80",
+      "title": "Smoking Meat",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 2703,
+      "sha256": "3be3eacc6b5ad62d10c35b46522fe4e72a816f85aa535ecc913d609e2a6d333d"
+    },
+    {
+      "path": "food/traditional-cooking-guide.md",
+      "uid": "udos-guide-food-20251204145500-UTC-L300AB81",
+      "title": "Traditional Home Cooking Guide",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 38737,
+      "sha256": "6c1cd95bceec56dd91e724aa7290ecadb9a4d826d444952f4f6a69416c769c52"
+    },
+    {
+      "path": "food/trapping_basics.md",
+      "uid": "udos-guide-food-20251204145600-UTC-L300AB82",
+      "title": "Trapping Basics",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 4179,
+      "sha256": "3407ca1604807cea56cb2b7c1a7af0826c36f6a3dc9affce6e85f2153fd94b45"
+    },
+    {
+      "path": "food/wild-edible-basics.md",
+      "uid": "udos-guide-food-20251204145700-UTC-L300AB83",
+      "title": "Wild Edible Plants: Basics & Safety",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 12588,
+      "sha256": "9fbc561bdce43bb0b1932ef867b2b59a705f2a6ee0c2154927c40c53fab559d6"
+    },
+    {
+      "path": "food/wild_edible_roots_and_tubers.md",
+      "uid": "udos-guide-food-20251204145800-UTC-L300AB84",
+      "title": "Wild Edible Roots And Tubers",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 10019,
+      "sha256": "9b72341df9ce921f3220d4cfb2695121dc244f57cd0311eb05196382861cba7c"
+    },
+    {
+      "path": "food/wild_game_preparation.md",
+      "uid": "udos-guide-food-20251204145900-UTC-L300AB85",
+      "title": "Wild Game Preparation",
+      "tags": [
+        "guide",
+        "knowledge",
+        "food"
+      ],
+      "personal": false,
+      "bytes": 3888,
+      "sha256": "711ef56b9cdab71c8b52fe3c6fee894eedfca5301257f8544d65d8022581ffca"
+    }
+  ]
+}

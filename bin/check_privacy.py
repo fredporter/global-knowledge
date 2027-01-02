@@ -9,6 +9,7 @@ scanned for absolute host paths, email addresses (one documented placeholder
 allowlisted) and credential-shaped strings, because the publisher ships both.
 
     python3 bin/check_privacy.py
+    python3 bin/check_privacy.py --root packs/core
 """
 from __future__ import annotations
 
@@ -86,7 +87,7 @@ def check() -> tuple[list[str], int]:
     documents = 0
     for path in sorted(ROOT.rglob("*.md")):
         relative = path.relative_to(ROOT)
-        if relative.parts[0] in SKIP_TOP:
+        if relative.parts and relative.parts[0] in SKIP_TOP:
             continue
         documents += 1
         rel = relative.as_posix()
@@ -109,7 +110,7 @@ def check() -> tuple[list[str], int]:
     datasets = 0
     for path in sorted(ROOT.rglob("*.json")):
         relative = path.relative_to(ROOT)
-        if relative.parts[0] in SKIP_TOP:
+        if relative.parts and relative.parts[0] in SKIP_TOP:
             continue
         datasets += 1
         rel = relative.as_posix()
@@ -123,8 +124,16 @@ def check() -> tuple[list[str], int]:
 
 
 def main() -> int:
+    global ROOT
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.parse_args()
+    parser.add_argument(
+        "--root",
+        type=Path,
+        default=ROOT,
+        help="Tree to scan. Defaults to the repository root. Use a pack folder for a per-module gate.",
+    )
+    args = parser.parse_args()
+    ROOT = args.root.resolve()
     failures, scanned = check()
     print(f"privacy: scanned {scanned} file(s), {len(failures)} failure(s)")
     if failures:

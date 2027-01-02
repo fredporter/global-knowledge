@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "slug": "core",
+  "title": "Core",
+  "version": "0.1.0",
+  "total_entries": 5,
+  "documents": [
+    {
+      "path": "CONTRACT.md",
+      "uid": "",
+      "title": "Knowledge pack module contract",
+      "tags": [
+        "knowledge",
+        "packs",
+        "contract"
+      ],
+      "personal": false,
+      "bytes": 1310,
+      "sha256": "a76dad5097b3f4a60f9966d32e6607aba9fb7814334206bdd8208064cd4f5295"
+    },
+    {
+      "path": "PRIVACY.md",
+      "uid": "",
+      "title": "Privacy gate",
+      "tags": [
+        "knowledge",
+        "packs",
+        "privacy"
+      ],
+      "personal": false,
+      "bytes": 778,
+      "sha256": "443e6850023d277e2cb53708c86cb376e4f67885ba62d102bdc08214a54604b4"
+    },
+    {
+      "path": "README.md",
+      "uid": "",
+      "title": "Core",
+      "tags": [
+        "knowledge",
+        "packs",
+        "core"
+      ],
+      "personal": false,
+      "bytes": 601,
+      "sha256": "a445579eba8cf83d9895c23982bd547258886a7d43016845fb4e6ba17eb7c25e"
+    },
+    {
+      "path": "specs/KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md",
+      "uid": "",
+      "title": "Knowledge layering and contribution contract",
+      "tags": [
+        "knowledge",
+        "knowledge-layering-and-contribution-spec"
+      ],
+      "personal": false,
+      "bytes": 3990,
+      "sha256": "8bc3dc34dfc2bbb9ed86bb673ab7e14fa9e8271eab35ac7f674a0bc75d8450c3"
+    },
+    {
+      "path": "standards/WIKI-LINK-TAG-STANDARD.md",
+      "uid": "",
+      "title": "Universal wiki link and tag standard",
+      "tags": [
+        "knowledge",
+        "standards",
+        "wiki",
+        "tags",
+        "tailscale"
+      ],
+      "personal": false,
+      "bytes": 3538,
+      "sha256": "3feef2f26f2f93359dbd7ca86c49bb81871e0d2e6f3b5ce55435db536daa23fe"
+    }
+  ]
+}

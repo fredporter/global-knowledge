@@ -1,0 +1,63 @@
+{
+  "schema": "udos.knowledge.pack/1",
+  "slug": "core",
+  "title": "Core",
+  "summary": "Module contract, privacy gate, wiki-link standard and layering spec.",
+  "version": "0.1.0",
+  "licence": "MIT",
+  "rights": "cleared-canon",
+  "personal": false,
+  "dependencies": [],
+  "audiences": [
+    "marksmith",
+    "macro",
+    "ucode",
+    "sonic",
+    "offline-usb"
+  ],
+  "file_count": 8,
+  "size_bytes": 13094,
+  "files_digest": "ded494c77d17546bf3b3f5c6023722fd6529d87e29410978874a7f18c7beba7a",
+  "files": [
+    {
+      "path": "CONTRACT.md",
+      "bytes": 1310,
+      "sha256": "a76dad5097b3f4a60f9966d32e6607aba9fb7814334206bdd8208064cd4f5295"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1068,
+      "sha256": "a52219b3d9969441326565944165a5ffca33ea869150f128ba24131bc0202055"
+    },
+    {
+      "path": "PRIVACY.md",
+      "bytes": 778,
+      "sha256": "443e6850023d277e2cb53708c86cb376e4f67885ba62d102bdc08214a54604b4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 601,
+      "sha256": "a445579eba8cf83d9895c23982bd547258886a7d43016845fb4e6ba17eb7c25e"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 6,
+      "sha256": "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67"
+    },
+    {
+      "path": "_index.json",
+      "bytes": 1803,
+      "sha256": "674efcb0e5a5e2b58d584caa9a1b8bc23399b3517b7efd39bcf8cce1b32ddb4a"
+    },
+    {
+      "path": "specs/KNOWLEDGE_LAYERING_AND_CONTRIBUTION_SPEC.md",
+      "bytes": 3990,
+      "sha256": "8bc3dc34dfc2bbb9ed86bb673ab7e14fa9e8271eab35ac7f674a0bc75d8450c3"
+    },
+    {
+      "path": "standards/WIKI-LINK-TAG-STANDARD.md",
+      "bytes": 3538,
+      "sha256": "3feef2f26f2f93359dbd7ca86c49bb81871e0d2e6f3b5ce55435db536daa23fe"
+    }
+  ]
+}
